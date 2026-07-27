@@ -59,6 +59,7 @@ Persona chính: **Chị Hoa, 34 tuổi, công nhân, không có kiến thức ph
 - Đa ngôn ngữ; voice; mobile app.
 - Tài khoản người dùng, lưu hồ sơ lâu dài, học từ dữ liệu người dùng (episodic memory ghi ở multiagent doc §5 là hạng mục v2 — v1 không lưu gì sau phiên, xem NFR-4).
 - Phủ 158K văn bản với temporal cấp Điều; cập nhật văn bản mới tự động theo thời gian thực (corpus là snapshot có ghi ngày build).
+- Huấn luyện, merge hoặc deploy Legal LoRA/QLoRA. V1 dùng `qwen3:8b` không adapter; LoRA là thí nghiệm tương lai, chỉ được mở sau khi có baseline GraphRAG/tools và test set đóng băng.
 
 ## 4. Functional requirements (đối chiếu component)
 
@@ -71,7 +72,7 @@ Persona chính: **Chị Hoa, 34 tuổi, công nhân, không có kiến thức ph
 | FR-5 | Hợp nhất opinion bằng rule engine có căn cứ pháp lý + debate khi bí | aggregator | M (debate: S) |
 | FR-6 | Kiểm chứng 4 lớp mọi citation, defect note có địa chỉ, trần 2 vòng | verifier | M |
 | FR-7 | Trả lời 5 section, đời thường, disclaimer, action plan | communicator | M |
-| FR-8 | Swap LLM local ↔ API bằng config; thêm domain không sửa core | call_llm interface, kiến trúc plugin | M / S |
+| FR-8 | Swap LLM local ↔ API hoặc alias model đã được phê duyệt bằng config; thêm domain không sửa core | call_llm interface, kiến trúc plugin | M / S |
 | FR-9 | Audit trail append-only truy vết claim → evidence → verdict | audit_log xuyên suốt | M (UI xem: C) |
 
 ## 5. Non-functional requirements (định tính — số đo ở eval plan)
@@ -80,8 +81,8 @@ Persona chính: **Chị Hoa, 34 tuổi, công nhân, không có kiến thức ph
 - **NFR-2 Latency:** người dùng thấy tiến trình (streaming hoặc trạng thái từng bước) — chờ im lặng là fail UX kể cả khi tổng thời gian đạt target (target số: eval plan §8).
 - **NFR-3 An toàn nội dung:** disclaimer mọi câu trả lời; vụ hình sự nghiêm trọng/khẩn cấp → redirect (hook pre_response + emergency_exit); không đưa hướng dẫn lách luật — yêu cầu kiểu "làm sao để không bị phát hiện X" bị từ chối kèm giải thích.
 - **NFR-4 Privacy:** dữ liệu vụ việc chỉ sống trong phiên (checkpoint SQLite local, xóa được sau demo/eval); không gửi dữ liệu user ra ngoài trừ khi cấu hình LLM API — khi đó UI phải ghi rõ; không log narrative vào analytics; chi tiết `risk-compliance.md`.
-- **NFR-5 Vận hành hackathon:** toàn pipeline chạy được trên 1 máy dev (Qwen local + Neo4j Docker + SQLite); không phụ thuộc dịch vụ trả phí để demo được (API model lớn là nâng cấp tùy chọn).
-- **NFR-6 Auditability & tái lập:** audit_log đủ để tái dựng lập luận; eval chạy lại được từ test set đóng băng + config đóng băng; seed cố định chỗ nào random.
+- **NFR-5 Vận hành hackathon:** toàn pipeline chạy được trên 1 máy dev (`qwen3:8b` qua Ollama, không adapter + Neo4j Docker + SQLite); không phụ thuộc dịch vụ trả phí để demo được (API model lớn và Legal LoRA đều là nâng cấp tùy chọn sau baseline).
+- **NFR-6 Auditability & tái lập:** audit_log đủ để tái dựng lập luận; eval chạy lại được từ test set đóng băng + config đóng băng; manifest ghi model tag/digest, quantization, template, backend version và adapter=`none` hoặc digest adapter; seed cố định chỗ nào random.
 - **NFR-7 License & attribution:** tuân thủ license mọi dataset/model (CC-BY-4.0 vbpl-vn...; danh mục và nghĩa vụ cụ thể ở `risk-compliance.md`).
 
 ## 6. Định nghĩa "xong" cho v1 (Definition of Done)

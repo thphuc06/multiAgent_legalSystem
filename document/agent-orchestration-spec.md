@@ -14,7 +14,8 @@
 3. **State giữ nhỏ** (best practice checkpoint): Case File chứa ID, hash, con số, text ngắn; KHÔNG chứa full text điều luật hay raw LLM response. Text pháp lý fetch qua tool khi cần, định danh bằng `phien_ban_id` + `text_hash`.
 4. **Chốt chặn nằm ngoài LLM:** hook là code Python thường (wrapper quanh tool / validation cuối node), không phải prompt.
 5. **Mỗi agent chỉ được ghi section của mình** (bảng quyền ghi ở mục 2.3). Vi phạm quyền ghi = bug, viết test cho điều này.
-6. **Mọi lệnh gọi LLM đi qua 1 interface** `call_llm(agent_role, prompt, output_schema, temperature)` — swap Qwen local ↔ API model lớn bằng config, không sửa code agent. **Viết async ngay từ đầu** (retrofit sau khi đã có 9 node rất đắt): fan-out `Send` chỉ song song thật khi backend nhận request concurrent — API model song song thật; Ollama local mặc định gần như tuần tự (chỉnh `OLLAMA_NUM_PARALLEL`, nhưng 1 GPU vẫn chia băng thông), vLLM ở giữa nhờ continuous batching. Config cho phép **model per-agent** (specialist rẻ, communicator tốt) — nhưng nhớ ràng buộc eval: số chính thức phải chạy toàn pipeline + baseline cùng 1 model (eval plan §5); khi bật API phải tuân NFR-4 (khai báo gửi dữ liệu ra ngoài) và NFR-5 (demo không được phụ thuộc API trả phí).
+6. **Mọi lệnh gọi LLM đi qua 1 interface** `call_llm(agent_role, prompt, output_schema, temperature)` — swap Ollama local ↔ API model lớn hoặc alias model đã được phê duyệt bằng config, không sửa code agent. **Viết async ngay từ đầu** (retrofit sau khi đã có 9 node rất đắt): fan-out `Send` chỉ song song thật khi backend nhận request concurrent — API model song song thật; Ollama local mặc định gần như tuần tự (chỉnh `OLLAMA_NUM_PARALLEL`, nhưng 1 GPU vẫn chia băng thông), vLLM ở giữa nhờ continuous batching. Config cho phép **model per-agent** (specialist rẻ, communicator tốt) — nhưng nhớ ràng buộc eval: số chính thức phải chạy toàn pipeline + baseline cùng 1 model (eval plan §5); khi bật API phải tuân NFR-4 (khai báo gửi dữ liệu ra ngoài) và NFR-5 (demo không được phụ thuộc API trả phí).
+7. **Model policy v1:** `LLM_BACKEND=ollama`, `LLM_MODEL=qwen3:8b`, adapter=`none`. Snapshot đã kiểm tra trên máy dev ngày 2026-07-27 là Qwen3 8.2B, `Q4_K_M`, context length 40960, có capabilities tools/thinking; run manifest vẫn phải lưu digest thực tế vì tag có thể thay đổi. LoRA/QLoRA không phải dependency của agent layer và không được dùng để thay thế GraphRAG, tool hay rule deterministic. Đây là future experiment sau baseline; nếu qua gate ở eval plan §5 thì deploy alias riêng `qwen3-legal-vn:8b`, không ghi đè/xóa `qwen3:8b`.
 
 ## 2. Case File schema (state — bản chốt)
 
@@ -230,7 +231,7 @@ Template mỗi agent: Vai trò / Trigger & Input / Nguồn dữ liệu / Quy tr�
 - **Output contract:** `defect_notes` (rỗng = pass), `verify_round`; mọi verdict ghi audit_log (nguồn cho metric verifier catch rate).
 
 ### 4.9 `communicator`
-- **Input:** `aggregated` + cờ verify. **Model tốt nhất đang có** (multiagent doc §6: LLM nhỏ yếu synthesis dài).
+- **Input:** `aggregated` + cờ verify. Trong official baseline dùng cùng `qwen3:8b` không adapter như toàn pipeline để so sánh công bằng; model-per-role tốt hơn chỉ là run thăm dò và phải báo riêng.
 - **Output contract:** `final_answer` theo khung cố định: **Kết luận → Vì sao (kèm cite) → Bạn nên làm gì (action plan + deadline) → Giả định & giới hạn → Disclaimer**. Khung này đồng thời là ranh giới tách claim của eval (eval plan §3.1) — KHÔNG đổi tên section mà không sửa eval script.
 - **Hooks:** `pre_response` — (a) chèn disclaimer chuẩn từ `config/disclaimer.txt`; (b) vụ có nhãn hình sự nghiêm trọng → cấm câu khẳng định tuyệt đối, buộc redirect luật sư/trợ giúp pháp lý; (c) `readability`: reject nếu chứa thuật ngữ trong blacklist chưa kèm giải thích.
 
@@ -357,4 +358,5 @@ CREATE INDEX idx_hvvp_lookup ON hanh_vi_vi_pham(ma_hanh_vi, loai_phuong_tien);
 5. `post_opinion` test: opinion chứa cite không resolve được → bị reject trong node, không lọt vào state.
 6. Verifier nhận aggregated có citation bịa → sinh DefectNote đúng `gui_den`; vòng 3 không xảy ra (`verify_round` trần 2).
 7. Case File checkpoint < 100KB cho case demo (kiểm tra nguyên tắc state nhỏ).
-8. Đổi `LLM_BACKEND=qwen_local` ↔ `api_lon` trong config, không sửa file agent nào mà pipeline vẫn chạy.
+8. Đổi `LLM_BACKEND=ollama` (`LLM_MODEL=qwen3:8b`) ↔ `api_lon` trong config, không sửa file agent nào mà pipeline vẫn chạy.
+9. Official baseline manifest ghi model digest, quantization, Ollama/template version và `adapter=none`; alias LoRA tương lai không được thay baseline nếu chưa qua protocol promotion ở eval plan §5.

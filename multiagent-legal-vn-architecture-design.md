@@ -1,7 +1,7 @@
 # Thiết kế Multi-Agent cho Hệ thống Tư vấn Pháp luật VN
 ### "Văn phòng luật sư ảo" — decomposition, retrieval per-domain, coordination, harness
 
-**Ngữ cảnh:** Hackathon, LLM nhỏ để test (Qwen/Llama), sau nâng lên API model lớn. Người dùng là dân thường, không có kiến thức pháp lý. Mục tiêu: phân tích như luật sư đúng domain, hỏi đủ chứng cứ mới "phán xét", liên kết điều luật thành lập luận hoàn chỉnh, đánh giá đa chiều.
+**Ngữ cảnh:** Hackathon, baseline local đã chốt là **Ollama `qwen3:8b` không adapter**, sau có thể nâng lên API model lớn. Legal LoRA/QLoRA là future improvement có điều kiện sau benchmark, không phải dependency của v1. Người dùng là dân thường, không có kiến thức pháp lý. Mục tiêu: phân tích như luật sư đúng domain, hỏi đủ chứng cứ mới "phán xét", liên kết điều luật thành lập luận hoàn chỉnh, đánh giá đa chiều.
 
 ---
 
@@ -210,7 +210,7 @@ Dịch opinion sang tiếng Việt đời thường theo khung: **Kết luận n
 
 **Nguyên tắc phân tool:** tool nguy hiểm/ảnh hưởng UX (ask_user) chỉ 1 agent giữ; tool deterministic (calculator, table lookup, graph query) giao cho specialist; verifier KHÔNG có tool retrieval (chỉ đối chiếu, tránh nó "tự tìm bằng chứng mới" làm loạn audit trail).
 
-**Framework (high-level, theo yêu cầu):** kiến trúc này là một **state machine có loop + shared state** → LangGraph là khớp nhất và dễ integrate nhất hiện nay (state = Case File, node = agent, conditional edge = verifier pass/fail, hỗ trợ human-in-the-loop sẵn cho ask_user). Hackathon stack gọn: LangGraph + NetworkX/Neo4j cho graph + Qdrant/pgvector cho vector + Qwen local; mọi agent gọi model qua 1 interface chung để sau này swap API model lớn không sửa kiến trúc.
+**Framework (high-level, theo yêu cầu):** kiến trúc này là một **state machine có loop + shared state** → LangGraph là khớp nhất và dễ integrate nhất hiện nay (state = Case File, node = agent, conditional edge = verifier pass/fail, hỗ trợ human-in-the-loop sẵn cho ask_user). Hackathon stack gọn hiện hành: LangGraph + Neo4j-only (graph + vector) + `qwen3:8b` qua Ollama; mọi agent gọi model qua 1 interface chung để sau này swap API model lớn hoặc alias model đã qua eval mà không sửa kiến trúc. Luật hiện hành đến từ graph/tools, không từ trí nhớ model.
 
 ---
 
@@ -227,4 +227,4 @@ Dịch opinion sang tiếng Việt đời thường theo khung: **Kết luận n
 
 So với các sản phẩm VN đang có (chatbot của các nền tảng tra cứu luật): chúng là single-pipeline vector RAG + citation, không temporal versioning, không intake đủ-chứng-cứ-mới-phán, không multi-domain matrix, không audit trail. Bốn cái đó chính là 4 điểm demo của bạn.
 
-**Rủi ro & mẹo hackathon:** (1) Đừng nghiện ontology — graph v1 chỉ cần 6 loại node, 5 loại cạnh; (2) LLM nhỏ yếu ở synthesis dài → để Communicator là con "ăn" model tốt nhất bạn có; (3) chuẩn bị sẵn 3 kịch bản demo đúng 3 case ở mục 4; (4) đo đếm được: lấy câu hỏi từ ALQAC/VLSP làm test set mini, so pipeline của bạn vs naive RAG trên chính corpus của bạn — con số "citation accuracy" là thứ giám khảo nhớ.
+**Rủi ro & mẹo hackathon:** (1) Đừng nghiện ontology — graph v1 chỉ cần schema đã chốt; (2) official baseline dùng cùng `qwen3:8b` không adapter cho mọi role để đo công bằng; tối ưu model-per-role/LoRA chỉ làm ở run thăm dò sau đó; (3) chuẩn bị sẵn 3 kịch bản demo đúng 3 case ở mục 4; (4) đo đếm được: lấy câu hỏi từ ALQAC/VLSP làm test set mini, so pipeline của bạn vs naive RAG trên chính corpus của bạn — con số "citation accuracy" là thứ giám khảo nhớ.

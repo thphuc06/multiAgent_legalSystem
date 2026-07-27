@@ -1,7 +1,7 @@
 # Blueprint v2: Hệ thống Database cho Legal Multi-Agent VN
 ### Neo4j-only (Graph + Vector) · halong-embedding local · Local → Cloud
 
-**Assumption đã chốt qua thảo luận:** hackathon, 3 domain sâu (lao động, giao thông-hành chính, đất đai) + generalist fallback, LLM local Qwen cho pass tự động (sau nâng lên API model lớn), embedding local `hiieu/halong_embedding`, **gộp toàn bộ về Neo4j** (không dùng Qdrant riêng), schema tiếng Việt không dấu, nội dung tiếng Việt có dấu nguyên văn.
+**Assumption đã chốt qua thảo luận:** hackathon, 3 domain sâu (lao động, giao thông-hành chính, đất đai) + generalist fallback, LLM baseline local **Ollama `qwen3:8b` không adapter** cho pass tự động/agent test (sau có thể nâng API model lớn; Legal LoRA chỉ là future experiment sau benchmark), embedding local `hiieu/halong_embedding`, **gộp toàn bộ về Neo4j** (không dùng Qdrant riêng), schema tiếng Việt không dấu, nội dung tiếng Việt có dấu nguyên văn.
 
 ---
 
@@ -83,7 +83,7 @@
 
 **2. bkai-foundation-models/vietnamese-bi-encoder** — phương án B benchmark song song (train trên Zalo Legal 2021, đúng domain, nhưng bắt buộc word-segment bằng `pyvi`/`underthesea`).
 
-**3. Qwen2.5-7B/14B-Instruct** — LLM local cho pass tự động (domain tagging) + chạy agents khi test; production sau này swap sang API model lớn qua 1 interface chung.
+**3. `qwen3:8b` qua Ollama, không adapter** — LLM local baseline cho pass tự động (domain tagging) + chạy agents khi test. Snapshot máy dev đã kiểm tra: Qwen3 8.2B, `Q4_K_M`, context length 40960, hỗ trợ tools/thinking. Luật hiện hành vẫn phải lấy từ graph/tools; không coi trí nhớ model là nguồn pháp lý. Production sau này có thể swap API model lớn qua interface chung. Legal LoRA/QLoRA không thuộc pipeline Bước 0–6 hoặc v1; chỉ cân nhắc sau benchmark, dưới alias riêng và không thay/xóa model gốc.
 
 ---
 
@@ -157,7 +157,7 @@ BƯỚC 0 — Kéo dữ liệu về + lọc (0.5 ngày)
           vd 'Lao động, tiền lương, tiền công', 'Đất đai', 'Đường bộ', 'Nhà ở'...)
   Lớp 2 (free): row 'Chưa phân loại' (71%) → rule trên issuing_authority + title
          (vd issuing_authority chứa 'Bộ Lao động' / title chứa keyword domain)
-  Lớp 3 (LLM local, last resort): phần còn lại cần gắn nhãn → Qwen phân loại
+  Lớp 3 (LLM local, last resort): phần còn lại cần gắn nhãn → qwen3:8b không adapter phân loại
          trên TITLE (không có summary), chỉ chạy cho generalist corpus,
          không blocking pipeline chính
 
@@ -192,7 +192,7 @@ BƯỚC 3 — Temporal layer (1.5-2 ngày — phần chất xám)
   Scope: đầy đủ cho 2 cặp demo (Luật ĐĐ 2013→2024, NĐ 100→168);
   phần còn lại dùng trạng thái cấp văn bản từ UTS_VLC.
 
-BƯỚC 4 — LLM-assisted pass (1 ngày, Qwen local, có kiểm soát)
+BƯỚC 4 — LLM-assisted pass (1 ngày, qwen3:8b không adapter, có kiểm soát)
   - Domain tagging multi-label cho Dieu (few-shot)
   - Dẫn chiếu ẩn — optional, bỏ nếu thiếu giờ
 
@@ -269,7 +269,7 @@ services:
       - ./neo4j_data:/data        # ← dữ liệu nằm trên đĩa máy bạn, backup = copy folder
 ```
 
-- Embedding model + Qwen: chạy trong process Python của bạn (hoặc Ollama cho Qwen) — model là "máy tạo vector/text", không phải service lưu trữ.
+- Embedding model chạy trong process Python; `qwen3:8b` chạy qua Ollama với model digest/template được ghi vào manifest — model là "máy tạo vector/text", không phải service lưu trữ. Không cần tải checkpoint train hoặc adapter LoRA cho pipeline này.
 - Structured tables: file `.sqlite`/`.json` nằm cạnh code, agent tool đọc trực tiếp.
 - App agents (LangGraph): 1 process Python, kết nối Neo4j qua bolt://localhost:7687.
 - Dev parser (bước 1-3): không cần Neo4j chạy — làm việc trên JSONL + NetworkX, chỉ bật Neo4j khi import và chạy hệ thống.
@@ -319,7 +319,7 @@ Nguyên tắc: **code không đổi, chỉ đổi connection string + model endp
 | Thành phần local | Đổi thành | Ghi chú |
 |---|---|---|
 | Neo4j Docker | **Neo4j AuraDB** (có Free tier) | Managed, chỉ đổi URI `neo4j+s://xxx.databases.neo4j.io`; free tier có giới hạn node/relationship — check quota trước khi migrate, corpus hackathon thường vừa |
-| Qwen local | **API model lớn** (Bedrock/Claude/GPT... qua interface chung đã thiết kế) | Đúng lộ trình "sau này khôn hơn" bạn đã chốt |
+| `qwen3:8b` local, không adapter | **API model lớn** hoặc alias `qwen3-legal-vn:8b` chỉ sau khi qua eval gate | Cả hai là future improvement qua interface chung; LoRA không phải bước bắt buộc trước cloud |
 | Agents process | Container trên ECS/Cloud Run, hoặc **Bedrock AgentCore Runtime** nếu theo AWS stack | AgentCore cho sẵn session isolation, memory store, observability trace — trace này khớp yêu cầu audit_log của Verifier |
 | halong_embedding | Giữ chạy CPU trong app container (đơn giản nhất) hoặc endpoint riêng (SageMaker/GPU) nếu QPS cao | Corpus nhỏ → CPU đủ, đừng phức tạp hóa sớm |
 | SQLite tables | Giữ nguyên file trong container, hoặc chuyển RDS/DynamoDB nếu cần nhiều instance ghi | Read-only nên file là đủ rất lâu |

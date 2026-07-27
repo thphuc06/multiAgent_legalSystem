@@ -41,6 +41,7 @@
 | Vì sao thiết kế vậy (rationale, epistemic shape) | `multiagent-legal-vn-architecture-design.md` | — |
 | Rule xử xung đột, self-grading, debate, defect note | `retrieval-aggregation-rules.md` | Narrative tương ứng trong multiagent doc — chỉ dùng để hiểu ý tưởng gốc, KHÔNG dùng để code (thiếu căn cứ pháp lý cụ thể, đã formal hóa lại) |
 | Con số target, metric, test set, baseline | `eval-benchmark-plan.md` | Mọi con số trong `project-overview.md`/`requirements.md` chỉ là mô tả định tính, không phải target |
+| Runtime LLM baseline, backend config, chính sách LoRA | `agent-orchestration-spec.md` §1; cách so sánh model ở `eval-benchmark-plan.md` §5 | Tên model cũ/rời rạc trong các file reference |
 | Phạm vi, in/out scope, acceptance criteria | `requirements.md` | — |
 | License, rủi ro, disclaimer | ⏳ chờ `risk-compliance.md` | Tạm dùng `requirements.md` NFR-3/4/7 |
 | Timeline, demo script, cây thư mục repo | ⏳ chờ `roadmap.md` | — |
@@ -59,6 +60,7 @@
 | 8 | Căn cứ pháp lý nguyên tắc áp dụng văn bản = Điều 156 Luật Ban hành VBQPPL 2015 | (kiến thức nền phổ biến trước khi verify) | `retrieval-aggregation-rules.md` — **Điều 58 Luật 64/2025/QH15** (hiệu lực 01/4/2025) | Luật 2015 đã hết hiệu lực; nội dung điều tương ứng cũng đổi số và một phần nội dung (bỏ quy tắc hồi tố có lợi khỏi luật chung) |
 | 9 | "Luật 2025 bỏ thẩm quyền VBQPPL cấp xã, rank map dừng ở cấp tỉnh" | `retrieval-aggregation-rules.md` §2.1 (bản trước audit 07/2026) | **Luật 87/2025/QH15** (hiệu lực 01/7/2025) khôi phục cấp xã + thêm QĐ Chủ tịch UBND tỉnh, bỏ cấp huyện — §2.1 đã cập nhật ranks 11–13 | `audit-findings-2026-07.md` CR-1: Điều 4 bị sửa sau khi doc được viết |
 | 10 | "NĐ 168/2024 thay thế NĐ 100/2019" (edge `THAY_THE` trọn văn bản) | `blueprint-v2...md` Bước 0 (bản trước audit) | Blueprint đã cập nhật: thay thế **MỘT PHẦN** (chỉ đường bộ) → model bằng `SUA_DOI`/`BAI_BO` cấp Điều hoặc property `pham_vi` trên edge | `audit-findings-2026-07.md` CR-3: NĐ 100 còn hiệu lực phần ngoài đường bộ |
+| 11 | Qwen2.5-7B/14B-Instruct là LLM local mặc định | `blueprint-v2...md` bảng Models trước 2026-07-27 | **`qwen3:8b` qua Ollama, không adapter** là baseline local v1 | Model này đã có trên máy dev, hỗ trợ tools/thinking; cần đo baseline GraphRAG trước khi cân nhắc model adaptation |
 
 **Quy tắc chung khi gặp mâu thuẫn không có trong bảng trên:** doc trong `docs/spec/` luôn thắng doc trong `docs/reference/`; trong `docs/spec/`, doc có phạm vi hẹp hơn/mới hơn thắng (vd `agent-orchestration-spec.md` thắng phần rationale liên quan trong `project-overview.md`). Nghi ngờ mâu thuẫn mới phát sinh → hỏi người dùng, đừng tự chọn.
 
@@ -75,6 +77,8 @@
 - Database: **Neo4j-only**, không thêm vector DB riêng.
 - Embedding: `hiieu/halong_embedding`, **768-dim**, max 512 token, **KHÔNG prefix** `query:`/`passage:`.
 - Orchestration: **LangGraph** (1.x — `interrupt()`/`Command`/`Send`), giao tiếp giữa agent CHỈ qua Case File (blackboard), không gọi trực tiếp agent-to-agent.
+- LLM local baseline v1: **Ollama `qwen3:8b`, không LoRA/adapter**. Luật hiện hành phải đến từ GraphRAG/tools và nguồn chính thức, không dựa vào trí nhớ trọng số.
+- LoRA/QLoRA: **future improvement, không thuộc PoC dữ liệu hoặc điều kiện để v1 chạy**. Chỉ mở thí nghiệm sau khi đã đóng băng test set và đo `qwen3:8b + GraphRAG + tools`; nếu được duyệt phải tạo alias riêng (dự kiến `qwen3-legal-vn:8b`), giữ nguyên model gốc và qua promotion gate của `eval-benchmark-plan.md` §5.
 - Scope: đúng 3 domain sâu (lao_dong, giao_thong, dat_dai) + 1 generalist fallback — không tự thêm domain mới, không tự đào sâu hình sự.
 - 9 relation cố định: `THUOC, CO_PHIEN_BAN, SUA_DOI, BAI_BO, THAY_THE, HUONG_DAN, DAN_CHIEU, CHUYEN_TIEP, DINH_NGHIA`.
 - Rank map thứ bậc văn bản (`retrieval-aggregation-rules.md` §2.1) neo theo Điều 4 Luật 64/2025 **đã sửa đổi bởi Luật 87/2025/QH15, hiệu lực 01/7/2025** (thêm QĐ Chủ tịch UBND tỉnh, NQ HĐND xã, QĐ UBND xã; bỏ cấp huyện) — sửa map này phải kèm căn cứ pháp lý, không sửa theo cảm tính.

@@ -11,6 +11,7 @@
 2. **Baseline chấm bằng cùng eval script.** NaiveRAG không đi qua verifier của hệ thống — nó được chấm bởi đúng bộ eval độc lập ở trên, cùng điều kiện.
 3. **Test set đóng băng trước khi tune.** Toàn bộ test case (bản án, câu hỏi giao thông, subset YuITC) phải chốt và đóng băng TRƯỚC khi bắt đầu chỉnh prompt/tham số hệ thống. Câu nào lỡ dùng để debug thì loại khỏi test set (ghi vào `eval/excluded.md` kèm lý do).
 4. **Trung thực về miền đo.** Chỉ claim con số trên miền đã đo: temporal validity chỉ đo được trên các văn bản graph có dữ liệu temporal cấp Điều (blueprint §7 đã khai báo: đầy đủ cho 2 cặp demo). Không suy rộng.
+5. **Model adaptation là nhánh thí nghiệm, không phải baseline.** Official v1 phải đo `qwen3:8b` không adapter + GraphRAG/tools trước. Không train LoRA trên test set hoặc thay model gốc rồi gọi kết quả đó là baseline.
 
 ---
 
@@ -88,7 +89,7 @@ Mọi đoạn trong ngoặc kép phải string-match nguyên văn text node đư
 
 ### 3.5 Judge & human spot-check (chống judge thiên vị)
 
-- ⚙️ **Judge model:** mặc định khuyến nghị **API model lớn khác họ với LLM trong pipeline** (pipeline chạy Qwen → judge dùng Claude/GPT qua API; nếu không có budget API, dùng Qwen bản lớn nhất chạy được **và** nâng tỷ lệ human check từ ~20% lên ~50%). Prompt judge cố định, lưu trong repo, temperature 0.
+- ⚙️ **Judge model:** mặc định khuyến nghị **API model lớn khác họ với LLM trong pipeline** (pipeline chạy `qwen3:8b` → judge dùng Claude/GPT qua API; nếu không có budget API, dùng Qwen bản lớn nhất chạy được **và** nâng tỷ lệ human check từ ~20% lên ~50%). Prompt judge cố định, lưu trong repo, temperature 0.
 - **Human spot-check:** sample ngẫu nhiên tối thiểu **30 claim** (hoặc 20% tổng claim, lấy số lớn hơn) cho C2+C3, 2 người chấm độc lập nếu team đủ người. Báo cáo **tỷ lệ đồng thuận human–judge**; dưới 80% thì phải sửa prompt judge và chấm lại toàn bộ, không được chỉ sửa các claim bất đồng.
 
 ---
@@ -148,13 +149,22 @@ Ngoài các bản án có bẫy thời gian ở 4.1, thêm **4–6 case tổng h
 | Chunking | Theo Điều; Điều >~450 token tách theo Khoản | Cùng quy tắc chunking của hệ chính (blueprint Bước 5) |
 | Index | Vector index (có thể dùng chính Neo4j, chỉ vector — không traversal, không temporal filter) | |
 | Retrieval | Top-k = 5, cosine | |
-| LLM | **Cùng** model + temperature với pipeline chính | |
+| LLM | **Cùng** `qwen3:8b` không adapter + temperature với pipeline chính | Pin Ollama digest/quantization/template trong run manifest |
 | Prompt | 1 prompt QA chuẩn: "trả lời kèm trích dẫn điều luật", kèm cùng disclaimer | Lưu nguyên văn trong repo |
 | Không có | Graph traversal, temporal filter, intake/clarification, aggregator, verifier | Đây là biến độc lập của thí nghiệm |
 
 Baseline chạy **cùng test set T1 và T3** (với T3 interactive: baseline không biết hỏi → nhận đúng lời kể sơ sài ban đầu; đó chính là điểm so sánh của clarification, ghi rõ trong báo cáo). Chấm bằng cùng eval script.
 
 *Mở rộng nếu còn thời gian (không bắt buộc):* baseline thứ hai "NaiveRAG + full facts" (nhét toàn bộ fact sheet vào prompt) để tách bạch đóng góp của clarification khỏi đóng góp của graph/verifier.
+
+### 5.1 Future experiment — promotion gate cho Legal LoRA
+
+Legal LoRA/QLoRA **không thuộc run v1 bắt buộc**. Chỉ mở nhánh này sau khi official baseline hoàn tất và error analysis chỉ ra lỗi lặp lại thuộc suy luận pháp lý/tool-use, không phải lỗi corpus, retrieval hoặc temporal metadata.
+
+- So sánh `qwen3:8b + GraphRAG + tools` với `qwen3-legal-vn:8b + cùng GraphRAG/tools`; adapter là biến độc lập duy nhất.
+- Chia train/dev/test theo nhóm văn bản/vụ việc để cùng một họ văn bản không rò sang sealed test; lưu base checkpoint, adapter digest, dataset revision và training config.
+- Chấm lại toàn bộ T1–T3, schema/tool-call validity, latency và từng error slice đã kích hoạt thí nghiệm. Không promote nếu chỉ cải thiện bài đã thấy khi train, làm giảm grounding/temporal/tool-call, hoặc không hơn base một cách ổn định qua các lần chạy.
+- Nếu đạt gate đã đóng băng trước khi train, deploy bằng alias riêng `qwen3-legal-vn:8b`; luôn giữ `qwen3:8b` để rollback và đối chứng.
 
 ---
 
@@ -179,7 +189,7 @@ Mỗi test case T3 chạy **N = 3 lần** (⚙️ nâng 5 nếu kịp), cùng c�
 | Giao thông accuracy | ≥ 0.90 | hơn baseline rõ rệt |
 | Outcome agreement (điểm 2) | ≥ 3/5 case mỗi domain | — |
 | Quote exactness | ≥ 0.95 | — |
-| Latency p95 (không tính chờ user) | ≤ 60s local Qwen | tham khảo, không phải cam kết |
+| Latency p95 (không tính chờ user) | ≤ 60s local `qwen3:8b` không adapter | tham khảo, không phải cam kết |
 
 Nguyên tắc báo cáo: **con số thật > con số đẹp**. Không đạt target thì báo cáo đúng con số kèm phân tích lỗi — với hackathon/paper, phân rã lỗi C1/C2/C3 thuyết phục hơn một con số tròn trịa không kiểm chứng được.
 

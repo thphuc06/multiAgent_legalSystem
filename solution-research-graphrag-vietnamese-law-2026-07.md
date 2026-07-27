@@ -4,6 +4,8 @@
 **Research Date:** 2026-07-02
 **Sources Scanned:** ~15 papers, 5 OSS repos, 4 blog/benchmark posts
 
+> **Ghi chú quyết định triển khai 2026-07-27:** đây là tài liệu research, không phải source of truth cho model runtime. V1 dùng Ollama `qwen3:8b` không adapter + GraphRAG/tools. Legal LoRA/QLoRA chỉ là future experiment sau baseline; các chỗ “fine-tune” bên dưới đang nói về embedding hoặc một phương pháp nghiên cứu như Self-RAG, không phải yêu cầu phải fine-tune LLM sinh câu trả lời của dự án.
+
 ---
 
 ## Phần 0 — GraphRAG là gì (nền tảng khái niệm)

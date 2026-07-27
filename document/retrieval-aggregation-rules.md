@@ -3,6 +3,8 @@
 
 > **Vai trò file này:** formal hóa phần logic nghiệp vụ pháp lý thành rule/pseudocode chạy được — "bộ não luật" của hệ thống, tách khỏi "bộ xương kỹ thuật" ở `agent-orchestration-spec.md` (doc đó trỏ vào đây tại mục 4.3, 4.7, 4.8). Viết độc lập framework để tái dụng làm Method section nếu viết paper. Mọi ngưỡng số trong file này nằm ở `config/rules.yaml` và được tune sau pilot run của `eval-benchmark-plan.md` — file này ghi giá trị khởi điểm.
 >
+> **Ranh giới model:** các luật meta, temporal filter, citation checks và nhánh xung đột dưới đây là invariant ngoài LLM. Baseline v1 dùng `qwen3:8b` không adapter; Legal LoRA tương lai cũng không được thay thế hoặc tự sửa các rule deterministic này.
+>
 > **Căn cứ pháp lý của rule engine (đã kiểm chứng 07/2026):** các luật meta dưới đây không phải do ta nghĩ ra — chúng được codify trong pháp luật thực định, và rule engine phải trung thành với đúng phạm vi codify đó:
 
 | Nguyên tắc | Căn cứ | Ghi chú quan trọng |

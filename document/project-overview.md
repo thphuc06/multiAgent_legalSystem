@@ -90,11 +90,13 @@ Ghép tầng agent (chi tiết: `multiagent-legal-vn-architecture-design.md`) v�
 
 Điểm kiến trúc đáng chú ý: giao tiếp giữa agent chỉ qua Hồ sơ vụ việc (blackboard) — không agent nào gọi trực tiếp agent nào; và các chốt chặn quan trọng nhất (temporal filter, citation resolve) nằm **ngoài LLM**, ở hook và rule engine.
 
+**Chiến lược model v1:** baseline local là **Ollama `qwen3:8b`, không LoRA/adapter**. Model chịu trách nhiệm hiểu câu hỏi, điều phối tool và tổng hợp; nội dung luật hiện hành phải được lấy từ Temporal Legal Graph/tools và nguồn chính thức, không lấy trí nhớ trọng số làm căn cứ. Legal LoRA chỉ là cải tiến tương lai nếu benchmark sau khi tích hợp GraphRAG còn chỉ ra lỗi suy luận/tool-call có hệ thống; adapter phải được đánh giá như một biến độc lập, triển khai bằng alias riêng và không thay/xóa model gốc.
+
 ## 5. Phạm vi
 
 **Trong phạm vi:** 3 domain sâu — **lao động** (tần suất hỏi cao nhất, showcase graph chain + calculator), **giao thông–hành chính** (chứng minh rõ nhất luận điểm "retrieval khác nhau theo ngành" vì gần như không dùng vector search làm chính), **đất đai** (showcase temporal, điểm mới mạnh nhất) — cộng **generalist fallback** phủ phần còn lại của corpus với độ tin cậy thấp hơn và tự khai báo điều đó. Corpus curated ~100–150 văn bản, ~5–10K node, ~15–30K edge.
 
-**Ngoài phạm vi:** phủ đầy đủ 158K văn bản với temporal cấp Điều (không khả thi trong khung hackathon — kiến trúc plugin cho phép thêm domain sau); tư vấn pháp lý thay luật sư; hình sự chuyên sâu (chỉ xuất hiện ở mức nhận diện rủi ro và khuyên gặp luật sư). Chi tiết in/out of scope và acceptance criteria: `requirements.md`.
+**Ngoài phạm vi:** phủ đầy đủ 158K văn bản với temporal cấp Điều (không khả thi trong khung hackathon — kiến trúc plugin cho phép thêm domain sau); tư vấn pháp lý thay luật sư; hình sự chuyên sâu (chỉ xuất hiện ở mức nhận diện rủi ro và khuyên gặp luật sư); huấn luyện/merge/deploy Legal LoRA trong v1. Chi tiết in/out of scope và acceptance criteria: `requirements.md`.
 
 ## 6. Thế nào là thành công
 
