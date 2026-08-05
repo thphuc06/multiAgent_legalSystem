@@ -262,7 +262,7 @@ class VerificationChecker:
                 return True, []
             return False, ["TEMPORAL_WINDOW_UNDATED_AMBIGUOUS"]
         if citation_status != self._dated_required_status:
-            return False, []
+            return False, ["TEMPORAL_WINDOW_STATUS_MISMATCH"]
         target = date.fromisoformat(as_of_date)
         start = date.fromisoformat(citation_from) if citation_from else None
         end = date.fromisoformat(citation_to) if citation_to else None

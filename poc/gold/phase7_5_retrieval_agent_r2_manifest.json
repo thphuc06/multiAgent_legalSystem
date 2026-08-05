@@ -1,0 +1,29 @@
+{
+  "claim_ceiling": "TECHNICAL_EVALUATION_ONLY",
+  "config_path": "poc/config/phase7_5_retrieval_agent_r2.yaml",
+  "config_sha256": "9729dcf807cd228cfe91535c388efd6a1a4c2b21121c386795f0cb782bce3d46",
+  "dev_query_count": 26,
+  "domains": [
+    "dat_dai",
+    "giao_thong",
+    "lao_dong"
+  ],
+  "gold_path": "poc/gold/phase7_5_retrieval_agent_r2.yaml",
+  "gold_sha256": "2a8c9b9a16658682ce1c57789d7c101d69881d4ff788b28e9b3e833e8a8b8bca",
+  "independent_legal_signoff": false,
+  "queries_per_domain": {
+    "dev": "8-10 (unbalanced, see review_method)",
+    "sealed": 4
+  },
+  "query_count": 38,
+  "query_set_version": "2026-08-05.r2.1",
+  "review_method": "r2 extends r1 (unchanged sealed split, all 24 original dev fixtures retained) with 2 new dev regression fixtures for incident_2_2026-08-05: a real TEMPORAL_GAP false-abstain in retrieval_agent.py's _commit_packet (reused a single shared, possibly-narrow ExpansionResult instead of each selected candidate's own already-verified EvidenceItem from inspection), compounded by _apply_decision auto-padding evidence selection beyond what the planner chose. Both defects fixed structurally (candidate_items cache reused at commit time; auto-pad removed, selection is exactly primary + planner's support_candidate_ids). New fixtures verified live via RetrievalAgentRuntime.ainvoke, cache_mode=bypass, post-fix. See build/poc/phase7_5/incident_2_2026-08-05/INCIDENT_NOTE.md.",
+  "schema_version": "1.0",
+  "sealed_query_count": 12,
+  "sealed_question_overlap_with_phase7_seen": 0,
+  "sealed_question_overlap_with_prior_phase7_5": 0,
+  "sealed_target_overlap_with_dev": 0,
+  "sealed_target_overlap_with_phase7_seen": 0,
+  "sealed_target_overlap_with_prior_phase7_5": 0,
+  "sealed_used_for_tuning": false
+}

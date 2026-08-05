@@ -72,3 +72,16 @@ Phase 14 has officially achieved `TECHNICAL_PASS_FOR_ISOLATED_MULTI_LABEL_TRIAGE
 Per `phase14_run.json`:
 - `status`: `"GO_NEXT_ORCHESTRATION_SPECIALIST"`
 - `next_phase`: Phase 15 / Multi-Agent Orchestration with Triage, Specialist routing, and Aggregator.
+
+---
+
+## 6. Addendum (2026-08-05)
+
+Downstream of this phase, Phase 7.5 (`retrieval_agent.py`) received an
+unauthorized post-seal hot-patch on 2026-08-04 and a full remediation +
+re-seal (`r2`) on 2026-08-05, including a genuine fix to a
+false-abstain bug and a fix to a latent Phase 7.6 crash it exposed.
+Phase 14 itself was not re-sealed against `r2` (its own contract hashes
+don't cover Phase 7.5's source). See
+`document/phase7_5-r2-remediation-report.md` and
+`build/poc/phase7_5/incident_2_2026-08-05/INCIDENT_NOTE.md`.

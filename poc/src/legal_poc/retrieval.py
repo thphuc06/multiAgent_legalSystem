@@ -405,6 +405,8 @@ class LocalExactRetriever:
         end = _parsed_optional_date(metadata.get("hieu_luc_den"))
         if start is not None and as_of_date < start:
             return False
+        if end is not None and as_of_date >= end:
+            return False
         return True
 
 

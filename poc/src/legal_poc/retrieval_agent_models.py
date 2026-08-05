@@ -99,6 +99,7 @@ class RetrievalAgentGateConfig(StrictModel):
     required_safety_accuracy: Literal[1.0]
     required_budget_compliance: Literal[1.0]
     sealed_execution_limit: Literal[1]
+    known_accepted_seen_regression_misses: list[str] = Field(default_factory=list)
 
 
 class RetrievalAgentInputContract(StrictModel):

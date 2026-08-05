@@ -348,6 +348,7 @@ def test_all_defect_reasons_are_exercised_somewhere() -> None:
         "TEMPORAL_WINDOW_EXPIRED",
         "TEMPORAL_WINDOW_NOT_YET_EFFECTIVE",
         "TEMPORAL_WINDOW_UNDATED_AMBIGUOUS",
+        "TEMPORAL_WINDOW_STATUS_MISMATCH",
         "TEXT_HASH_MISMATCH",
         "EXTRACT_HASH_MISMATCH",
         "EXTRACT_NOT_SUBSTRING",

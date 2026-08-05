@@ -454,6 +454,61 @@ def build_evidence_packet(
     return EvidencePacket(packet_id=canonical_json_hash(payload), **payload)
 
 
+def assemble_evidence_packet_from_verified_items(
+    *,
+    query_id: str,
+    question: str,
+    domain: str,
+    as_of_date: str | None,
+    items: Sequence[EvidenceItem],
+    config: Phase7Config,
+) -> EvidencePacket:
+    """Build a final packet directly from items already independently
+    verified READY (one seed hit each, its own scoped expansion) during
+    candidate inspection.
+
+    Unlike ``build_evidence_packet``, this never re-derives grounding from
+    a single shared ``ExpansionResult`` -- doing so can silently drop a
+    selected candidate whose owner_id/version_id falls outside whatever
+    seed-limit the earlier retry loop happened to expand successfully
+    (see build/poc/phase7_5/incident_2_2026-08-05/INCIDENT_NOTE.md).
+    """
+
+    reasons: list[str] = []
+    if not items:
+        reasons.append("NO_USABLE_EVIDENCE")
+    total_chars = sum(len(item.text) for item in items)
+    prompt_overflow = total_chars > config.safety.max_total_evidence_chars
+    if prompt_overflow:
+        reasons.append("TOTAL_EVIDENCE_BUDGET_EXCEEDED")
+    reasons = sorted(set(reasons))
+    coverage = EvidenceCoverage(
+        retrieval_hit_count=len(items),
+        evidence_item_count=len(items),
+        graph_path_count=sum(len(item.graph_paths) for item in items),
+        graph_edge_count=sum(len(item.graph_edges) for item in items),
+        total_evidence_chars=total_chars,
+        temporal_ambiguities=[],
+        expansion_overflow=False,
+        prompt_overflow=prompt_overflow,
+    )
+    payload: dict[str, Any] = {
+        "schema_version": "1.0",
+        "query_id": query_id,
+        "question": question,
+        "domain": domain,
+        "as_of_date": as_of_date,
+        "status": "ABSTAIN" if reasons else "READY",
+        "abstention_reasons": reasons,
+        "items": [row.model_dump(mode="json") for row in items],
+        "coverage": coverage.model_dump(mode="json"),
+        "phase3_hash": config.input_contract.phase3_hash,
+        "phase6_input_manifest_hash": config.input_contract.phase6_input_manifest_hash,
+        "phase6_local_manifest_hash": config.input_contract.phase6_local_manifest_hash,
+    }
+    return EvidencePacket(packet_id=canonical_json_hash(payload), **payload)
+
+
 def _extract_candidates(
     text: str,
     *,

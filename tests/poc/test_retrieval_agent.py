@@ -269,7 +269,7 @@ def test_config_and_gold_are_strict_and_disjoint() -> None:
     gold = load_retrieval_agent_gold()
     dev = [row for row in gold.queries if row.split == "dev"]
     sealed = [row for row in gold.queries if row.split == "sealed"]
-    assert len(dev) == 24
+    assert len(dev) == 26
     assert len(sealed) == 12
     assert {row.domain for row in dev} == {"lao_dong", "giao_thong", "dat_dai"}
     assert {row.domain for row in sealed} == {"lao_dong", "giao_thong", "dat_dai"}
@@ -689,7 +689,12 @@ def test_expansion_overflow_uses_configured_bounded_fallback() -> None:
     tools = FakeTools(hit_count=5, overflow_once=True)
     result = _graph(tools, FakePlanner(_accept())).invoke(_request())
     assert result.status == "EVIDENCE_READY"
-    assert len(tools.expansion_calls) == 2
+    # 2 budgeted retry-loop calls (5 hits -> overflow, then 3 hits -> ok),
+    # plus 2 unbudgeted per-candidate inspection calls for the 2 hits that
+    # fell outside the successful 3-hit expansion (candidate inspection
+    # expands each such hit independently so it isn't falsely excluded --
+    # see build/poc/phase7_5/incident_2_2026-08-05/INCIDENT_NOTE.md).
+    assert len(tools.expansion_calls) == 4
     assert len(tools.expansion_calls[0][0]) == 5
     assert len(tools.expansion_calls[1][0]) == 3
     assert result.usage.expansion_calls == 2

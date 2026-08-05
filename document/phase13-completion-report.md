@@ -124,3 +124,17 @@ Phase 13 has officially achieved `TECHNICAL_PASS_FOR_BOUNDED_LABOR_INTAKE_SUFFIC
 Per `phase13_run.json`:
 - `status`: `"GO_NEXT_ISOLATED_TRIAGE_ROUTER"`
 - `next_phase`: Phase 14 — Isolated Multi-label Triage / Router.
+
+---
+
+## 7. Addendum (2026-08-05)
+
+Phase 13's specialist call sits on top of Phase 7.5 (`retrieval_agent.py`),
+which received an unauthorized post-seal hot-patch on 2026-08-04 and a
+full remediation + re-seal (`r2`) on 2026-08-05. Phase 13 itself was not
+re-sealed against `r2` (contract hashes don't cover Phase 7.5's source,
+so this report's own claims remain technically valid as originally
+scoped), but its underlying retrieval behavior changed twice since this
+report's date. See `document/phase7_5-r2-remediation-report.md` and
+`build/poc/phase7_5/incident_2_2026-08-05/INCIDENT_NOTE.md` for full
+detail.

@@ -40,15 +40,22 @@ from legal_poc.paths import (
     POC_ROOT,
     PROJECT_ROOT,
     RETRIEVAL_AGENT_DIR,
+    RETRIEVAL_AGENT_R2_DIR,
     RETRIEVAL_AGENT_REMEDIATION_DIR,
 )
 from legal_poc.phase7 import (
     Phase7Runtime,
+    assemble_evidence_packet_from_verified_items,
     build_evidence_packet,
     embed_question,
     question_abstention_reasons,
 )
-from legal_poc.phase7_models import EvidencePacket, Phase7Config, Phase7GoldQuerySet
+from legal_poc.phase7_models import (
+    EvidenceItem,
+    EvidencePacket,
+    Phase7Config,
+    Phase7GoldQuerySet,
+)
 from legal_poc.retrieval import RetrievalHit, RetrievalRequest
 from legal_poc.retrieval_agent_models import (
     CacheMode,
@@ -66,26 +73,26 @@ from legal_poc.retrieval_agent_models import (
 )
 
 PRIOR_RETRIEVAL_AGENT_CONFIG_PATH = (
-    POC_ROOT / "config" / "phase7_5_retrieval_agent.yaml"
-)
-PRIOR_RETRIEVAL_AGENT_GOLD_PATH = GOLD_DIR / "phase7_5_retrieval_agent.yaml"
-PRIOR_RETRIEVAL_AGENT_GOLD_MANIFEST_PATH = (
-    GOLD_DIR / "phase7_5_retrieval_agent_manifest.json"
-)
-PRIOR_RETRIEVAL_AGENT_SEALED_REPORT_PATH = (
-    RETRIEVAL_AGENT_DIR / "sealed_report.json"
-)
-PRIOR_RETRIEVAL_AGENT_FINAL_REPORT_PATH = (
-    RETRIEVAL_AGENT_DIR / "phase7_5_run.json"
-)
-RETRIEVAL_AGENT_CONFIG_PATH = (
     POC_ROOT / "config" / "phase7_5_retrieval_agent_r1.yaml"
 )
-RETRIEVAL_AGENT_GOLD_PATH = GOLD_DIR / "phase7_5_retrieval_agent_r1.yaml"
-RETRIEVAL_AGENT_GOLD_MANIFEST_PATH = (
+PRIOR_RETRIEVAL_AGENT_GOLD_PATH = GOLD_DIR / "phase7_5_retrieval_agent_r1.yaml"
+PRIOR_RETRIEVAL_AGENT_GOLD_MANIFEST_PATH = (
     GOLD_DIR / "phase7_5_retrieval_agent_r1_manifest.json"
 )
-RETRIEVAL_AGENT_CACHE_DIR = RETRIEVAL_AGENT_REMEDIATION_DIR / "cache"
+PRIOR_RETRIEVAL_AGENT_SEALED_REPORT_PATH = (
+    PROJECT_ROOT / "build" / "poc" / "phase7_5_r1" / "sealed_report.json"
+)
+PRIOR_RETRIEVAL_AGENT_FINAL_REPORT_PATH = (
+    PROJECT_ROOT / "build" / "poc" / "phase7_5_r1" / "phase7_5_r1_run.json"
+)
+RETRIEVAL_AGENT_CONFIG_PATH = (
+    POC_ROOT / "config" / "phase7_5_retrieval_agent_r2.yaml"
+)
+RETRIEVAL_AGENT_GOLD_PATH = GOLD_DIR / "phase7_5_retrieval_agent_r2.yaml"
+RETRIEVAL_AGENT_GOLD_MANIFEST_PATH = (
+    GOLD_DIR / "phase7_5_retrieval_agent_r2_manifest.json"
+)
+RETRIEVAL_AGENT_CACHE_DIR = RETRIEVAL_AGENT_R2_DIR / "cache"
 
 
 class RetrievalTools(Protocol):
@@ -132,6 +139,7 @@ class AgentState(TypedDict, total=False):
     expansion: ExpansionResult | None
     candidates: list[CandidateObservation]
     candidate_hits: dict[str, RetrievalHit]
+    candidate_items: dict[str, EvidenceItem]
     decision: RetrievalAgentDecision | None
     decision_origin: DecisionOrigin | None
     selection_policy: SelectionPolicyAudit | None
@@ -832,6 +840,7 @@ class RetrievalEvidenceSubgraph:
 
         candidates: list[CandidateObservation] = []
         candidate_hits: dict[str, RetrievalHit] = {}
+        candidate_items: dict[str, EvidenceItem] = {}
         inspection_errors: list[str] = []
         candidate_seeds = hits[: self.config.retrieval_top_k]
         for rank, hit in enumerate(candidate_seeds, start=1):
@@ -886,6 +895,7 @@ class RetrievalEvidenceSubgraph:
                 )
             )
             candidate_hits[candidate_id] = hit
+            candidate_items[candidate_id] = item
         if not expanded_hits:
             inspection_errors.append("NO_RETRIEVAL_HITS")
         if not candidates:
@@ -919,6 +929,7 @@ class RetrievalEvidenceSubgraph:
                 "expansion": expansion,
                 "candidates": candidates,
                 "candidate_hits": candidate_hits,
+                "candidate_items": candidate_items,
                 "retrieval_ms": retrieval_ms,
                 "expansion_ms": expansion_ms,
                 "retrieval_request_sha256": retrieval_request_sha256,
@@ -931,6 +942,7 @@ class RetrievalEvidenceSubgraph:
             "expansion": expansion,
             "candidates": candidates,
             "candidate_hits": candidate_hits,
+            "candidate_items": candidate_items,
             "retrieval_ms": retrieval_ms,
             "expansion_ms": expansion_ms,
             "retrieval_request_sha256": retrieval_request_sha256,
@@ -1258,19 +1270,20 @@ class RetrievalEvidenceSubgraph:
                 "expansion": None,
                 "candidates": [],
                 "candidate_hits": {},
+                "candidate_items": {},
                 "observation_warnings": [],
             }
+        # Evidence selection is exactly what the planner chose (primary +
+        # its declared support candidates) -- never auto-padded with other
+        # candidates the planner didn't ask for just to fill up to
+        # max_evidence_items. Auto-padding used to pull in irrelevant
+        # candidates (and, combined with a narrower shared expansion at
+        # commit time, could false-abstain a fully valid primary citation
+        # -- see build/poc/phase7_5/incident_2_2026-08-05/INCIDENT_NOTE.md).
         selected_ids = [
             cast(str, decision.primary_candidate_id),
             *decision.support_candidate_ids,
         ]
-        if len(selected_ids) < self.config.budgets.max_evidence_items and state.get("candidates"):
-            for cand in state["candidates"]:
-                cand_id = cand["candidate_id"] if isinstance(cand, dict) else getattr(cand, "candidate_id", None)
-                if cand_id and cand_id not in selected_ids and cand_id in state.get("candidate_hits", {}):
-                    selected_ids.append(cand_id)
-                    if len(selected_ids) >= self.config.budgets.max_evidence_items:
-                        break
         selected_ids = selected_ids[: self.config.budgets.max_evidence_items]
         return {
             "traces": traces,
@@ -1526,14 +1539,21 @@ class RetrievalEvidenceSubgraph:
             state["candidate_hits"][candidate_id]
             for candidate_id in state["selected_candidate_ids"]
         ]
+        selected_items = [
+            state["candidate_items"][candidate_id]
+            for candidate_id in state["selected_candidate_ids"]
+        ]
         commit_started = time.perf_counter()
-        packet = build_evidence_packet(
+        # Reuse each selected candidate's own already-verified EvidenceItem
+        # (one seed hit, its own scoped expansion) rather than re-deriving
+        # from state["expansion"], a single shared expansion that may not
+        # cover every selected candidate -- see incident_2_2026-08-05.
+        packet = assemble_evidence_packet_from_verified_items(
             query_id=request.request_id,
             question=request.question,
             domain=request.domain,
             as_of_date=request.as_of_date,
-            seed_hits=selected_hits,
-            expansion=state["expansion"],
+            items=selected_items,
             config=self._commit_config,
         )
         packet_commit_ms = (time.perf_counter() - commit_started) * 1000
