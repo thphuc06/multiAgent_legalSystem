@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "fixture_set_version": "2026-07-30.1",
+  "gold_path": "poc/gold/phase7_6_verification.yaml",
+  "gold_sha256": "4180518fd59d0c802a26632b1f96f11fc350851d634b2051fe018623b12a3a73",
+  "config_sha256": "ae7656fb8842f4b43a7b4f6a9e01f033640f8d2bc321f8f9a895d5c119d28478",
+  "fixture_count": 53,
+  "dev_fixture_count": 24,
+  "negative_fixture_count": 17,
+  "sealed_fixture_count": 12,
+  "domains": [
+    "dat_dai",
+    "giao_thong",
+    "lao_dong"
+  ],
+  "fixtures_per_domain": {
+    "dev": 8,
+    "sealed": 4
+  },
+  "sealed_used_for_tuning": false,
+  "sealed_question_overlap_with_dev_or_negative": 0,
+  "independent_legal_signoff": false,
+  "review_method": "Codex-assisted reuse of frozen Phase 7.5 R4 questions plus a deterministic single-field corruption generator; no new legal targets authored",
+  "claim_ceiling": "TECHNICAL_EVALUATION_ONLY"
+}

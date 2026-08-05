@@ -1,0 +1,46 @@
+schema_version: "1.0"
+rule_version: "2026-07-27.1"
+seed: 20260727
+model:
+  name: "qwen3:8b"
+  expected_short_id: "500a1f067a9f"
+  expected_architecture: "qwen3"
+  expected_parameters: 8190735360
+  expected_quantization: "Q4_K_M"
+  expected_context_length: 40960
+  expected_ollama_version: "0.32.4"
+  adapter: none
+  stream: false
+  think: false
+  keep_alive: "15m"
+  options:
+    temperature: 0
+    top_k: 1
+    seed: 20260727
+    num_predict: 256
+selection:
+  max_input_chars: 16000
+  audit_probability_count: 300
+  candidate_signals:
+    - missing_inherited_label
+    - multiple_inherited_labels
+    - source_owner_domain_mismatch
+    - rule_signal_disagreement
+    - cross_domain_relation
+    - probability_audit
+gold:
+  minimum_items: 180
+  minimum_exposure_per_label: 50
+  cross_domain_candidate_count: 30
+  dev_fraction: 0.6
+promotion:
+  allow_llm_remove_inherited: false
+  require_review_on_disagreement: true
+  invalid_response_retries: 1
+thresholds:
+  macro_f1: 0.85
+  recall_per_label: 0.85
+  repeatability_exact_agreement: 0.95
+prompt:
+  system: "Bạn là bộ phân loại đa nhãn cho văn bản pháp luật Việt Nam. Chỉ trả JSON hợp lệ theo schema; không lặp nhãn; không suy đoán ngoài nội dung."
+  instruction: "Phân loại nội dung vào taxonomy. Mỗi nhãn phải có một trích đoạn bằng chứng xuất hiện nguyên văn trong input. Nếu nội dung không đủ căn cứ, trả labels rỗng."

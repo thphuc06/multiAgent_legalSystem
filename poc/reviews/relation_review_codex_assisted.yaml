@@ -1,0 +1,3724 @@
+schema_version: '1.0'
+template_sha256: 64f93a8b1a95c28896b80e02b4f041a994461c9bc2b7dc0398672da4cce9fea6
+review_method: Codex-assisted conservative sampled audit
+independent_legal_signoff: false
+decisions:
+  candidate:7b366a4006ce60f92827a4da:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:23ef306f884e3300acbfd4a8:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:f42894ce8ac2df4fbd1db31c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:391ecec774b030f79002fd2c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:32edaafeed495a94f1d61a6d:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:42df2fb72d96200f8a523952:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:4e1bd6016dd87d04bc738ce4:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:be8eb7b93959c9612a97c031:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:6da85c08f6df7b6ffbf303df:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:634d5462ca7130be9b235ae6:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:3c20bfb61d7666de733c0e77:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:9446445d063344148a6dd68b:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:98cee0dd69d3e299adcd044e:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:a28aeb006f4ff73f8b809266:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:ccad07dbe64a2698b341d95b:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:fa8f28d6cd6b917ee6e76501:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:42c312fb2ff4862e9a5c6301:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:45e4b7c75c7f38b5506183fe:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:0a80dbdc4773b36283df2e79:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8fba6e97e2a3a0d8b20ee660:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:79efebf705159ab4cb117dc5:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:0e128763d395b9d472f6fac4:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:cc7586e233abec6575b65496:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:f0192b1d2ea7c4023e46e01e:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:a5235ad996825969f15ab6c2:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:5d299ac4eefd6d5c9f593f2d:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3895819c848471b0509e0384:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:5fcd9eeb168aa596983b8497:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:feac53464395b5defce72636:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:52d8c9784e2c064b082e6dd5:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:44bb7fca0f8fb2be94d2f1e7:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:c496df8c138942d9c8e0a856:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:894dda5d51eea8645355140b:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:fbc30dcbdc9310202a34af66:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:998ae536d2f6d428f617ebb6:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:490d4326bbb9e72e3f35565f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:7d376fc478babe1ab226f469:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:bd3b2665be278ec5514d17cd:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:2fb8f704f5fc46c218c6808b:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:f8f0b7ecbe75b3c58e15bb0d:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:90a3c486d50c98495555eb40:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:b1f4d2cdfbb7c4510e446d08:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:1c28df5ac717fae6c008205e:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:1b736211ce8601023f003d06:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:35f202a1d0b1342c2a8cade6:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:9caa0f94f9a81e44e3ca1c88:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:d83909313114d8e36e732242:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:0c7eac0c93977b6afea2e22c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:9beb45abf9c6d5cd880da624:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:45bfa7fd3aa2760eb8f89b05:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3b5d3a1bcb95a077c0331115:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:d6895f3625d6c70819941e42:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:447057fb18161832788f1499:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:e5ff6177926ca95f959b0750:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:274c63b56fb4901c3b026570:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:a183ac4853379607b5e64d78:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:f2218126b0906dfdebc17471:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:6875d5335edd9022982ef752:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:0aa0c680041aa112c418d026:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8e5ee98fc2b315646d302212:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:e0c4b4289e8fd0482a1e4c88:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:9dfe8f93e31264ace0aaa3f4:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:61b1a3cd116bd5caacdada7d:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:997c3cc53403090d8e33f63c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:11917c145ddafaab756fbbd6:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:41ce045e73a319d090fd9ab9:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:48d5b41019d1a422734bbabb:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3b0add26ee2e475627866928:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:37ae29ec29c9e1e5dd0b0613:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:eff48d000385463863f971a6:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:dc6f0040d9efac62f20e10e2:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:9766521db04b664394b52cb3:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:c733463c862634b5bddd31da:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:638cd7e20ff0043a9f9063c0:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:1d1c7c0e0f9c2ee19dd53cc7:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:70c0479553c8a1b3abe14d9d:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:ea689525320b65fa604bf84b:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:f27015af7983a30f089340df:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:943fe67d14d6a962c348a9aa:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:2046220b34c52eee520424bd:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:b73bf7e1008b079599282d59:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:f14af8c0000f89e520272e28:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:81f2fc7e0d7800a3509c88a0:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:c73fec116c66a77fa7aae99f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:57a245af77f790af03875134:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:19da58f1242dcee50754d239:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:f18e6b16c97c3dae3c0eb245:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:f7f21a131c7bb4aeaf4984b3:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:08387d00cbd3613fbba8da26:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:2eb21cbecc9303ec664a86af:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:384a96e195c1e5b9d8a7e055:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:08e55910d6c73db8355f45ab:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:e7f81d2298adb1718797e969:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:1a100dfb71d22cb157e78b5f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:841a0366ec800e17daed362c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:fed093988358ecf245dcab66:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:aa7173e79ea86b66cda698c0:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:88698e9637600646c9b6d5bc:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:de76ee49e95fc26a82618acf:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:103cf76522090e0a5bbd85c7:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:7e433e66400f49fad85c4fd6:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:6f21049bd2640df8a573d767:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:b43403e9b85431627764d25f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:c37f8667bd5bbb0df7a1d8db:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:fbe61935be320d7a7fd3c5be:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3a1475cd74f4cba01e2cc3e6:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:92c04cc6bf5b85fcde0f02df:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:10d93b8a8db2441c17fbd633:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:fe10d7b036b31d364f02f572:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8531fac4ea574db7fc8d27ac:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:5f1014e25d09edc64d7401c4:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:4625fe762d541c8fbb90dbbb:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:08298b3b5ccf75b6ef98850b:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:76753443a3b2391fef3e717b:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:29fc02f9222116d28c060ad2:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:1f45ec2406b80afec3b35b2d:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:5810867e593e951c3d5dcf86:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:03fcd78470e26af5f90e0301:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:c2d0ba37bc4bdb4694b22de7:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:87f7fdacb0ea84f85f5e2c24:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:3a2b44627f51b7e66f00ae10:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:02fe3ceb60167f731f65b7d0:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8f0b601732576b690c54980c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:01a80fd01f630914f984fde3:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:0b852e443c7a2b328a66754e:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:87026938550e390b8f728718:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:02b504cb9d83a58625de1a0d:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:afcf1ad5b70d8e371507a477:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:aae70224c86f21a9f4f42a05:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:9b8d34166321ee002cde55e4:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:b2fd55d8dd401adbac102ca0:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:5de9337165b3cfc580887427:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:4955688cad20bbdbf59b54d0:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:1760ac8256328c813006fe55:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:0ac806434aae45f587d078e9:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:b7aa068265b2a8dd8c6e5912:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:7eec181f664ba1f0efba772d:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:b569c719c2613db624e8b0e9:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:60c01e7bf4da06bca0dc021a:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:6010ff2fb9ed27c0d1c50bfa:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:d1569d997413eae779441c5a:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:88a18945369bdf7381be26f6:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:741a331405a442631775602d:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:66aaf32efd33e69b44e752c2:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:8e9dbff6bf21c9e6184f9d35:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:c9015b0720c84cb88dc703fa:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8ac68a9e45cdb4104d9b1d64:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:4e42ec1058412b5381d82721:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:6eff3791da32307d581fb0c5:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:d069c6b936a17c478ef08b3a:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:b3cbea65c3c0d73c45e2793f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3124090e26d4778373893cee:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:4e95c324e3560b919ba31a5c:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:f60bb1aa8b83004e40542309:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:319a389d3eff7f738a670f33:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:bf203b17b7482b58f0b77e38:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:74c9f3902227ec92f5cb6476:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:9842f7112517af5d63fdec49:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:3e693883a832e1e7bf8b8648:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:cde1d78050e1036110a3c6f8:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:eeaaca717947eb80ffdb5978:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:1b51f1f5e48401977cbb2bd4:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:9e3a55b70190adecb7cd3134:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:cd81bae9229d49606525b395:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:4101fec5e907dbc2913e2ef1:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:1ac6ab041eebef5bc67ce70d:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:6af025830aac64018b1c3fff:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:33a5fb7cda6146db78c6280e:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:5b604a9a096f12a6f33f7dfc:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:c3b668688e37cd30c75a2458:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:963d757a0563f03c432929cd:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:e75fe7ad2257695db546feb0:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:8df984f990824cb3c1347b95:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:44c0d9290fc8f581e11448f3:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:d792a68f6782f410af2117b7:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:2d398c280e238d3d14c5bafa:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:21a6af88dcc07f75a59b27e5:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:d87bc8891ed256040f6e7720:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:747ff6c6f0594592d71aedee:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:6951a3e32b4d5da8baab5304:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:6f26765925a93d8365c888fd:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:abd4db2d8d24f32670c10b03:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:bb25f87c58a91b8aa174308d:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:09fedf8c3fd8959ae97c0c70:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3425e4c5084bafe2eef4aa03:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:d51f1ca39ef7bb13b7cf3051:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:379ad68e53f4f6c3ea3745be:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:1ccdaf2c9b9d554cac1bb0c4:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:1bcde42b672477d4ca1a41d8:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:2cf1df8d4260c773b8cc4c8c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:dfe3a21e2be68a3926603b46:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:ff539bcc6071dd96836c7b98:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:d97acf0bd243f3c9d3c22a06:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:7428d0a89d14b5efa8542761:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:ad480c04753608df759947fd:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:52d975eeb0a8c97b142fa405:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8ff6056ef8b0daf3cbd6fda8:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:e6cfa29d7aa8d2e936673400:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:38098e2515f5755f10bbb2f9:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:946eaeeb36e7151ebfe95b94:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:876840d3d651936135154a54:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:59eef744d326258231f1e401:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:9802f990985a859324f2a723:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:a3db1995c8970a84aac6edb8:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:164726564950ebbc948b9f15:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:c238021564471009038d8f28:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:62b94d26a44d7d901799642d:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:475c72c057c0ed55bca05601:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:e88f4290458ebb5a5dd8fa62:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:a59459b9365c35b117767592:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:aaf31e55a69fac8ab4b14c86:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:ee8a308a3b773fdee75254d7:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8ea0687701bb271be3f74238:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:30fe1c8f416c306405f01a14:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:d38354cc7b0b370ec29ae221:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:6549a049108035e33e294966:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8bc797da09160fc5690e1669:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:2ba9e7de4c5f3d6e8abaa60a:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:f9e6e6ddfd85f6bbc7ecaa25:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:1b779173b552bad6e8d4c3b8:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:dba1e9d5049947316839fa1d:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:5832e78faa285bc3d029a9ef:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:321f2f9b250d2b974d663125:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:85de99777e20655a6fe89101:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:0fbeb1742d69587dbc08933c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:44c1ce80b951734b7e2ab985:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:644d7aefa49be010aa201193:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:2909018567c78aa3801171c0:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:161956b46406f10b41bed85c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:93e8dd56ddfa55df43aff729:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3e5ff48740c3132f883cf594:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3cf1cc7651d6ed260bc05631:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8f31062533e2f5a39c2b2154:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:e5e325be019530edc07d4e67:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:96ec1e81a3b8b97127b07c5b:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:1f249a4d454ff0e08db0171a:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:2fe7c76df8c53c1feb1ef66f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:039802131b28d90eb85552c7:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:2b37fb5e76c2a6c57ae13eee:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:99e1840402d126694b3501d0:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:b84d7f35eb7ca59f033b17a1:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:02f9b6355d31635e0e36afc2:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:f5ba7b2117d09d52b02d3571:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:bf61fda663cf61c3f1416288:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:b7c51a6170373df70bec613a:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:256ca8f21c9b5cecbb4fbee0:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3053f67ebb22c01b07d6c78f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3cb28ba4440a97b57156a464:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:0319722acfc4233dc2d9b57c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3fbc724587630f8e76e5e2bd:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:7bd73a8b41f0ef5781607c88:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:78f636110ec2eae6c9968cca:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:c2805e5885ec0ce261174b14:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:4e2331c6fd8e41d3657cef78:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:7c6192c41ed83bdbcc330122:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:7dd30a1cb95f689329156564:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:de4b99edab78eb7ad5dfc2c7:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:e0170f8d6036bd78bdfe3fed:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:7aad0ca517abbafe7fce6384:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:d00eaeb14fbde5fb7bf0f06c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:94d967339ecd768c843856f0:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:b4d95fcb2dfb67a722d0283b:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:56811e23c4d2ebf583e059ff:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:acca80c24012e411bfcc9a8b:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:68a469830231b5435e4c1257:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:a30c125554de4e6d64a6f937:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:acae9c816ddbff2964440ea1:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:d63cd02d44be7fa0e0ce9b3a:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:784c39609364689baaf808b9:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3fe50e8229191e34f060013b:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:19e02a3e22d5c16c2401803b:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:dd81a269eda68828d9802fc7:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:bcfb2ff48c6a3be7abc63cba:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:706d5e3a8461e52d503c2b66:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:f998fd254a759b4302d40ba1:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:acea24c3dd4e5aa777458d29:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:ece97841243e3be5f92682d8:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:5223022be5a2a9c815668bf4:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:7d6654cfbc6c37b9f6c686e2:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:ebdc925381692b0a0381f4d3:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:aa002d932df9bf64f4c2c2d0:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:b093a79663bc5ba10a22d9e3:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:5cedcb9eb7329408cfaf33e9:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8d3b6404f2ef1c4787b12b85:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:d10254ede85a97a041c4854a:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:33c725d3080bf6a00586f545:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:d188b3ca2e61822161e1ab52:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:87b90dbe75c984151038d6f5:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:24f027bb18b9d8cb3fdbf797:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:6bd8675a812cd642b2c59c75:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:81c932381423a205f4cf4028:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:63c88574264d16183bf74729:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:026a94a269449557a835baac:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:d6e138a1a045c7c426bb7fc8:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:441a2ff7e1260c94b9cfb087:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:a5994e0b3909447161f6b0ed:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:f89a6292f1475b06f7d45021:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:edeeb63b1e9ba034ec4d22d7:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3fd025666f93158f3bd66341:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:9325c3b22b94dfb74773afca:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:98ec4a1fbf61176c8531261f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:410d31f4fb53a76a0d83d4d3:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:272b12bcbb7349e9d273b36c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:4ed8d07d7462c8db9341e70f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:3576548d4148452a04283c76:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:4309e663c6df06b7bae7b0e5:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8c803a6a46827ae395bdaa62:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8dacb6019ecd7d70f1cb4be3:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:d201548de4d094ec9be37789:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:4847e1caf70a26b956707186:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:b5fb77948846b7b0f5c1a869:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:8f064158f2a43a7f5f2fca2a:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:bde4f6af73e99956b37961de:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:6fdf66d2009f6371a9de669f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:34696104e6898b18dd659635:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:f16ef411df0b83a3adf8d2e5:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:5adfb701dc1ed9eafb7786e3:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:81114ba661bafcb258ba500c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:f52cfd15bc5342699ea9b2c8:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:036f91384ca3a1feb4c9a211:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:edfe2d465aa217f5d114f493:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:7355d2320e1ea6df2b29a242:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:edb403caeb6f99590af514a4:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:4b1a74d6a11598542f43ef93:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:fb00407d92e0b5ee97f3bab5:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:fcbab4641d0acabe242bf783:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:0b8441e63d54b325aeba11a3:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:7f5a36084cbe5f49be3404cc:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:4a101e47b2c7d9de1a916cfa:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:f4d794f6b9b6d31b129a1868:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:1998ec24331cbe995221e058:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:d864a5db76b6859f9b052605:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:f9d55e74ea9b7bdadb37f405:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:90633d880c32e1216d2c0632:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:1333e94e4138800570a3f7cb:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:2c9b70d9b25b790bd467abfd:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:a6e3989e0e0091e119791654:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:1d01b5a5ade4982e73b6c81d:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:50eb38cde0950f08517bf0ac:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:c1ddd74ed3fb859d5550f16e:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:a12a900fc95b32a99830ff0c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:08bff1a4a9ff26f60625955a:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:73935ed70c941059f3189d8b:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:71e13072576611682b77df2f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:316aba3e65a5ea564c02a2f0:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:91174a333721fa88aa53159a:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:2a6ab07c96d8034af6c70b5d:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:435b9873101224666717bb17:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:0f2e90ddb8101282073de368:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:60a13da7ee07cccc0d839ed1:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Conservative abstention retained; target/source or operative classification
+      is not uniquely supported.
+  candidate:415b2abd744469abfe524901:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:db418e838b0e55393b947fef:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:c1ae0c33880ae3f530efb62e:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:a7eb197e6c86960905c0f6c3:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:93dfa463014b4f21b1397bfd:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:377c9e0844eebd2e1e55f982:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:2b2ee7a74fa2767f1809cdaa:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:5b9385dbe25330b86bf5cc2a:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:db429d9ada1421229919609b:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:999f14a87595cb49a5579bf3:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:05bfeedd31e2e2ea58ca6c91:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:f9b10ac5726050bc04b12614:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:fb3afe35e41112c73567e285:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:86eaa117051b986ea070b1bc:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:74732e1ced3ad8706f090688:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:24c1ec8fc711200d552a02a7:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:b74f0c2cfd87c23efd48796e:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:5c2f0f1df48dcd1407f71092:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:26195e31f75ec37fe2da6529:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:b385aa26c9da46c0ac60de69:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:bbb3a6eaa5418cf3b3786597:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:fdf006fd19fdb60f258ad39d:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:e4e0d9fc9847702119ca468d:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:77cf7e8109c16a7b31d7b0ef:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:afa9b7b80afdc2647d2e8d73:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:73666914ce30a5fe525ba3af:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:007442f57a5e870543b09a02:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:bcadbb04db9cc53f61fca2cf:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:fe291e1ae13649db6c0d509b:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:1d55ce7afad5234379c13a5f:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:eb1d824938891dbe2fbb7204:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:476f8e7a5affc6a66fa42d49:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:b7171c68040b850908525d66:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:05afc9c1a8e032990ba44ce0:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:c7c413795feb36a519365c48:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:d4219f34fd7158dfa547ad7d:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:98f76650ab2db302c640da93:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:6f6dfefdc1dce1736695da4c:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:6cc901175527d40a3ba70367:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:6ec72da190fb4e7852594655:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:b74316c2f886e744a23838d5:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:720260f36cec4ea330b362db:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:1fd424e7df85844de575d85f:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:5c35dd712e58d23795500b97:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:9af1226397fb787624dd5448:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:82a22527a93b48ffcf2601ec:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:c2f70d88a5d83c8c6d295863:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:fcc5eb761a38bb6cf2b9f88a:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:3ca472048fa758cd25a38a82:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:6a88ee890c2ccafb8f808188:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:ae82b1bca4e8b774694c3e81:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:e953c5bd95128fbb1babe280:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:c21b05e94f7f717fefa6be72:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:4647931fb465cc552269f23f:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:3ae743f2e94f65fb913408e5:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:d7c252bc12a5ed24656da091:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:5d5234f1ae214c3f8b98f41e:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:1848e0d9ee216e2eff0b9778:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:c196ccd1c01681c3f1d3d862:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:21f8a751b9a5d9bf341e9304:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:5711bfe044dbf27c1976d17f:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:cb485e47db337a8a0666bd84:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:b56a939d54e320f460cee420:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:9d3a6e5942d16b107100b9dd:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:ddf8ef5915736de947090417:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:c11121ffcb20f583c4b3cc2d:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:ce3ec54bfcf05e833bc83060:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:4fe9c7ea7f104b7a04164f75:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:dee405d74a31ea89fc4066b2:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:a0fb9fc52c8dbe2d0e5e9cd2:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:eed709994d3d78b37cfde5f2:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:4bb1916f43c2d9e4eaacaed8:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:835aab1e7b7c309c3e88a6c9:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:585d925a329e3b3f06931f5a:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:2a8c5b6691c9a080f7651d00:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:c6d8dc1eff48b348a8782649:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:d2f5cae1bdceed18d45b1996:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:2c69ae570bbf33d4e35e1f23:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:b19108c2e647c0248f1bb9de:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:674d343b01a90603f91f6ede:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:7fb14c513b0f5d6cc73006d1:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:2eaf2fe621b800d4ce13c4b9:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:57439d77d882f347b59288bf:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:c21468b4fe4e8d67ee92a11c:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:19a20e861fe1fa6f5401f4b3:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:d63f0f01c179e85d5c41164d:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:971f24152b941b8086116395:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:6654f722064fedd26f94fdea:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:96a396f641b46ad732cfe5e0:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:0d9964d8077d52182eb3f0cc:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:e27d4819c92de735610104be:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:8f88def1f2336c61065713b7:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:60a63c8cc3ff9b2737b24cd9:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:b0e25e57f06de0520d2be9cc:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:567a98dc69fc0229ff9c12c9:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:5ce8b75f6e779ea91384954e:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:d84478bc78e21ab8aa276d96:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:65c42bc521911309ee2b0f2c:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:21f4980e2953021a63c043d2:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:ba179d38fc5524050dcf267f:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:464c31ad8d30448955aeecf6:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:7fdd91a6cb137ebe64ebbe32:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:5f1b69b83a17491bd60bcd92:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:039470b60d6d8036d56af147:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:9b7d0aa98f45e58375428f8f:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:c4bcc8816d1e2a789e494325:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:9701066274d2c98b83cf6ba6:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:05f37c7536afed0747ce2ca1:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:433cfbc9a56a0dcf4250e674:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:fe19ef193044074573f4efb9:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:4672e42acf1a98f6f01799a5:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:09457729ae109e3778fb627a:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:1be0c836efae17aab389dd93:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:e671ae96985d9a70cf03d7cd:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:4454a6c1ca632ea982861458:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:fea14353db87bc8259d4341b:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:dd87ead8e83739098483fa5e:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:fc4b006e6c5d339b862f0536:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:8f98526f8d9356b3a50dd857:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:1c91ceba9374bb18166a0d60:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:81e9c63cf60b1e192c3e9f8f:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:f52bdf97950a4abcc5a6f204:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:730f6dd30b5ff7caf752a4c9:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:d6542c5657aa2c950135a37f:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:61cf314f42d1fc7882d43cd8:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:41fc51fc36b8b33761ea56fe:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  candidate:14b7b9dfe12a89508546dee6:
+    action: approve
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: Codex-assisted confirmation of deterministic strong rule and unique endpoint.
+  probability:525c2f7830a817648e0c3acd:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:fc10b5e5de0964d36853a544:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:e44cba5adbdd327ba7503322:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:bc03794ba5a9a08f7fb4791f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:981f62c733ac958a77694429:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:5edeba499b05b4d4a82f81c0:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:158cdf1a728e6ee1f516ce83:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:642e7776b41d5506c623b7ca:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:5da70cf5ad02554b4f8377ef:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:d96424059098c2f64d40fc3a:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:d5f4dd026acdff9d3620d9a6:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:d1779ff6c8e393191f9a8ecc:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:03e62129908097f7d12891ef:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:5a4892f4bbb3e22e9adca294:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:8a631486626ba71edadce2e4:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:4ccd94bb9cefa3d9c758740c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:5fd40e52e5afcbf02eaaf085:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:ee1f7a73d45256924aba72ce:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:c2bc102c2aa0cec8309070a9:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:24656340a3ddfffdd74bf289:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:58e4abee97f2d71e79ce1de2:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:2abb15b7fe2bbd010f6b8008:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:170f8b00ff68bb23dc6f8e88:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:ed169806c320c5ac5117c197:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:f1805b443ecb74736e206d59:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:b09cdb65db90fd6a8f3f39c7:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:1f57db1b74e4cea61463a80f:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:e2be45f21b51360811afbf78:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:96d46dfc139c12ff1bd86da0:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:8ac7ffa545693f3cdc99cde0:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:a56c602642a5a184959f9108:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:ef7d8ad6db28b92e683253eb:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:d04939078b7825b23713eec7:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:53a29a8ade0285c559993daf:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:7e338427d26a7b71fce181d8:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:df5a48b18fabef04b598b3f8:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:01be9a0cb5ec00482fdf7240:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:01cdf36da29cbe8e3a2d5898:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:5fa618c236487480b2d9d912:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:fc8faf22739d1d2b892e5a00:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:09f879fc27a43a5e4cd9371c:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:1f309d39763d877fd1f7817a:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:67c90c4786935de1a7d28b59:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:2b475092b1a58248ebf76f22:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:bc3b55282dc3491897a7eff1:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:79df18004c7d013ad2faaad4:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:9f46b00b6a90151090f28976:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:b50f847d3fea81fe69f06310:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:e1e7687a067e3923c86519da:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:db4543706cb260d3a6811f18:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:52541ff4e56886c1361a3cf3:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:02eb37993fa8f93de6318715:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:8306d11a5c921f6ba1954576:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:ea74b1a4464cc1eee2d5d55d:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:77167f77fd86ded2c42e74ae:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:1590b943d9570d6d4d783af3:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:2d2fba4d90367922ef2fffe7:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:ad66f9e0365f08dc2c1fd778:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:258d17ba23cbac12e6365469:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:c2b8131fca300b6147019722:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:31fae15b7e76051cfac56432:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:a86ffbacba9f9e96763a9e6e:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:1f3c24dd2424428cd96dc8d9:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:47023f72074b4b6fdd4254cd:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:4df83d06393095631cec6c03:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:07e56cb48796245da08779b2:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:ca299b6ace56caa0556b3bd4:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:8d2508f39cb214e980877242:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:f2d219b1b14b19fa1b05dc35:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:0ec64e5c7b89356fe2c3bd00:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:e433c341b7809fe8c05b948e:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:6349eee4df7eaafbd501edd4:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:89f6c6522b2ace72d90a11c8:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:bb713bc393d8262146193ad3:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:969095e1bf409af6ede1e9f2:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:c24a3f4fb7ff1c36bd6d55dd:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:e4c39805945a7b44c5be99e9:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:d12a51cef18092aeae1d1725:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:3cc5fee57cc6ac0d10149768:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:90fca52f913b5216cd6a7d46:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:2c44fdb61f5a12c3ad170982:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:d289b35cb6073b57e19d55fb:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:ca3c953a165773627d906a82:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:bf0b04913f3f38644a034f05:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:6c619fbeac664cbe2c3329f7:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:3bddb1f3c4883d31944b5b3a:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:bb93ae047a985bc778cd9ed2:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:306247a032fa164b66c9e341:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:01830a0b25ef089c7dcb897d:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:e319daa36d206725da7426e1:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:319232068241cf7f6108a046:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:ceab0b9a21bcc04cb1507514:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:2110ec6e2209582f5d7ec626:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:67c049f8c22ea9f37b1c8418:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:1d4e622b62a73828f08458a1:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:0752f3f73b4a19393981ff52:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:25ac2685d32232df1fcf8997:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:8bce09d88ecd4cc09b2b7d17:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:8b4617d96104918cd8d76f0b:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.
+  probability:aa70e32c2d970dcb6766e942:
+    action: reject
+    to_id: ''
+    relation_type: ''
+    reviewer: Codex-assisted
+    notes: No explicit reference/relation marker in probability sample.

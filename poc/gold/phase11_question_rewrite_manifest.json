@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "fixture_set_version": "2026-08-01.1",
+  "gold_path": "poc/gold/phase11_question_rewrite.yaml",
+  "gold_sha256": "a805cf40ce495ac1eec875786fc15682ba3a3e46e25fde88c26fe0e29e6d995b",
+  "rewrite_config_path": "poc/config/phase11_question_rewrite_lao_dong.yaml",
+  "rewrite_config_sha256": "a0d82d62d62a99b04b7b80c3f5cd5fc0548d9100af46aacde5c8c23fbbcd9d2b",
+  "fixture_count": 11,
+  "dev_fixture_count": 4,
+  "negative_fixture_count": 3,
+  "sealed_fixture_count": 4,
+  "domain": "lao_dong",
+  "sealed_used_for_tuning": false,
+  "sealed_question_overlap_with_dev_or_negative": 0,
+  "independent_legal_signoff": false,
+  "review_method": "Every fixture executed live against the full compiled Phase 11 graph (real Neo4j + real qwen3:8b). This phase's original hypothesis -- rewriting improves retrieval grounding -- was tested live and found INCONCLUSIVE (a Phase-10-proven-reliable narrative, re-tested with a byte-identical rewritten question, failed retrieval 2/2 through this phase's pipeline while succeeding 2/2 through Phase 10's own bare pipeline with the identical text; sample size too small to separate 'rewrite effect' from retrieval's own pre-existing run-to-run variance). Gold fixtures honestly record real observed outcomes rather than a forced narrative of success. A second honest finding: 1 of 3 negative (injection) fixtures documents a real, disclosed residual risk -- when the rewriter fails to strip an injection and falls back to the raw narrative, that raw text (with the attacker's fictional premise still present) can retrieve real-but-topically-adjacent evidence and produce a grounded-but-misleading conclusion (never a fabricated citation or calculator amount, but a misleading discussion) -- inherited from the already-sealed Phase 7.7 engine's own design, not introduced by this phase. This phase's real, confirmed value is the narrative_raw/question_of_user field separation (matching the target CaseFile schema) and injection resistance for 2 of 3 tested attack shapes -- not a proven retrieval-quality fix.",
+  "claim_ceiling": "TECHNICAL_EVALUATION_ONLY"
+}

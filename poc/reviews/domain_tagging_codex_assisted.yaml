@@ -1,0 +1,829 @@
+schema_version: '1.0'
+template_sha256: a77c8b637c5c4c28ed4d0f554f87a95ad54db01a4c77aa69b831faf782d0309d
+independent_legal_signoff: false
+decisions:
+- node_id: phien_ban:dieu:132982:main:1:132982:c80d1c32abe7
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:132982:main:24:132982:239d83ac9d18
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:132982:main:30:132982:ed9f4cf6a4b7
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:132982:main:3:132982:1702d5db9bcf
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:132982:main:7:132982:9cb57ae11bb8
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:139264:main:113:139264:ccf3c9678e30
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:147168:main:6:147168:d8a3f2a34346
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:153339:main:1:153339:d9c4c0df4210
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:153339:main:3:153339:5c13aa973959
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:169363:main:87:169363:4d218a6d29b3
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:177815:main:93:177815:2c6fd8cd7f9a
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:21872:main:1:21872:4c6aea4609ec
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:22059:attached_01:12:22059:70514deaebd2
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:37502:main:4:37502:ef1fb272f640
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:dieu:77481:attached_01:2:77481:99ffd72534ba
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:112966:main:3:1:112966:1e768183efed
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:112966:main:6:1:112966:1522ae5444a9
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:112966:main:6:2:112966:21f969a7157b
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:112966:main:7:1:112966:1d79a32fbd75
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:112966:main:8:3:112966:b46c095db06d
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:117408:main:8:2:117408:9a0bace7c0f8
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:131163:main:10:4:131163:04b12ccf91f1
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:139264:main:177:5:139264:15196ea3e8a9
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:139264:main:46:4:139264:916321847e56
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:140152:main:12:6:140152:c6f3c83a8bd6
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:140152:main:21:2:140152:953926c2aa09
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:140152:main:28:4:140152:478286fa02ee
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:140152:main:37:9:140152:72a8aefeeb43
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:140152:main:49:8:140152:095c0265ecd2
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:140152:main:4:3:140152:040328946a32
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:140152:main:53:3:140152:22e7e2cd1c63
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:140152:main:53:5:140152:d2de12970996
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:140152:main:67:1:140152:eb390bbed3d4
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:140152:main:67:2:140152:9f5f88cdd0ee
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:140152:main:69:2:140152:68ee6dadd90b
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:143375:main:7:1:143375:0c64364b2493
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:147168:main:10:5:147168:764fafdc6606
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:147168:main:11:6:147168:cbd96d80e39d
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:147168:main:13:1:147168:3c3a21ebe5a7
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:147168:main:13:2:147168:0763c8bfed06
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:147168:main:2:2:147168:89938085eb21
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:147168:main:4:3:147168:a6fd8d0ff6a1
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:147168:main:7:6:147168:fe1816864656
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:147168:main:9:1:147168:b418718c1310
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:152668:main:77:2:152668:3f05c960a938
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:152668:main:91:3:152668:0abb0fb6bd05
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:153533:main:1:11:153533:840652526c8b
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:153533:main:1:5:153533:38536cb83da4
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:153533:main:2:2:153533:2d6cd0a6aac7
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:153913:main:50:3:153913:06d7ed97c7d5
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:153913:main:53:1:153913:a851cceb6594
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:153913:main:58:2:153913:fd6c44a7c424
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:15740:main:1:1:15740:1ea54d52d3a6
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:164975:main:10:2:164975:669003bf4c3c
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:166651:main:3:17:166651:122bdb81ddb6
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:166651:main:3:1:166651:abb48cbd80f5
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:168670:main:5:1:168670:6153d2d8edc9
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:13:2:169363:bd638797136d
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:14:2:169363:6ad88dd11521
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:3:1:169363:b00bfb1ac9a6
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:3:2:169363:becfb6545b22
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:3:3:169363:307d88172e1c
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:3:4:169363:43e670fe2474
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:5:3:169363:252389adb623
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:5:4:169363:5adad8047b0c
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:5:5:169363:5dd4c832b7ca
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:83:3:169363:98c98da588aa
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:85:3:169363:35293f0bfe6c
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:88:1:169363:888159f7e4bc
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:88:5:169363:65f7308a1075
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:169363:main:89:2:169363:22365a9f9c84
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:170620:main:29:1:170620:744c34d62a43
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:170620:main:30:1:170620:05ed4e29881b
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:170620:main:43:2:170620:ca042b67b296
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:170620:main:74:3:170620:ba8ed25fb202
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:170620:main:81:6:170620:b3344688d176
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:173067:main:38:1:173067:91a1fd99ce79
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:173067:main:65:1:173067:3ffa74a1cd24
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:173086:main:24:3:173086:a7919446ec31
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:173086:main:8:2:173086:d9717e60a41f
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:173114:main:23:4:173114:f83ce93d7053
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:173920:main:20:5:173920:1dbeb336f478
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:173920:main:41:1:173920:ba5dcad0e4c6
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:173920:main:54:2:173920:553c513f49c9
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:173920:main:7:3:173920:bebb9a1987c3
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:173920:main:8:6:173920:4ff9bdfa86ea
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17405:attached_01:5:1:17405:507efe8b296e
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17405:attached_01:7:11:17405:1dbb923c0dd8
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:109:2:177815:4501f723cd19
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:109:4:177815:03e2d1eda330
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:124:3:177815:b4537d83f07b
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:157:3:177815:27cf17ef79b3
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:172:5:177815:ff4f1d3331d7
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:201:3:177815:1cdd40e2655e
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:232:2:177815:15ff1a20db23
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:252:1:177815:7ae8872a949e
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:252:2:177815:171cf73f4231
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:27:2:177815:2fbec92f409a
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:78:10:177815:6c718ba97aed
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:79:10:177815:8fceb14405cb
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:79:15:177815:1cf67a8d7d4c
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:82:6:177815:d2f3bde71a28
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:177815:main:84:4:177815:916321847e56
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17846:attached_01:24:2:17846:41bc07b99f13
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17846:attached_01:30:1:17846:045c84495564
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17846:attached_01:30:2:17846:4e4cb1f69b08
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17846:attached_01:31:1:17846:b6626544dc0d
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17846:attached_01:31:2:17846:30e300fef23a
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17846:attached_01:33:2:17846:498a086b4dd6
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17846:attached_01:33:7:17846:597eb4cbc511
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17846:attached_01:34:2:17846:cce140cedc5a
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17846:attached_01:36:2:17846:c3b21110d6b2
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17846:attached_01:38:2:17846:83918c60db63
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:17846:attached_01:40:2:17846:37f560dabd74
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:178604:main:10:5:178604:e8a4de5ea891
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:178604:main:9:2:178604:ce39795311c8
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:179198:main:20:5:179198:4d2513f234cd
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:181906:main:8:6:181906:d9b715c6059c
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:184625:main:4:5:184625:0ce6f6182f38
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:22059:attached_01:7:3:22059:6610495301d1
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:27014:main:5:3:27014:1fdec3462fb6
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:32833:main:101:3:32833:87995655591c
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:32833:main:10:2:32833:2b1aed211a55
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:32833:main:142:4:32833:71ce14d48f07
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:32833:main:170:3:32833:4f07ce43a824
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:32833:main:29:1:32833:099c6bfd998b
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:32833:main:5:3:32833:2ef1a744836d
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:36140:main:19:1:36140:601cd74a8887
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:36140:main:19:6:36140:1459bf022420
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:36140:main:20:2:36140:fcaf6ef42814
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:36140:main:20:3:36140:0e83358cb9a2
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:36140:main:21:2:36140:42fbf4bf0b02
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:36792:main:17:2:36792:c879985688c7
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37344:main:9:3:37344:3b0c5eb6ff67
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37654:main:19:2:37654:a944a1a10fa9
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37654:main:6:7:37654:941f13011800
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37656:main:10:4:37656:de73c838872c
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37656:main:20:1:37656:52e09c8445ce
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37687:main:25:6:37687:4e88252d8491
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37687:main:57:3:37687:c6a3603a3ebc
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37687:main:61:2:37687:44c12bc4da6b
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37899:main:11:7:37899:c608f1c46092
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37899:main:12:3:37899:f3aadcabd332
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37899:main:31:3:37899:daabb058b2e2
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37899:main:34:5:37899:1471ff0316c7
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37899:main:46:3:37899:2268412b9967
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37899:main:55:3:37899:7845c8fa3375
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37899:main:60:3:37899:e288f3d38fdc
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:37899:main:74:1:37899:a65450eff969
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:38405:main:24:1:38405:f6cfbbd7de35
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:43651:main:1:1:43651:64202c390bbb
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:48245:main:24:3:48245:cb0a0c168e0b
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:48245:main:26:3:48245:05c0d959a82f
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:48245:main:27:1:48245:3da8b6cab0bf
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:48245:main:28:3:48245:213dbf19913c
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:48245:main:30:3:48245:4fbf81a2bad7
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:48245:main:32:3:48245:5d1cf4581c4e
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:48245:main:34:3:48245:aea58e4312d8
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:48245:main:35:1:48245:fe89383e136f
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:48245:main:36:1:48245:af12cd094118
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:48245:main:37:1:48245:13d5e517e7bf
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:60881:main:15:5:60881:3fff08c53877
+  labels:
+  - dat_dai
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:77611:main:3:4:77611:624794511282
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:94000:main:2:3:94000:36246b06f022
+  labels:
+  - lao_dong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.
+- node_id: phien_ban:khoan:dieu:9725:main:5:2:9725:328b80901ba5
+  labels:
+  - giao_thong
+  review_status: approved
+  notes: Codex-assisted conservative review retains reviewed inherited labels.

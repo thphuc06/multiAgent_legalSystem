@@ -1,0 +1,582 @@
+schema_version: "1.0"
+query_set_version: "2026-07-30.r1.2"
+seed: 20260730
+review_method: "Codex-assisted source-text target freeze before remediation execution"
+independent_legal_signoff: false
+sealed_used_for_tuning: false
+queries:
+  - query_id: "labor_r1_dev_manager_probation"
+    split: "dev"
+    domain: "lao_dong"
+    text: "Thời gian thử việc đối với công việc của người quản lý doanh nghiệp được giới hạn như thế nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:139264:main:25:1"
+    expected_dieu_id: "dieu:139264:main:25"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:25:1:139264:8446de7fe3a8"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "8446de7fe3a8f992fbea5f2a73428dab487ff5199a72b231a882a720a48c9b98"
+    provenance: &provenance "Frozen Phase 3 version text and hierarchy; Codex-assisted target review"
+    review_status: "approved"
+    reviewer: &reviewer "Codex-assisted"
+    notes: &notes "Technical retrieval target only; no independent legal sign-off"
+
+  - query_id: "labor_r1_dev_normal_hours"
+    split: "dev"
+    domain: "lao_dong"
+    text: "Thời giờ làm việc bình thường tối đa trong một ngày và một tuần là bao lâu?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:139264:main:105:1"
+    expected_dieu_id: "dieu:139264:main:105"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:105:1:139264:2d475241f42b"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "2d475241f42b3cd4ec6d2590183e3cfaf0040ee146424c88e1bf45e6e80d1b08"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "labor_r1_dev_overtime_conditions"
+    split: "dev"
+    domain: "lao_dong"
+    text: "Theo Bộ luật Lao động số 45/2019/QH14, người sử dụng lao động phải đáp ứng đầy đủ những yêu cầu nào khi sử dụng người lao động làm thêm giờ?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:139264:main:107:2"
+    expected_dieu_id: "dieu:139264:main:107"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:107:2:139264:729e43fd0809"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "729e43fd08095a9a0db7e7c66939d80f7aabb0f911500558d7c2f39e077aa957"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "labor_r1_dev_weekly_rest"
+    split: "dev"
+    domain: "lao_dong"
+    text: "Mỗi tuần người lao động được nghỉ liên tục tối thiểu bao lâu?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:139264:main:111:1"
+    expected_dieu_id: "dieu:139264:main:111"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:111:1:139264:d4b0e0846eab"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "d4b0e0846eab0c9cb5ff821b524fdb9a9a3d52e2f87fd943737d77a54642f212"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "labor_r1_dev_foreign_worker_holidays"
+    split: "dev"
+    domain: "lao_dong"
+    text: "Lao động nước ngoài tại Việt Nam được nghỉ thêm những ngày nào ngoài ngày nghỉ chung?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:139264:main:112:2"
+    expected_dieu_id: "dieu:139264:main:112"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:112:2:139264:555beeea4ac2"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "555beeea4ac2bd475ebf131489ea2a0a700a457edff04f1de0a19ed893409cfd"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "labor_r1_dev_written_work_rules"
+    split: "dev"
+    domain: "lao_dong"
+    text: "Từ bao nhiêu người lao động trở lên thì nội quy lao động phải được lập bằng văn bản?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:139264:main:118:1"
+    expected_dieu_id: "dieu:139264:main:118"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:118:1:139264:e19a90e90149"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "e19a90e9014903f15dcb5188058382fbd7d34dae45d88985f52d1c98e8b2d330"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "labor_r1_dev_absence_dismissal"
+    split: "dev"
+    domain: "lao_dong"
+    text: "Tự ý bỏ việc bao nhiêu ngày cộng dồn có thể thuộc trường hợp áp dụng kỷ luật sa thải?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:139264:main:125:4"
+    expected_dieu_id: "dieu:139264:main:125"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:125:4:139264:3a4093554b07"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "3a4093554b07e75b3767ba185f9ec746b128bac2a3e4490406a14e1116c4d0ac"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "labor_r1_dev_female_worker_breaks"
+    split: "dev"
+    domain: "lao_dong"
+    text: "Lao động nữ trong thời gian hành kinh hoặc nuôi con dưới mười hai tháng được nghỉ trong ngày làm việc thế nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:139264:main:137:4"
+    expected_dieu_id: "dieu:139264:main:137"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:137:4:139264:1771fde4a854"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "1771fde4a8542d682ae4793066346d6a287c1f260c306efd03a9baef85205320"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "traffic_r1_dev_seat_belt"
+    split: "dev"
+    domain: "giao_thong"
+    text: "Người lái xe và người ngồi trên ô tô phải sử dụng dây đai an toàn trong trường hợp nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:170620:main:10:2"
+    expected_dieu_id: "dieu:170620:main:10"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:10:2:170620:38243432d4b8"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "38243432d4b8137d1fbf70a9a2184d00dbccdedbc81128b0a3e925b92d1d838f"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "traffic_r1_dev_signal_priority"
+    split: "dev"
+    domain: "giao_thong"
+    text: "Thứ tự ưu tiên chấp hành các loại báo hiệu đường bộ được sắp xếp ra sao?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:170620:main:11:2"
+    expected_dieu_id: "dieu:170620:main:11"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:11:2:170620:f08f4eac6ba8"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "f08f4eac6ba8a4fa5250a6cb8e2040478d9321228c088dc39841eaa164b48c0a"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "traffic_r1_dev_lane_change"
+    split: "dev"
+    domain: "giao_thong"
+    text: "Khi chuyển làn trên đường có nhiều làn cùng chiều, người điều khiển phương tiện phải tuân thủ những yêu cầu nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:170620:main:13:2"
+    expected_dieu_id: "dieu:170620:main:13"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:13:2:170620:dd1b73084dde"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "dd1b73084ddebeb90fb4c6ed0c253823dcb7257eddba1a36f431c1b66f904cc2"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "traffic_r1_dev_no_overtaking"
+    split: "dev"
+    domain: "giao_thong"
+    text: "Những vị trí và tình huống nào không được phép vượt xe?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:170620:main:14:6"
+    expected_dieu_id: "dieu:170620:main:14"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:14:6:170620:e0e42a5a2fd4"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "e0e42a5a2fd40bf1ee90b857bac9215fddea814e98a93bcb666bc14f32d4c686"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "traffic_r1_dev_no_uturn"
+    split: "dev"
+    domain: "giao_thong"
+    text: "Xe không được quay đầu tại những vị trí nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:170620:main:15:4"
+    expected_dieu_id: "dieu:170620:main:15"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:15:4:170620:4526d6631b22"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "4526d6631b22fac4120027c1b055ddf1c7b2fa4e32318877c6110702aef8ae4a"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "traffic_r1_dev_road_signals"
+    split: "dev"
+    domain: "giao_thong"
+    text: "Theo Luật số 36/2024/QH15, báo hiệu đường bộ bao gồm những loại nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:170620:main:11:1"
+    expected_dieu_id: "dieu:170620:main:11"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:11:1:170620:fe654f413513"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "fe654f4135131ed400c99476748e63b0abb10b2d3764f7d505e285baef664e01"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "traffic_r1_dev_yield_priority_vehicle"
+    split: "dev"
+    domain: "giao_thong"
+    text: "Khi có tín hiệu của xe ưu tiên, người và phương tiện tham gia giao thông phải xử lý thế nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:170620:main:27:5"
+    expected_dieu_id: "dieu:170620:main:27"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:27:5:170620:444c34aff3f0"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "444c34aff3f09011195d0a1727271266509230933d70a445120d9305d206de0f"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "traffic_r1_dev_bicycle_passengers"
+    split: "dev"
+    domain: "giao_thong"
+    text: "Xe đạp hoặc xe đạp máy được chở tối đa bao nhiêu người khi có thêm trẻ em dưới bảy tuổi?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:170620:main:31:1"
+    expected_dieu_id: "dieu:170620:main:31"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:31:1:170620:a770750553d2"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "a770750553d221c4dbf1baa07f45ef501b2a85c19f042954d2026d05aa89cc67"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "land_r1_dev_land_groups"
+    split: "dev"
+    domain: "dat_dai"
+    text: "Căn cứ mục đích sử dụng, đất đai được chia thành những nhóm nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:177815:main:9:1"
+    expected_dieu_id: "dieu:177815:main:9"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:9:1:177815:0c472a5c60b7"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "0c472a5c60b724197995cf3b33ffe796a9d3f0a089579aa1797efce0765bdfcc"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "land_r1_dev_unused_agricultural_periods"
+    split: "dev"
+    domain: "dat_dai"
+    text: "Đất trồng cây hằng năm, cây lâu năm và đất trồng rừng không được sử dụng liên tục trong bao lâu thì thuộc trường hợp được nêu?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:177815:main:81:7"
+    expected_dieu_id: "dieu:177815:main:81"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:81:7:177815:8d3e937f58f8"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "8d3e937f58f84e5b280a99526bef98c5b30b61afad522fe3c8a53dff70e77e1d"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "land_r1_dev_compensation_principles"
+    split: "dev"
+    domain: "dat_dai"
+    text: "Bồi thường, hỗ trợ và tái định cư khi Nhà nước thu hồi đất phải bảo đảm những nguyên tắc nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:177815:main:91:1"
+    expected_dieu_id: "dieu:177815:main:91"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:91:1:177815:5c6901d5363c"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "5c6901d5363c26e91b6862f53a3a90ed3c37feab336ee04a13897136b244483e"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "land_r1_dev_movable_crops"
+    split: "dev"
+    domain: "dat_dai"
+    text: "Theo Luật số 31/2024/QH15, cây trồng chưa thu hoạch nhưng có thể di chuyển được bồi thường những chi phí và thiệt hại nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:177815:main:103:3"
+    expected_dieu_id: "dieu:177815:main:103"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:103:3:177815:5a691032a577"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "5a691032a577efc38005f5079f873183fcdcb069fa63073a62baf27ed2992ca6"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "land_r1_dev_movable_assets"
+    split: "dev"
+    domain: "dat_dai"
+    text: "Theo Luật số 31/2024/QH15, khi thu hồi đất làm tài sản phải di chuyển thì chi phí tháo dỡ, di chuyển và lắp đặt được bồi thường thế nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:177815:main:104:1"
+    expected_dieu_id: "dieu:177815:main:104"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:104:1:177815:55bc98ea9a57"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "55bc98ea9a572cc2b32f508d04f9ffde12696286cfabfc4c1990f80c6c7df549"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "land_r1_dev_agricultural_compensation_forms"
+    split: "dev"
+    domain: "dat_dai"
+    text: "Hộ gia đình, cá nhân sử dụng đất nông nghiệp đủ điều kiện được bồi thường có thể nhận những hình thức bồi thường nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:177815:main:96:1"
+    expected_dieu_id: "dieu:177815:main:96"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:96:1:177815:886ef0386d9e"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "886ef0386d9e7fe1da80a2c40a43ed70725ce69126890793e322bbc21dca807f"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "land_r1_dev_non_agricultural_organization"
+    split: "dev"
+    domain: "dat_dai"
+    text: "Theo Luật số 31/2024/QH15, tổ chức kinh tế hoặc người gốc Việt Nam định cư ở nước ngoài sử dụng đất phi nông nghiệp không phải đất ở, đất nghĩa trang được bồi thường thế nào khi thu hồi?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:177815:main:100:1"
+    expected_dieu_id: "dieu:177815:main:100"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:100:1:177815:80a31cfe2e89"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "80a31cfe2e89dff2b2ac76324c55890cdddab413b8eff0ce6a9eac94671fe35c"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "land_r1_dev_repeated_wrong_purpose"
+    split: "dev"
+    domain: "dat_dai"
+    text: "Sử dụng đất không đúng mục đích và tiếp tục vi phạm sau khi bị xử phạt được mô tả tại quy định nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:177815:main:81:1"
+    expected_dieu_id: "dieu:177815:main:81"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:81:1:177815:f3c6f7de408b"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "f3c6f7de408b7c74eb83ea5b753fe1b3c11f6d6e2dca66dd4c164523944eb950"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "labor_r1_sealed_contract_definition"
+    split: "sealed"
+    domain: "lao_dong"
+    text: "Một thỏa thuận có việc làm trả công, tiền lương và chịu sự quản lý được nhận diện là quan hệ hợp đồng gì?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:139264:main:13:1"
+    expected_dieu_id: "dieu:139264:main:13"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:13:1:139264:d30a65ec9dff"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "d30a65ec9dff9136ad90f67e1591f008f0cb0792b470c640a6bc741d5f1a7c27"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "labor_r1_sealed_oral_contract"
+    split: "sealed"
+    domain: "lao_dong"
+    text: "Hợp đồng lao động có thời hạn dưới một tháng có thể được giao kết bằng hình thức lời nói trong phạm vi nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:139264:main:14:2"
+    expected_dieu_id: "dieu:139264:main:14"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:14:2:139264:45d9b4d24e8f"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "45d9b4d24e8ff6675cd4d802b9c90011dc7c57ed0fce98b2ad0c57f52d3344fc"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "labor_r1_sealed_contract_types"
+    split: "sealed"
+    domain: "lao_dong"
+    text: "Hợp đồng lao động được phân thành những loại nào theo việc xác định thời điểm chấm dứt hiệu lực?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:139264:main:20:1"
+    expected_dieu_id: "dieu:139264:main:20"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:20:1:139264:d9ee95d48ddb"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "d9ee95d48ddb71ff216f0535e8d51cf2dca1b309e44dc60843bbc072862d2dc3"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "labor_r1_sealed_pregnancy_restrictions"
+    split: "sealed"
+    domain: "lao_dong"
+    text: "Trong những trường hợp thai sản nào người sử dụng lao động không được bố trí làm đêm, làm thêm giờ hoặc đi công tác xa?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:139264:main:137:1"
+    expected_dieu_id: "dieu:139264:main:137"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:137:1:139264:1e586db39dba"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "1e586db39dba1d6a5e6cce637215bee397032257f6dffbe76dbf092f94d471fb"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "traffic_r1_sealed_child_safety"
+    split: "sealed"
+    domain: "giao_thong"
+    text: "Khi chở trẻ nhỏ dưới ngưỡng tuổi và chiều cao quy định trên ô tô, vị trí ngồi và thiết bị an toàn phải được xử lý ra sao?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:170620:main:10:3"
+    expected_dieu_id: "dieu:170620:main:10"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:10:3:170620:a98e219d8c6b"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "a98e219d8c6b609331bcba53c76a0747877194302a0a69ea38a5ca0d7e1fedf5"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "traffic_r1_sealed_temporary_sign"
+    split: "sealed"
+    domain: "giao_thong"
+    text: "Nếu biển báo cố định và biển báo tạm thời tại cùng vị trí có ý nghĩa khác nhau thì phải chấp hành biển nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:170620:main:11:12"
+    expected_dieu_id: "dieu:170620:main:11"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:11:12:170620:a98b900c7d9c"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "a98b900c7d9cee0edf59f3df6d905b9eb6f69243ceb12ae8f95eb08b79e9d3bd"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "traffic_r1_sealed_oncoming_yield"
+    split: "sealed"
+    domain: "giao_thong"
+    text: "Khi hai xe tránh nhau trên đường hẹp, đường dốc hoặc nơi có chướng ngại vật thì bên nào phải nhường?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:170620:main:17:2"
+    expected_dieu_id: "dieu:170620:main:17"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:17:2:170620:cecc6567a2ef"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "cecc6567a2efb3a9a138d2cc62fcb6bb519aae91455bff307aad8fc30b8bea53"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "traffic_r1_sealed_animals_motor_lane"
+    split: "sealed"
+    domain: "giao_thong"
+    text: "Vật nuôi hoặc xe do vật nuôi kéo có được đi vào làn dành cho xe cơ giới không?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:170620:main:32:2"
+    expected_dieu_id: "dieu:170620:main:32"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:32:2:170620:d811d13309ed"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "d811d13309ed821da51afd0b4ac100bea4245b3194eeb7792636f011d39d087b"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "land_r1_sealed_unused_land_definition"
+    split: "sealed"
+    domain: "dat_dai"
+    text: "Nhóm đất chưa sử dụng được nhận diện theo tình trạng mục đích sử dụng, giao đất và cho thuê như thế nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:177815:main:9:4"
+    expected_dieu_id: "dieu:177815:main:9"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:9:4:177815:a5ad71b5d8be"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "a5ad71b5d8beb10e7099c941ffa1bf32519c29857264e6214a02e828c0ad470e"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "land_r1_sealed_repeated_land_destruction"
+    split: "sealed"
+    domain: "dat_dai"
+    text: "Người sử dụng đất tiếp tục hủy hoại đất sau khi đã bị xử phạt hành chính thuộc trường hợp nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:177815:main:81:2"
+    expected_dieu_id: "dieu:177815:main:81"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:81:2:177815:91f1cf1aed0a"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "91f1cf1aed0a0fc691d5860c754061022e20f04bd30152626e63f9088a673637"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "land_r1_sealed_resettlement_infrastructure"
+    split: "sealed"
+    domain: "dat_dai"
+    text: "Khu tái định cư phải đáp ứng những yêu cầu gì về hạ tầng và sự phù hợp với cộng đồng dân cư?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:177815:main:91:5"
+    expected_dieu_id: "dieu:177815:main:91"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:91:5:177815:1790d72462bd"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "1790d72462bd343994a4fff2d9629e2fadb5d416705848522277aa145de0abca"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes
+
+  - query_id: "land_r1_sealed_pre2004_agricultural_land"
+    split: "sealed"
+    domain: "dat_dai"
+    text: "Đất nông nghiệp đã sử dụng trước tháng bảy năm 2004 nhưng hộ trực tiếp sản xuất không đủ điều kiện cấp giấy chứng nhận thì bồi thường theo căn cứ nào?"
+    as_of_date: null
+    expected_status: "EVIDENCE_READY"
+    expected_owner_id: "khoan:dieu:177815:main:96:3"
+    expected_dieu_id: "dieu:177815:main:96"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:96:3:177815:d3cb66426967"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "d3cb6642696797da2938360643527ac10263c459ed47cba85b3f7aebad77d570"
+    provenance: *provenance
+    review_status: "approved"
+    reviewer: *reviewer
+    notes: *notes

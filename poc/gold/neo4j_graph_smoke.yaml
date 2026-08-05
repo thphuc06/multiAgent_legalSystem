@@ -1,0 +1,118 @@
+schema_version: "1.0"
+fixture_set_version: "2026-07-28.2"
+review_method: "Codex-assisted path expectations over approved Phase 2/3 artefacts"
+independent_legal_signoff: false
+fixtures:
+  - fixture_id: structural_sua_doi
+    split: dev
+    relation_type: "SUA_DOI"
+    edge_id: "relation:sua_doi:0f6479073113962bf9712bfb"
+    from_id: "van_ban:152668"
+    to_id: "diem:khoan:dieu:139264:main:185:2:a"
+    seed_dieu_id: "dieu:139264:main:185"
+    seed_owner_id: "khoan:dieu:139264:main:185:1"
+    seed_version_id: "phien_ban:khoan:dieu:139264:main:185:1:139264:8294172aac58"
+    seed_source_doc_name: "139264"
+    as_of_date: null
+    traversal: "direct_legal"
+    expected_direction: "incoming"
+    expected_temporal_ambiguities: []
+    provenance: "Phase 2 materialized edge carried unchanged into the locked Phase 3 graph"
+    structural_only: true
+  - fixture_id: structural_bai_bo
+    split: test
+    relation_type: "BAI_BO"
+    edge_id: "relation:bai_bo:f247362fb1d78cd8afa726a3"
+    from_id: "van_ban:153913"
+    to_id: "khoan:dieu:139264:main:125:2"
+    seed_dieu_id: "dieu:139264:main:125"
+    seed_owner_id: "khoan:dieu:139264:main:125:1"
+    seed_version_id: "phien_ban:khoan:dieu:139264:main:125:1:139264:80c91cd88750"
+    seed_source_doc_name: "139264"
+    as_of_date: null
+    traversal: "direct_legal"
+    expected_direction: "incoming"
+    expected_temporal_ambiguities: []
+    provenance: "Phase 2 materialized edge carried unchanged into the locked Phase 3 graph"
+    structural_only: true
+  - fixture_id: structural_thay_the_inconclusive
+    split: dev
+    relation_type: "THAY_THE"
+    edge_id: "relation:thay_the:340463fcc10f484021d23226"
+    from_id: "van_ban:153533"
+    to_id: "van_ban:131163"
+    seed_dieu_id: "dieu:153533:main:1"
+    seed_owner_id: "khoan:dieu:153533:main:1:1"
+    seed_version_id: "phien_ban:khoan:dieu:153533:main:1:1:153533:fea8a42de844"
+    seed_source_doc_name: "153533"
+    as_of_date: null
+    traversal: "document_bridge"
+    expected_direction: "outgoing"
+    expected_temporal_ambiguities: []
+    provenance: "Structural fixture only; Phase 2 independent legal power remains INCONCLUSIVE"
+    structural_only: true
+  - fixture_id: structural_huong_dan
+    split: test
+    relation_type: "HUONG_DAN"
+    edge_id: "relation:huong_dan:13a327381b253bdcd2e3c5a0"
+    from_id: "van_ban:112966"
+    to_id: "van_ban:112966"
+    seed_dieu_id: "dieu:112966:main:1"
+    seed_owner_id: "khoan:dieu:112966:main:1:1"
+    seed_version_id: "phien_ban:khoan:dieu:112966:main:1:1:112966:9f44ad1ea694"
+    seed_source_doc_name: "112966"
+    as_of_date: null
+    traversal: "document_bridge"
+    expected_direction: "outgoing"
+    expected_temporal_ambiguities: []
+    provenance: "Phase 2 materialized edge carried unchanged into the locked Phase 3 graph"
+    structural_only: true
+  - fixture_id: structural_dan_chieu
+    split: dev
+    relation_type: "DAN_CHIEU"
+    edge_id: "relation:dan_chieu:750f17f02d343183705a43b2"
+    from_id: "diem:khoan:dieu:140152:main:5:3:d"
+    to_id: "diem:khoan:dieu:140152:main:49:3:b"
+    seed_dieu_id: "dieu:140152:main:5"
+    seed_owner_id: "khoan:dieu:140152:main:5:3"
+    seed_version_id: "phien_ban:khoan:dieu:140152:main:5:3:140152:410b402f9609"
+    seed_source_doc_name: "140152"
+    as_of_date: "2021-01-01"
+    traversal: "direct_legal"
+    expected_direction: "outgoing"
+    expected_temporal_ambiguities:
+      - "khoan:dieu:140152:main:49:3:gap"
+    provenance: "Phase 2 edge plus Phase 3 verified half-open interval; related owner is an expected temporal gap at 2021-01-01"
+    structural_only: true
+  - fixture_id: structural_chuyen_tiep
+    split: test
+    relation_type: "CHUYEN_TIEP"
+    edge_id: "transition:011b600b9cf77aca8d0760c0"
+    from_id: "dieu:153339:main:5"
+    to_id: "khoan:dieu:140152:main:5:3"
+    seed_dieu_id: "dieu:153339:main:5"
+    seed_owner_id: "dieu:153339:main:5"
+    seed_version_id: "phien_ban:dieu:153339:main:5:153339:28516696b53c"
+    seed_source_doc_name: "153339"
+    as_of_date: null
+    traversal: "direct_legal"
+    expected_direction: "outgoing"
+    expected_temporal_ambiguities: []
+    provenance: "Approved Phase 3 transition edge in the locked temporal graph"
+    structural_only: true
+  - fixture_id: structural_dinh_nghia
+    split: dev
+    relation_type: "DINH_NGHIA"
+    edge_id: "relation:dinh_nghia:05781cf8da81bbf1870e2733"
+    from_id: "dieu:22059:attached_01:4"
+    to_id: "khai_niem:5d4b6e3e70f04baa38401c79"
+    seed_dieu_id: "dieu:22059:attached_01:4"
+    seed_owner_id: "dieu:22059:attached_01:4"
+    seed_version_id: "phien_ban:dieu:22059:attached_01:4:22059:6e1132c44904"
+    seed_source_doc_name: "22059"
+    as_of_date: null
+    traversal: "direct_legal"
+    expected_direction: "outgoing"
+    expected_temporal_ambiguities: []
+    provenance: "Phase 2 materialized edge carried unchanged into the locked Phase 3 graph"
+    structural_only: true

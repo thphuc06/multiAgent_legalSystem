@@ -1,0 +1,63 @@
+schema_version: "1.0"
+catalog_version: "2026-07-31.1"
+review_method: >-
+  WP0 empirical corpus check (phase7_8-fact-branch-open-question-plan.md §3):
+  each entry's owner_ids and fact_values are read directly from real
+  build/poc/nodes.embedded.jsonl Dieu/Khoan/Diem rows on 2026-07-31, then
+  cross-checked against the current public text of Bộ luật Lao động
+  45/2019/QH14 (hethongphapluat.com/bo-luat-lao-dong-2019) on the same date
+  to confirm no amendment has changed the branching structure. No entry was
+  authored to fit a fixture.
+entries:
+  - branch_id: "termination_notice_by_contract_type_employee"
+    owner_ids:
+      - "khoan:dieu:139264:main:35:1"
+    fact_key: "loai_hop_dong_lao_dong"
+    fact_values:
+      - "khong_xac_dinh_thoi_han"
+      - "xac_dinh_thoi_han_12_36_thang"
+      - "xac_dinh_thoi_han_duoi_12_thang"
+    cau_hoi: >-
+      Hợp đồng lao động của bạn thuộc loại nào: không xác định thời hạn, xác
+      định thời hạn từ 12 đến 36 tháng, hay xác định thời hạn dưới 12 tháng?
+    vi_sao_hoi: >-
+      Thời hạn báo trước khi người lao động đơn phương chấm dứt hợp đồng lao
+      động phụ thuộc trực tiếp vào loại hợp đồng lao động theo Điều 35 Khoản 1
+      Bộ luật Lao động 2019 (45 ngày / 30 ngày / 3 ngày làm việc tùy loại hợp
+      đồng).
+    provenance: >-
+      Điều 35 Khoản 1 Điểm a, b, c Bộ luật Lao động 45/2019/QH14 (văn bản
+      139264 trong corpus), xác nhận trực tiếp từ
+      build/poc/nodes.embedded.jsonl ngày 2026-07-31: "a) Ít nhất 45 ngày nếu
+      làm việc theo hợp đồng lao động không xác định thời hạn; b) Ít nhất 30
+      ngày nếu làm việc theo hợp đồng lao động xác định thời hạn có thời hạn
+      từ 12 tháng đến 36 tháng; c) Ít nhất 03 ngày làm việc nếu làm việc theo
+      hợp đồng lao động xác định thời hạn có thời hạn dưới 12 tháng". Đối
+      chiếu còn hiệu lực, không sửa đổi tính đến 2026-07-31 qua
+      hethongphapluat.com/bo-luat-lao-dong-2019/dieu-35 (WP0 web verification,
+      phase7_8-fact-branch-open-question-plan.md §3).
+
+  - branch_id: "termination_notice_by_contract_type_employer"
+    owner_ids:
+      - "khoan:dieu:139264:main:36:2"
+    fact_key: "loai_hop_dong_lao_dong"
+    fact_values:
+      - "khong_xac_dinh_thoi_han"
+      - "xac_dinh_thoi_han_12_36_thang"
+      - "xac_dinh_thoi_han_duoi_12_thang"
+    cau_hoi: >-
+      Hợp đồng lao động của người lao động này thuộc loại nào: không xác định
+      thời hạn, xác định thời hạn từ 12 đến 36 tháng, hay xác định thời hạn
+      dưới 12 tháng?
+    vi_sao_hoi: >-
+      Với các lý do chấm dứt tại điểm a, b, c, đ, g Khoản 1 Điều 36, thời hạn
+      báo trước của người sử dụng lao động phụ thuộc vào loại hợp đồng lao
+      động theo Điều 36 Khoản 2 Bộ luật Lao động 2019 (45 ngày / 30 ngày / 3
+      ngày làm việc tùy loại hợp đồng).
+    provenance: >-
+      Điều 36 Khoản 2 Điểm a, b, c Bộ luật Lao động 45/2019/QH14 (văn bản
+      139264 trong corpus), xác nhận trực tiếp từ
+      build/poc/nodes.embedded.jsonl ngày 2026-07-31. Đối chiếu còn hiệu lực,
+      không sửa đổi tính đến 2026-07-31 qua
+      hethongphapluat.com/bo-luat-lao-dong-2019/dieu-36 (WP0 web verification,
+      phase7_8-fact-branch-open-question-plan.md §3).

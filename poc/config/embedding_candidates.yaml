@@ -1,0 +1,65 @@
+schema_version: "1.0"
+experiment_version: "2026-07-29.1"
+seed: 20260729
+
+candidate:
+  canonical_id: "BAAI/bge-m3"
+  revision: "5617a9f61b028005a4858fdac845db406aefb181"
+  expected_dimension: 1024
+  native_max_seq_length: 8192
+  evaluation_max_seq_length: 512
+  truncate_dim: null
+  trust_remote_code: false
+  query_prefix: ""
+  document_prefix: ""
+  expected_architecture: "XLMRobertaModel"
+  expected_torch_dtype: "float32"
+  declared_license: "mit"
+
+runtime:
+  runtime: "latest"
+  device: "cuda"
+  cpu_threads: 4
+  batch_size_cpu: 8
+  batch_size_cuda: 4
+
+text:
+  unicode_normalization: "NFC"
+  newline: "LF"
+  lowercase: false
+  include_metadata: false
+
+windowing:
+  strategy: "paragraph_sentence_token_v1"
+  overlap_tokens: 64
+  pooling: "window_mean_v1"
+
+evaluation:
+  top_k: 5
+  dev_queries: 18
+  test_queries: 12
+  queries_per_domain: 10
+  test_execution_limit: 1
+  query_warmup_runs: 3
+  query_timing_runs: 50
+
+promotion:
+  minimum_dev_recall_at_5_delta: 0.0
+  minimum_dev_recall_at_1_delta_queries: 1
+  minimum_dev_mrr_at_5_delta: 0.01
+  minimum_test_recall_at_5_delta: 0.0
+  minimum_test_mrr_at_5_delta: 0.0
+  required_dated_version_accuracy: 1.0
+  maximum_query_latency_ratio: 4.0
+  maximum_full_corpus_minutes: 60.0
+  maximum_peak_vram_bytes: 8000000000
+  deterministic_rebuild_required: true
+  tie_decision: "KEEP_BASELINE"
+
+input_contract:
+  phase3_hash: "db6194a4212bd8d00b29877bf10592a8a129fcdddaca408a78ef30ba9814e097"
+  baseline_embedding_config_sha256: "7e56a94120c6f703fb1bebb1eabe10381f99125721166b323f2f2772de359406"
+  baseline_retrieval_gold_sha256: "d615f03994202807d45bb9467b4910744ff80dab640ea86bc389a1f67c745a57"
+  baseline_nodes_embedded_sha256: "fcbb28549093e53c3ea116113018c6f1729bdddc551f6266f205e815e5b3874f"
+  baseline_phase5_run_sha256: "1fd704800c40f0e2e3fb7e344cb23b39dcc5fb09e6781b0483f9726a1e79d1e0"
+  domain_taxonomy_sha256: "b73a5b83c93f036645b93839e8456f9867a342484ad57610503c29d2b4006d0f"

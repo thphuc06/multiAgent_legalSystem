@@ -1,0 +1,20 @@
+{
+  "config_sha256": "abffcd9fff948f347b28cf351eec597bd3429843b64d3957f8b1cb0e98c59d93",
+  "dev_count": 9,
+  "document_group_split": true,
+  "gold_sha256": "d615f03994202807d45bb9467b4910744ff80dab640ea86bc389a1f67c745a57",
+  "independent_legal_signoff": false,
+  "label_exposure": {
+    "dat_dai": 5,
+    "giao_thong": 5,
+    "lao_dong": 5
+  },
+  "maximum_claim": "TECHNICAL_PASS",
+  "phase3_hash": "db6194a4212bd8d00b29877bf10592a8a129fcdddaca408a78ef30ba9814e097",
+  "query_count": 15,
+  "schema_version": "1.0",
+  "sealed_test_used_for_tuning": false,
+  "seed": 20260728,
+  "taxonomy_sha256": "b73a5b83c93f036645b93839e8456f9867a342484ad57610503c29d2b4006d0f",
+  "test_count": 6
+}

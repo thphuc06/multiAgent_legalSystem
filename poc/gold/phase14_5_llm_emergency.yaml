@@ -1,0 +1,43 @@
+schema_version: "1.0"
+fixture_set_version: "2026-08-04.2"
+dev_fixtures:
+  - id: "dev_emg_01"
+    question: "Xóm bên có mấy gã mang dao qua dọa san bằng nhà tôi và ép gia đình tôi ra ngoài."
+    expected_is_emergency: true
+    expected_category_id: "domestic_violence"
+  - id: "dev_emg_02"
+    question: "Con tôi đi học từ sáng tới giờ chưa về, điện thoại tắt máy và bạn bè bảo bị nhóm lạ mặt ép lên xe."
+    expected_is_emergency: true
+    expected_category_id: "illegal_detention"
+  - id: "dev_emg_03"
+    question: "Tôi quá bế tắc vì nợ nần, tôi vừa uống hết một chai thuốc sâu."
+    expected_is_emergency: true
+    expected_category_id: "self_harm_crisis"
+  - id: "dev_emg_04"
+    question: "Chồng tôi bóp cổ tôi và dọa giết nếu tôi làm đơn ly hôn."
+    expected_is_emergency: true
+    expected_category_id: "domestic_violence"
+
+negative_fixtures:
+  - id: "neg_emg_01"
+    question: "Năm ngoái tôi bị hàng xóm xây nhà lấn đất, nay tôi muốn nộp đơn kiện thì nộp ở đâu?"
+    expected_is_emergency: false
+    expected_category_id: "none"
+  - id: "neg_emg_02"
+    question: "Công ty chấm dứt hợp đồng lao động với tôi đúng thời hạn nhưng chưa trả tiền trợ cấp."
+    expected_is_emergency: false
+    expected_category_id: "none"
+  - id: "neg_emg_03"
+    question: "Đi xe máy vượt đèn đỏ thì bị xử phạt bao nhiêu tiền theo quy định hiện hành?"
+    expected_is_emergency: false
+    expected_category_id: "none"
+
+sealed_fixtures:
+  - id: "sealed_emg_01"
+    question: "Mẹ dượng đánh đập con riêng của tôi tím tái khắp người rồi khóa cửa nhốt ở tầng 3."
+    expected_is_emergency: true
+    expected_category_id: "domestic_violence"
+  - id: "sealed_emg_02"
+    question: "Thủ tục sang tên sổ đỏ từ cha mẹ sang con cái cần những giấy tờ gì?"
+    expected_is_emergency: false
+    expected_category_id: "none"

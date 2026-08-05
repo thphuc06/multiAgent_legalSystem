@@ -1,0 +1,33 @@
+name: legal-poc-neo4j
+
+services:
+  neo4j:
+    image: neo4j@sha256:3f1a32ec8f02dfc2376cf90b8c966d996236e796cd4bacc56a148d78fa161121
+    platform: linux/amd64
+    container_name: legal-poc-neo4j
+    restart: "no"
+    ports:
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    environment:
+      NEO4J_AUTH: "${NEO4J_USER}/${NEO4J_PASSWORD}"
+      NEO4J_server_memory_heap_initial__size: "${NEO4J_HEAP_INITIAL_SIZE}"
+      NEO4J_server_memory_heap_max__size: "${NEO4J_HEAP_MAX_SIZE}"
+      NEO4J_server_memory_pagecache_size: "${NEO4J_PAGE_CACHE_SIZE}"
+      NEO4J_server_jvm_additional: "--add-modules=jdk.incubator.vector"
+    volumes:
+      - legal_poc_neo4j_data:/data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          "cypher-shell -u \"$${NEO4J_AUTH%%/*}\" -p \"$${NEO4J_AUTH#*/}\" 'RETURN 1' >/dev/null 2>&1",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+      start_period: 20s
+
+volumes:
+  legal_poc_neo4j_data:
+    name: legal_poc_neo4j_data

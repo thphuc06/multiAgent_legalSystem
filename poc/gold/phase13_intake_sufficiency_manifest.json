@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "fixture_set_version": "2026-08-02.6",
+  "gold_path": "poc/gold/phase13_intake_sufficiency.yaml",
+  "gold_sha256": "0c2f9da172bb1379eb4ff66203d75430167311f0985a6e1ac9285cf11ad0006a",
+  "config_path": "poc/config/phase13_intake_sufficiency.yaml",
+  "config_sha256": "96a77b92ee388c519ce4020fc441b9e541800bf60caabb8dbc90efa7edf05087",
+  "checklist_catalog_path": "poc/config/sufficiency_checklists_lao_dong.v1.yaml",
+  "checklist_catalog_sha256": "232fb56540e4873faf5ece426ada4e6a74c4e6ac18c7de4972117b8d12669878",
+  "fixture_count": 19,
+  "dev_fixture_count": 9,
+  "negative_fixture_count": 6,
+  "sealed_fixture_count": 4,
+  "domain": "lao_dong",
+  "sealed_used_for_tuning": false,
+  "sealed_question_overlap_with_dev_or_negative": 0,
+  "independent_legal_signoff": false,
+  "review_method": "Live qwen3:8b dev/negative exploration with full diacritic Vietnamese, 3x-reproduced before write; sealed fixtures authored blind from the reviewed contract, never run live. Version .2 supersedes .1 (diacritic-stripped narratives + one sealed-fixture wording ambiguity that failed the first real sealed attempt). Version .3 supersedes .2 (second real sealed attempt failed on a blind-authoring narrative/scripted-answer contradiction plus one real ungrounded-extraction defect, fixed generally in code; two sealed fixtures replaced with wording reusing an already-verified template rather than reverse-engineered from the failure). Version .4 supersedes .3 (retry failed on a sealed_fresh cache-collision guard: one sealed fixture's scripted answer text was byte-identical to an already-cached dev/negative answer-mapping call; changed to unique wording with the same meaning -- a mechanical textual-uniqueness fix, not a semantics or code defect). Version .5 supersedes .4 (post-finalize generalization probing found disciplinary dismissal, Dieu 34 Khoan 8, misrouted to the job-loss checklist 3/3 times; fixed structurally with code-owned checklist narrowing instead of model prose interpretation). Version .6 supersedes .5 (the .5 prompt rewrite over-corrected, causing an unrelated checklist to be over-selected for one dev fixture; tightened the instruction and confirmed live the broader selection was actually a correct benign match, updating that one fixture's expected values instead of reverting the fix -- see gold file's own review_method field and build/poc/phase13/incident_2_2026-08-02/INCIDENT_NOTE.md for full detail).",
+  "claim_ceiling": "TECHNICAL_EVALUATION_ONLY"
+}

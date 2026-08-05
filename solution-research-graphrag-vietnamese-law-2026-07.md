@@ -5,6 +5,13 @@
 **Sources Scanned:** ~15 papers, 5 OSS repos, 4 blog/benchmark posts
 
 > **Ghi chú quyết định triển khai 2026-07-27:** đây là tài liệu research, không phải source of truth cho model runtime. V1 dùng Ollama `qwen3:8b` không adapter + GraphRAG/tools. Legal LoRA/QLoRA chỉ là future experiment sau baseline; các chỗ “fine-tune” bên dưới đang nói về embedding hoặc một phương pháp nghiên cứu như Self-RAG, không phải yêu cầu phải fine-tune LLM sinh câu trả lời của dự án.
+>
+> **Cập nhật triển khai 2026-07-29:** canonical embedding Phase 5/6 là
+> `BAAI/bge-m3@5617a9f61b028005a4858fdac845db406aefb181`, dense
+> 1024-D, native 8192/effective 512 token, bare text/no prefix. HaLong bên dưới
+> là quan sát benchmark và baseline lịch sử, không phải runtime default. Kết
+> quả hiện mới là Codex-assisted `TECHNICAL_PASS` cho retrieval/graph
+> expansion; chưa có Q&A/agent hay legal sign-off độc lập.
 
 ---
 
@@ -85,7 +92,7 @@ Vấn đề cluster này giải: graph "generic" (entity–relation tự do) kh�
 | VN Legal IR (arXiv 2409.13699) | <cite index="20-1">Cải tiến RRF bằng normalize thứ hạng để trộn keyword + vector search; re-rank bằng Active Retrieval</cite> | Cải thiện ordering tài liệu cho LLM | Vẫn là vector RAG thuần, không graph |
 | Graph RAG cho luật VN (TDTU, Springer) | Áp Graph RAG cho tổng hợp văn bản luật VN | Proof-of-concept | Theo mô hình MS GraphRAG generic, chưa ontology pháp lý VN |
 | Benchmark luật VN (2512.14554) | <cite index="23-1">Tài nguyên hiện có rời rạc, thiên retrieval/extraction, ít đánh giá generative reasoning, multi-step inference, hay legislative amendment tracking</cite> | — | **Amendment tracking là lỗ hổng được chính benchmark paper nêu tên** → hướng novelty rất mạnh |
-| Embeddings tiếng Việt | <cite index="63-1">VN-MTEB: halong-embedding dẫn đầu nhóm APE (61.6 avg), trên m-e5-small và vietnamese-bi-encoder</cite>; <cite index="71-1">vietnamese-bi-encoder train trên MS Macro dịch + SQuAD v2 dịch + 80% Zalo Legal Text Retrieval 2021, backbone phobert-base-v2, cần word-segment trước</cite> | — | <cite index="70-1">Có hướng dùng LLM sinh synthetic query cho passage luật VN để pretrain bi-encoder và ColBERT, fine-tune contrastive với hard negatives — cải thiện mạnh retrieval accuracy khi thiếu data gán nhãn</cite> |
+| Embeddings tiếng Việt | <cite index="63-1">VN-MTEB từng ghi nhận HaLong dẫn đầu nhóm APE (61.6 avg)</cite>; <cite index="71-1">vietnamese-bi-encoder dùng dữ liệu retrieval tiếng Việt và cần word-segment trước</cite>. Với corpus PoC hiện tại, so sánh frozen Codex-assisted riêng cho thấy BGE-M3 tốt hơn HaLong ở top-1 mà không giảm top-5/dated accuracy. | BGE-M3 dense 1024-D được promote; HaLong giữ làm baseline lịch sử | <cite index="70-1">Synthetic query/hard-negative vẫn là hướng nghiên cứu tương lai</cite>; không suy benchmark tổng quát từ gold PoC nhỏ. |
 
 Cộng đồng benchmark: VLSP legal tasks, ALQAC, Zalo Legal 2021 — nguồn data + đối chứng cho thí nghiệm của bạn.
 
@@ -139,9 +146,9 @@ Vấn đề cluster này giải: pipeline tĩnh không quyết định được 
 ├── Block B: Router + Domain Subagents (đất đai, lao động, hình sự,
 │            doanh nghiệp, thuế...) — mỗi con:
 │            • partition graph riêng (theo Domain-Partitioned RAG)
-│            • retrieval pipeline riêng: hybrid BM25 + dense
-│              (halong-embedding / vietnamese-bi-encoder fine-tuned
-│              bằng synthetic queries) + graph traversal
+│            • retrieval hiện hành: BGE-M3 dense local exact lấy Điều seed
+│              + Neo4j controlled graph expansion; BM25/hybrid/fine-tune
+│              là thí nghiệm tương lai, chưa thuộc Phase 0–6
 │            • CRAG-style tự đánh giá evidence trước khi trả về
 ├── Block C: Aggregation layer
 │            → RRF có normalize (theo paper VN 2409.13699) trộn kết
@@ -219,7 +226,10 @@ Vấn đề cluster này giải: pipeline tĩnh không quyết định được 
 - Improving VN Legal Retrieval with Synthetic Data — arXiv:2412.00657
 - VN-MTEB benchmark — arXiv:2507.21500
 - vietnamese-bi-encoder — huggingface.co/bkai-foundation-models/vietnamese-bi-encoder
-- halong-embedding — huggingface.co/hiieu/halong_embedding
+- BGE-M3 model card/commit — huggingface.co/BAAI/bge-m3,
+  huggingface.co/BAAI/bge-m3/commit/5617a9f61b028005a4858fdac845db406aefb181
+- BGE-M3 paper — arXiv:2402.03216
+- HaLong historical baseline — huggingface.co/contextboxai/halong_embedding
 
 **Papers — Agentic retrieval & verification**
 - Agentic RAG Survey — arXiv:2501.09136, github.com/asinghcsu/AgenticRAG-Survey

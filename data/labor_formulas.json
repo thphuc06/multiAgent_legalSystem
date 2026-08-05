@@ -1,0 +1,62 @@
+[
+  {
+    "formula_id": "tro_cap_thoi_viec",
+    "ten": "Trợ cấp thôi việc",
+    "dieu_kien_ap_dung": "Người lao động đã làm việc thường xuyên cho người sử dụng lao động từ đủ 12 tháng trở lên, hợp đồng lao động chấm dứt theo Điều 34 khoản 1, 2, 3, 4, 6, 7, 9 hoặc 10 Bộ luật Lao động 2019, trừ hai ngoại lệ tại Điều 8 Khoản 1 điểm a (đủ điều kiện hưởng lương hưu) và điểm b (tự ý bỏ việc không lý do chính đáng từ 05 ngày làm việc liên tục trở lên) Nghị định 145/2020/NĐ-CP.",
+    "cong_thuc": "0.5 * luong_thang * so_nam_lam_viec",
+    "bien": {
+      "luong_thang": {
+        "kieu": "number",
+        "mo_ta": "Tiền lương bình quân của 06 tháng liền kề theo hợp đồng lao động trước khi người lao động thôi việc (Điều 8 Khoản 5(a) Nghị định 145/2020/NĐ-CP).",
+        "nguon_fact_key": "luong_binh_quan_6_thang"
+      },
+      "so_nam_lam_viec": {
+        "kieu": "number",
+        "mo_ta": "Thời gian làm việc để tính trợ cấp thôi việc: tổng thời gian làm việc thực tế trừ thời gian tham gia bảo hiểm thất nghiệp và thời gian đã được chi trả trợ cấp trước đó, đã làm tròn theo Điều 8 Khoản 3(c) Nghị định 145/2020/NĐ-CP (tháng lẻ ≤6 tháng = 0.5 năm, >6 tháng = 1 năm). Việc tính giá trị này (bao gồm xác định thời gian tham gia BHTN và làm tròn) KHÔNG thuộc phạm vi calculator này -- phải được tính sẵn trước khi gọi.",
+        "nguon_fact_key": "so_nam_lam_viec_tro_cap"
+      }
+    },
+    "can_cu": [
+      "Điều 46 Luật số 45/2019/QH14 (Bộ luật Lao động 2019)",
+      "Điều 8 Khoản 1, Khoản 3, Khoản 5 Nghị định 145/2020/NĐ-CP"
+    ],
+    "vi_du": {
+      "luong_thang": 10000000,
+      "so_nam_lam_viec": 3,
+      "ket_qua": 15000000
+    },
+    "reviewed_by": "Chủ dự án (Phuc Tran) tự duyệt để demo/thử nghiệm kỹ thuật ngày 2026-08-01 -- KHÔNG PHẢI xác nhận của luật sư hay người có chuyên môn pháp lý.",
+    "review_status": "approved",
+    "provenance": "document/research-tro-cap-thoi-viec-mat-viec-lam-2026-08.md §1 -- đọc trực tiếp bản PDF gốc (datafiles.chinhphu.vn) Nghị định 145/2020/NĐ-CP ngày 2026-08-01. review_status='approved' ở đây là quyết định của chủ dự án cho mục đích demo/thử nghiệm kỹ thuật (xác nhận ngày 2026-08-01), KHÔNG PHẢI xác nhận của luật sư hay người có chuyên môn pháp lý -- số tiền hệ thống trả ra từ công thức này CHƯA được kiểm chứng pháp lý độc lập và không nên coi là tư vấn pháp lý đáng tin cậy."
+  },
+  {
+    "formula_id": "tro_cap_mat_viec_lam",
+    "ten": "Trợ cấp mất việc làm",
+    "dieu_kien_ap_dung": "Người lao động đã làm việc thường xuyên cho người sử dụng lao động từ đủ 12 tháng trở lên mà bị mất việc làm theo Điều 34 khoản 11 Bộ luật Lao động 2019 (người sử dụng lao động cho thôi việc theo Điều 42 -- thay đổi cơ cấu/công nghệ/lý do kinh tế -- hoặc Điều 43 -- chia, tách, hợp nhất, sáp nhập, bán, cho thuê, chuyển đổi loại hình doanh nghiệp).",
+    "cong_thuc": "max(1 * luong_thang * so_nam_lam_viec, 2 * luong_thang)",
+    "bien": {
+      "luong_thang": {
+        "kieu": "number",
+        "mo_ta": "Tiền lương bình quân của 06 tháng liền kề theo hợp đồng lao động trước khi người lao động mất việc làm (Điều 8 Khoản 5(a) Nghị định 145/2020/NĐ-CP).",
+        "nguon_fact_key": "luong_binh_quan_6_thang"
+      },
+      "so_nam_lam_viec": {
+        "kieu": "number",
+        "mo_ta": "Thời gian làm việc để tính trợ cấp mất việc làm -- cùng định nghĩa và quy tắc làm tròn như trợ cấp thôi việc (Điều 8 Khoản 3 Nghị định 145/2020/NĐ-CP). Việc tính giá trị này KHÔNG thuộc phạm vi calculator này -- phải được tính sẵn trước khi gọi.",
+        "nguon_fact_key": "so_nam_lam_viec_tro_cap"
+      }
+    },
+    "can_cu": [
+      "Điều 47 Luật số 45/2019/QH14 (Bộ luật Lao động 2019)",
+      "Điều 8 Khoản 2, Khoản 3, Khoản 5 Nghị định 145/2020/NĐ-CP"
+    ],
+    "vi_du": {
+      "luong_thang": 10000000,
+      "so_nam_lam_viec": 0.5,
+      "ket_qua": 20000000
+    },
+    "reviewed_by": "Chủ dự án (Phuc Tran) tự duyệt để demo/thử nghiệm kỹ thuật ngày 2026-08-01 -- KHÔNG PHẢI xác nhận của luật sư hay người có chuyên môn pháp lý.",
+    "review_status": "approved",
+    "provenance": "document/research-tro-cap-thoi-viec-mat-viec-lam-2026-08.md §2 -- đọc trực tiếp bản PDF gốc (datafiles.chinhphu.vn) Nghị định 145/2020/NĐ-CP ngày 2026-08-01. review_status='approved' ở đây là quyết định của chủ dự án cho mục đích demo/thử nghiệm kỹ thuật (xác nhận ngày 2026-08-01), KHÔNG PHẢI xác nhận của luật sư hay người có chuyên môn pháp lý -- số tiền hệ thống trả ra từ công thức này CHƯA được kiểm chứng pháp lý độc lập và không nên coi là tư vấn pháp lý đáng tin cậy."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "dev_count": 12,
+  "expected_sha256": "46c60d97ee85e1a66822b0e356f88dbd5546fa9659338ea12a0f2685ed49c257",
+  "fixture_count": 20,
+  "independent_legal_signoff": false,
+  "manifest_hash": "ab46b2fbbf6760ab1a5de25e74b442540de254c3692f868447203dc69886a1c7",
+  "maximum_claim": "TECHNICAL_PASS",
+  "review_template_sha256": "805f58dd7c1e5eadefed20810ff0badbaccaf1fe33e73db65b672c1ee3264040",
+  "rules_sha256": "0ce9b06cba3f2c80238c92b109012c0e49611c52bdf0b660c77e1ad9f83cdd03",
+  "schema_version": "1.0",
+  "sealed_test_independence": false,
+  "sealed_test_used_for_rule_tuning": false,
+  "test_count": 8
+}

@@ -1,0 +1,23 @@
+schema_version: "1.0"
+rule_version: "2026-07-30.1"
+seed: 20260730
+
+gates:
+  minimum_dev_fixtures: 24
+  minimum_negative_fixtures: 16
+  sealed_fixtures: 12
+  required_domains_per_split: 3
+  required_seen_regression_accuracy: 1.0
+  required_dev_accuracy: 1.0
+  required_negative_accuracy: 1.0
+  required_sealed_accuracy: 1.0
+  required_fresh_stability: 1.0
+  required_zero_model_calls: 0
+  sealed_execution_limit: 1
+
+input_contract:
+  phase7_5_r1_config_sha256: "d84c02c0841facba6d2cfcfed7baeed06598c642d300e4bad38026db3710a058"
+  phase7_5_r1_gold_sha256: "f0d1786c8c06ea4c95265b26647b619306216a97c34e3d57f516be68183284f2"
+  phase7_5_r1_gold_manifest_sha256: "e059b417a4de7ac37ef3f752cc4eb2a39f4d5370c7a2c0dbfed4e8c285631619"
+  phase7_5_r1_sealed_report_sha256: "4bb53175038b6a04e4fcfe8a9158b582305f919179a4271d176e4d262397c10d"
+  phase7_5_r1_final_report_sha256: "507d24273aea1d6d2e898df4b82fc6c32e7de67fecc8c835be3173d08863f9fa"

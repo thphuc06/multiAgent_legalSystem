@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "fixture_set_version": "2026-08-03.2",
+  "fixture_count": 15,
+  "dev_fixture_count": 6,
+  "negative_fixture_count": 5,
+  "sealed_fixture_count": 4,
+  "gold_path": "poc/gold/phase14_triage_router.yaml",
+  "config_path": "poc/config/phase14_triage_router.yaml",
+  "emergency_catalog_path": "poc/config/emergency_keywords.yaml",
+  "gold_sha256": "231062f56fb0408b2de5481a1261576d11f4fd90a5761742cc24db9fa131b1ff",
+  "config_sha256": "9f4b5def0e46f12661a8611c679586fdcd0ee8f7dcc7cb741d7b18656ee16adf",
+  "emergency_catalog_sha256": "c0283f07abb2f64bf0426088f81054e6fdb8f09a4e53257d8fc6a064a2a44732",
+  "claim_ceiling": "TECHNICAL_PASS_FOR_ISOLATED_MULTI_LABEL_TRIAGE_ROUTER"
+}

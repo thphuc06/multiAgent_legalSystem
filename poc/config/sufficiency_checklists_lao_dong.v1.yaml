@@ -1,0 +1,476 @@
+schema_version: "1.0"
+catalog_version: "2026-08-02.2"
+domain: "lao_dong"
+independent_legal_signoff: false
+review_method: >-
+  WP0 empirical corpus check (document/phase13-intake-sufficiency-clarification-plan.md
+  §3). Each item's owner_ids and legal condition text are read directly from
+  real build/poc/nodes.embedded.jsonl Dieu/Khoan/Diem rows for doc_name=139264
+  (Bo luat Lao dong 45/2019/QH14) on 2026-08-02, then cross-checked the same
+  day against Van ban hop nhat so 18/VBHN-VPQH 2026 (luatvietnam.vn) to
+  confirm Dieu 34, 35, 36, 37, 45, 46 have not been amended by any of the
+  three 2025 laws consolidated into that VBHN (Luat Cong nghiep cong nghe so
+  71/2025/QH15, Luat Dan so 113/2025/QH15, Luat Giao duc nghe nghiep
+  124/2025/QH15) -- none of the three touches contract-termination/severance
+  provisions; the consolidated text of Dieu 34-37/45-46 matches the corpus
+  raw_text verbatim in substance. No item value/question was authored to fit
+  a fixture; fixtures are written later from this reviewed contract, never
+  the reverse. review_status="approved" below is the project owner's own
+  technical-PoC review (same standard already used for
+  phase7_8_fact_branches_lao_dong.yaml and data/labor_formulas.json), NOT an
+  independent lawyer's sign-off -- independent_legal_signoff stays false.
+
+checklists:
+  - checklist_id: "bao_truoc_khi_nguoi_lao_dong_don_phuong_cham_dut"
+    issue_description: >-
+      Nguoi lao dong la ben tu y (don phuong) cham dut hop dong lao dong va
+      can biet phai bao truoc cho nguoi su dung lao dong bao lau.
+    scope_note: >-
+      Chi xac dinh do dai thoi han bao truoc theo Dieu 35 Khoan 1 Bo luat Lao
+      dong 2019. KHONG xac dinh nguoi lao dong co thuoc truong hop duoc mien
+      bao truoc theo Dieu 35 Khoan 2 hay khong (vd bi ngoc dai, khong duoc tra
+      luong dung han, lao dong nu mang thai phai nghi viec theo chi dinh) --
+      pham vi do chua duoc WP0 review rieng, de lai cho phien ban catalog sau.
+      KHONG xac dinh dieu kien huong tro cap thoi viec (xem checklist
+      dieu_kien_huong_tro_cap_thoi_viec).
+    items:
+      - fact_key: "loai_hop_dong_ban_khi_don_phuong_nghi"
+        value_type: "categorical"
+        allowed_values:
+          - "khong_xac_dinh_thoi_han"
+          - "xac_dinh_thoi_han_12_36_thang"
+          - "xac_dinh_thoi_han_duoi_12_thang"
+        value_labels:
+          khong_xac_dinh_thoi_han: "Hợp đồng lao động không xác định thời hạn."
+          xac_dinh_thoi_han_12_36_thang: >-
+            Hợp đồng lao động xác định thời hạn, thời hạn từ 12 đến 36 tháng.
+          xac_dinh_thoi_han_duoi_12_thang: >-
+            Hợp đồng lao động xác định thời hạn, thời hạn dưới 12 tháng.
+        weight: 1
+        blocking: true
+        askable: true
+        priority: 10
+        cau_hoi: >-
+          Hợp đồng lao động của bạn thuộc loại nào: không xác định thời hạn,
+          xác định thời hạn từ 12 đến 36 tháng, hay xác định thời hạn dưới 12
+          tháng?
+        vi_sao_hoi: >-
+          Thời hạn báo trước khi người lao động đơn phương chấm dứt hợp đồng
+          lao động phụ thuộc trực tiếp vào loại hợp đồng lao động theo Điều 35
+          Khoản 1 Bộ luật Lao động 2019 (45 ngày / 30 ngày / 3 ngày làm việc
+          tùy loại hợp đồng).
+        owner_ids:
+          - "khoan:dieu:139264:main:35:1"
+        provenance: >-
+          Tái sử dụng nguyên văn cau_hoi/vi_sao_hoi/owner_ids của branch_id
+          "termination_notice_by_contract_type_employee" trong
+          poc/config/phase7_8_fact_branches_lao_dong.yaml (WP0 review
+          2026-07-31, xem file do de biet trich dan xac nhan tu
+          hethongphapluat.com). Doi chieu lai 2026-08-02: raw_text tai
+          build/poc/nodes.embedded.jsonl id="khoan:dieu:139264:main:35:1" va
+          Van ban hop nhat 18/VBHN-VPQH 2026 (luatvietnam.vn, WebFetch
+          2026-08-02) khong doi noi dung.
+        review_status: "approved"
+
+  - checklist_id: "bao_truoc_khi_nguoi_su_dung_lao_dong_don_phuong_cham_dut"
+    issue_description: >-
+      Nguoi su dung lao dong la ben don phuong cham dut hop dong lao dong va
+      nguoi lao dong can biet minh duoc bao truoc bao lau.
+    scope_note: >-
+      Chi xac dinh do dai thoi han bao truoc theo Dieu 36 Khoan 2 cho cac can
+      cu tai diem a, b, c, d, g Khoan 1 Dieu 36. KHONG xac dinh can cu don
+      phuong cham dut cu the la gi (diem a-g), KHONG xac dinh truong hop
+      khong can bao truoc (diem d, e Khoan 1 -- Dieu 36 Khoan 3), va KHONG xac
+      dinh viec don phuong nay co hop phap hay khong (vi du nguoi lao dong co
+      thuoc dien duoc bao ve tai Dieu 37 hay khong) -- nhung pham vi do chua
+      co downstream specialist nao xu ly ket qua khac di, nen WP0 chua dua
+      vao catalog v1 de tranh hoi cau khong dan toi ket luan khac nhau trong
+      he thong hien tai. KHONG xac dinh dieu kien huong tro cap thoi
+      viec/mat viec lam (xem hai checklist rieng ben duoi).
+    items:
+      - fact_key: "loai_hop_dong_doi_tac_khi_bi_don_phuong_cham_dut"
+        value_type: "categorical"
+        allowed_values:
+          - "khong_xac_dinh_thoi_han"
+          - "xac_dinh_thoi_han_12_36_thang"
+          - "xac_dinh_thoi_han_duoi_12_thang"
+        value_labels:
+          khong_xac_dinh_thoi_han: "Hợp đồng lao động không xác định thời hạn."
+          xac_dinh_thoi_han_12_36_thang: >-
+            Hợp đồng lao động xác định thời hạn, thời hạn từ 12 đến 36 tháng.
+          xac_dinh_thoi_han_duoi_12_thang: >-
+            Hợp đồng lao động xác định thời hạn, thời hạn dưới 12 tháng.
+        weight: 1
+        blocking: true
+        askable: true
+        priority: 10
+        cau_hoi: >-
+          Hợp đồng lao động của người lao động này thuộc loại nào: không xác
+          định thời hạn, xác định thời hạn từ 12 đến 36 tháng, hay xác định
+          thời hạn dưới 12 tháng?
+        vi_sao_hoi: >-
+          Với các lý do chấm dứt tại điểm a, b, c, đ và g Khoản 1 Điều 36,
+          thời hạn báo trước của người sử dụng lao động phụ thuộc vào loại
+          hợp đồng lao động theo Điều 36 Khoản 2 Bộ luật Lao động 2019 (45
+          ngày / 30 ngày / 3 ngày làm việc tùy loại hợp đồng).
+        owner_ids:
+          - "khoan:dieu:139264:main:36:2"
+        provenance: >-
+          Tái sử dụng nguyên văn cau_hoi/vi_sao_hoi/owner_ids của branch_id
+          "termination_notice_by_contract_type_employer" trong
+          poc/config/phase7_8_fact_branches_lao_dong.yaml (WP0 review
+          2026-07-31). Doi chieu lai 2026-08-02: raw_text tai
+          build/poc/nodes.embedded.jsonl id="khoan:dieu:139264:main:36:2" va
+          Van ban hop nhat 18/VBHN-VPQH 2026 (luatvietnam.vn, WebFetch
+          2026-08-02) khong doi noi dung.
+        review_status: "approved"
+
+  - checklist_id: "dieu_kien_huong_tro_cap_thoi_viec"
+    issue_description: >-
+      Nguoi lao dong muon biet minh co du dieu kien huong tro cap thoi viec
+      (Dieu 46 Bo luat Lao dong 2019) khi cham dut hop dong hay khong.
+    scope_note: >-
+      Chi xac dinh DIEU KIEN duoc huong tro cap thoi viec theo can cu cham
+      dut hop dong va hai ngoai le noi trong chinh Dieu 46 Khoan 1. KHONG
+      tinh so tien (cac fact so -- luong_binh_quan_6_thang,
+      so_nam_lam_viec_tro_cap -- van thuoc trach nhiem Phase 10, khong dua
+      vao checklist nay vi runtime Phase 13 (§5.1-5.3 cua plan) chi xu ly
+      duoc fact categorical/boolean, khong co co che hoi/trich xuat so).
+      KHONG xac dinh tinh hop phap cua mot vu don phuong cham dut cua nguoi
+      su dung lao dong (Dieu 37/41) vi hien khong co specialist/calculator
+      nao tieu thu ket qua do khac di. Checklist nay VAN AP DUNG cho moi
+      truong hop nguoi su dung lao dong don phuong cham dut theo Dieu 34
+      Khoan 10 (Dieu 36) vi ly do rieng cua ca nhan nguoi lao dong -- vi du
+      om dau/tai nan da dieu tri lau ngay, thuong xuyen khong hoan thanh
+      cong viec, tu y bo viec, cung cap thong tin khong trung thuc -- day la
+      can cu duoc tro cap thoi viec binh thuong, KHONG loai tru. CHI DUY
+      NHAT mot truong hop don phuong cham dut cua nguoi su dung lao dong
+      KHONG thuoc checklist nay: can cu Dieu 34 Khoan 11 (dan chieu rieng
+      Dieu 42/Dieu 43), tuc la cong ty cho nghi viec vi mot QUYET DINH TO
+      CHUC/KINH DOANH cua cong ty (thay doi co cau to chuc, cong nghe, ly do
+      kinh te, hoac sap nhap/chia tach/hop nhat/ban/chuyen doi loai hinh
+      doanh nghiep), KHONG lien quan gi toi ca nhan nguoi lao dong -- chi
+      truong hop Khoan 11 nay moi thuoc rieng checklist
+      dieu_kien_huong_tro_cap_mat_viec_lam.
+    items:
+      - fact_key: "can_cu_cham_dut_hop_dong_dieu_34"
+        value_type: "categorical"
+        allowed_values:
+          - "het_han_hop_dong"
+          - "hoan_thanh_cong_viec_theo_hop_dong"
+          - "hai_ben_thoa_thuan_cham_dut"
+          - "nld_bi_ket_an_tu_hoac_cam_lam_cong_viec_theo_ban_an"
+          - "nld_nuoc_ngoai_bi_truc_xuat"
+          - "nld_chet_mat_tich_hoac_mat_nang_luc_hanh_vi_dan_su"
+          - "nsdld_ca_nhan_chet_hoac_cham_dut_hoat_dong_khong_nguoi_dai_dien"
+          - "nld_bi_xu_ly_ky_luat_sa_thai"
+          - "nld_don_phuong_cham_dut_theo_dieu_35"
+          - "nsdld_don_phuong_cham_dut_theo_dieu_36"
+          - "nsdld_cho_thoi_viec_theo_dieu_42_43"
+          - "giay_phep_lao_dong_het_hieu_luc"
+          - "thu_viec_khong_dat_yeu_cau"
+        # Reviewed, code-owned narrowing (sufficiency_models.py
+        # narrow_selected_checklists_by_resolved_facts): every ground EXCEPT
+        # the Dieu 34 Khoan 11 / Dieu 42-43 organizational-decision ground
+        # keeps this checklist applicable -- that one ground exclusively
+        # belongs to dieu_kien_huong_tro_cap_mat_viec_lam instead. Mirrors
+        # this item's own vi_sao_hoi (Khoan 1,2,3,4,6,7,9,10 -> tro cap;
+        # Khoan 5,8,12,13 -> khong, but still THIS checklist's job to
+        # determine ineligibility).
+        applicable_values:
+          - "het_han_hop_dong"
+          - "hoan_thanh_cong_viec_theo_hop_dong"
+          - "hai_ben_thoa_thuan_cham_dut"
+          - "nld_bi_ket_an_tu_hoac_cam_lam_cong_viec_theo_ban_an"
+          - "nld_nuoc_ngoai_bi_truc_xuat"
+          - "nld_chet_mat_tich_hoac_mat_nang_luc_hanh_vi_dan_su"
+          - "nsdld_ca_nhan_chet_hoac_cham_dut_hoat_dong_khong_nguoi_dai_dien"
+          - "nld_bi_xu_ly_ky_luat_sa_thai"
+          - "nld_don_phuong_cham_dut_theo_dieu_35"
+          - "nsdld_don_phuong_cham_dut_theo_dieu_36"
+          - "giay_phep_lao_dong_het_hieu_luc"
+          - "thu_viec_khong_dat_yeu_cau"
+        value_labels:
+          het_han_hop_dong: >-
+            Hợp đồng lao động đã hết hạn theo thời hạn đã ký.
+          hoan_thanh_cong_viec_theo_hop_dong: >-
+            Đã hoàn thành xong công việc theo đúng hợp đồng lao động.
+          hai_ben_thoa_thuan_cham_dut: >-
+            Người lao động và người sử dụng lao động cùng đồng ý, thỏa thuận
+            chấm dứt hợp đồng (không phải một bên tự quyết).
+          nld_bi_ket_an_tu_hoac_cam_lam_cong_viec_theo_ban_an: >-
+            Người lao động bị tòa án kết án phạt tù (không hưởng án treo) hoặc
+            bị cấm làm công việc ghi trong hợp đồng theo bản án/quyết định của
+            tòa án đã có hiệu lực.
+          nld_nuoc_ngoai_bi_truc_xuat: >-
+            Người lao động là người nước ngoài bị trục xuất theo bản án,
+            quyết định của tòa án hoặc cơ quan nhà nước có thẩm quyền.
+          nld_chet_mat_tich_hoac_mat_nang_luc_hanh_vi_dan_su: >-
+            Người lao động chết, bị tòa án tuyên bố mất năng lực hành vi dân
+            sự, hoặc mất tích.
+          nsdld_ca_nhan_chet_hoac_cham_dut_hoat_dong_khong_nguoi_dai_dien: >-
+            Người sử dụng lao động là cá nhân đã chết/mất năng lực hành vi dân
+            sự/mất tích, hoặc (nếu không phải cá nhân) đã chấm dứt hoạt động
+            hoặc không còn người đại diện theo pháp luật.
+          nld_bi_xu_ly_ky_luat_sa_thai: >-
+            Người lao động bị xử lý kỷ luật theo hình thức sa thải.
+          nld_don_phuong_cham_dut_theo_dieu_35: >-
+            CHÍNH NGƯỜI LAO ĐỘNG là bên chủ động, tự ý xin nghỉ việc/đơn
+            phương chấm dứt hợp đồng -- KHÔNG PHẢI công ty cho nghỉ. Dùng giá
+            trị này khi người trả lời nói "tôi tự xin nghỉ", "tôi chủ động
+            nghỉ việc".
+          nsdld_don_phuong_cham_dut_theo_dieu_36: >-
+            CÔNG TY/NGƯỜI SỬ DỤNG LAO ĐỘNG là bên chủ động đơn phương chấm dứt
+            hợp đồng, cho người lao động nghỉ việc vì lý do liên quan tới năng
+            lực làm việc, sức khỏe, hoặc vi phạm của người lao động -- KHÔNG
+            PHẢI do người lao động tự xin nghỉ, và KHÔNG PHẢI do thay đổi cơ
+            cấu/công nghệ/kinh tế/sáp nhập (xem giá trị riêng bên dưới). Dùng
+            giá trị này khi người trả lời nói "công ty cho tôi nghỉ", "công ty
+            đơn phương chấm dứt hợp đồng với tôi", "công ty sa thải/cho thôi
+            việc tôi" vì lý do cá nhân của người lao động.
+          nsdld_cho_thoi_viec_theo_dieu_42_43: >-
+            Công ty cho người lao động thôi việc vì thay đổi cơ cấu tổ chức,
+            công nghệ, lý do kinh tế, hoặc do sáp nhập/chia tách/hợp nhất/bán/
+            chuyển đổi loại hình doanh nghiệp -- một quyết định mang tính tổ
+            chức/kinh doanh, không liên quan tới cá nhân người lao động.
+          giay_phep_lao_dong_het_hieu_luc: >-
+            Giấy phép lao động của người lao động nước ngoài hết hiệu lực.
+          thu_viec_khong_dat_yeu_cau: >-
+            Đang trong thời gian thử việc (chưa ký hợp đồng chính thức), kết
+            quả thử việc không đạt yêu cầu, hoặc một bên hủy bỏ thỏa thuận thử
+            việc.
+        weight: 3
+        blocking: true
+        askable: true
+        priority: 5
+        cau_hoi: >-
+          Hợp đồng lao động của bạn chấm dứt vì lý do gì? Ví dụ: hết hạn hợp
+          đồng; hai bên thỏa thuận chấm dứt; bạn tự ý xin nghỉ (đơn phương
+          chấm dứt); công ty đơn phương cho bạn nghỉ; công ty cho bạn nghỉ vì
+          thay đổi cơ cấu/công nghệ/lý do kinh tế, hoặc do sáp nhập/chia
+          tách/bán/chuyển đổi loại hình doanh nghiệp; bạn bị kỷ luật sa thải;
+          hay một lý do khác (hoàn thành công việc theo hợp đồng, thử việc
+          không đạt, giấy phép lao động hết hạn, bạn/công ty qua đời hoặc mất
+          năng lực hành vi dân sự, bị tòa án/cơ quan nhà nước xử lý)?
+        vi_sao_hoi: >-
+          Chỉ một số căn cứ chấm dứt hợp đồng nhất định tại Điều 34 Bộ luật
+          Lao động 2019 mới phát sinh quyền lợi: các Khoản 1, 2, 3, 4, 6, 7,
+          9, 10 dẫn tới trợ cấp thôi việc theo Điều 46; các Khoản 5, 8, 12, 13
+          thì không.
+        owner_ids:
+          - "khoan:dieu:139264:main:34:1"
+          - "khoan:dieu:139264:main:34:2"
+          - "khoan:dieu:139264:main:34:3"
+          - "khoan:dieu:139264:main:34:4"
+          - "khoan:dieu:139264:main:34:5"
+          - "khoan:dieu:139264:main:34:6"
+          - "khoan:dieu:139264:main:34:7"
+          - "khoan:dieu:139264:main:34:8"
+          - "khoan:dieu:139264:main:34:9"
+          - "khoan:dieu:139264:main:34:10"
+          - "khoan:dieu:139264:main:34:11"
+          - "khoan:dieu:139264:main:34:12"
+          - "khoan:dieu:139264:main:34:13"
+          - "khoan:dieu:139264:main:46:1"
+        provenance: >-
+          raw_text cua 13 khoan Dieu 34 va Dieu 46 Khoan 1 doc truc tiep tu
+          build/poc/nodes.embedded.jsonl (doc_name="139264") ngay 2026-08-02
+          (id="khoan:dieu:139264:main:34:1".."13" va "...46:1"). Danh sach
+          can cu duoc tro cap (Khoan 1,2,3,4,6,7,9,10) va khong duoc (Khoan
+          5,8,12,13) khop voi dieu_kien_ap_dung da duyet trong
+          data/labor_formulas.json (formula_id="tro_cap_thoi_viec", duyet
+          2026-08-01). Doi chieu lai cung ngay voi Van ban hop nhat
+          18/VBHN-VPQH 2026 (luatvietnam.vn, WebFetch 2026-08-02): khong phat
+          hien sua doi cua Luat 71/2025, 113/2025, 124/2025/QH15 doi voi Dieu
+          34/46.
+        review_status: "approved"
+      - fact_key: "du_dieu_kien_huong_luong_huu"
+        value_type: "boolean"
+        allowed_values:
+          - "true"
+          - "false"
+        weight: 1
+        blocking: false
+        askable: true
+        priority: 20
+        cau_hoi: >-
+          Tại thời điểm nghỉ việc, bạn đã đủ điều kiện hưởng lương hưu theo
+          quy định của pháp luật về bảo hiểm xã hội chưa?
+        vi_sao_hoi: >-
+          Điều 46 Khoản 1 Bộ luật Lao động 2019 loại trừ người đã đủ điều
+          kiện hưởng lương hưu ra khỏi diện được trợ cấp thôi việc, dù thuộc
+          một trong các căn cứ chấm dứt hợp đồng còn lại. Câu hỏi này không
+          bắt buộc (blocking=false) vì chỉ có ý nghĩa khi căn cứ chấm dứt hợp
+          đồng thuộc nhóm được trợ cấp; catalog v1 chưa có cơ chế hỏi có điều
+          kiện theo câu trả lời trước đó.
+        owner_ids:
+          - "khoan:dieu:139264:main:46:1"
+        provenance: >-
+          raw_text doc truc tiep tu build/poc/nodes.embedded.jsonl
+          id="khoan:dieu:139264:main:46:1" ngay 2026-08-02: "...trừ trường
+          hợp đủ điều kiện hưởng lương hưu theo quy định của pháp luật về bảo
+          hiểm xã hội...". Doi chieu Van ban hop nhat 18/VBHN-VPQH 2026
+          (WebFetch 2026-08-02): khong doi.
+        review_status: "approved"
+      - fact_key: "tu_y_bo_viec_5_ngay_lien_tuc"
+        value_type: "boolean"
+        allowed_values:
+          - "true"
+          - "false"
+        weight: 1
+        blocking: false
+        askable: true
+        priority: 20
+        cau_hoi: >-
+          Bạn có tự ý nghỉ việc liên tục từ 05 ngày làm việc trở lên mà không
+          có lý do chính đáng trước khi hợp đồng chấm dứt không?
+        vi_sao_hoi: >-
+          Điều 46 Khoản 1 dẫn chiếu điểm e Khoản 1 Điều 36 loại trừ trường
+          hợp này ra khỏi diện được trợ cấp thôi việc. Câu hỏi này không bắt
+          buộc (blocking=false) vì chỉ có ý nghĩa khi căn cứ chấm dứt hợp
+          đồng thuộc nhóm được trợ cấp; catalog v1 chưa có cơ chế hỏi có điều
+          kiện theo câu trả lời trước đó.
+        owner_ids:
+          - "khoan:dieu:139264:main:46:1"
+          - "diem:khoan:dieu:139264:main:36:1:e"
+        provenance: >-
+          raw_text doc truc tiep tu build/poc/nodes.embedded.jsonl
+          id="khoan:dieu:139264:main:46:1" (dan chieu "điểm e khỏan 1 Điều
+          36") va id="diem:khoan:dieu:139264:main:36:1:e" ("Người lao động tự
+          ý bỏ việc mà không có lý do chính đáng từ 05 ngày làm việc liên tục
+          trở lên") ngay 2026-08-02. Doi chieu Van ban hop nhat 18/VBHN-VPQH
+          2026 (WebFetch 2026-08-02): khong doi.
+        review_status: "approved"
+
+  - checklist_id: "dieu_kien_huong_tro_cap_mat_viec_lam"
+    issue_description: >-
+      Nguoi lao dong muon biet minh co du dieu kien huong tro cap mat viec
+      lam (Dieu 47 Bo luat Lao dong 2019) khi bi cho thoi viec hay khong.
+    scope_note: >-
+      Chi xac dinh DIEU KIEN duoc huong tro cap mat viec lam theo can cu cham
+      dut hop dong tai Dieu 34 Khoan 11 (Dieu 42/Dieu 43). Dung chung fact_key
+      "can_cu_cham_dut_hop_dong_dieu_34" voi checklist
+      dieu_kien_huong_tro_cap_thoi_viec (contract byte-identical theo yeu cau
+      cua plan Phase 13 §3 khi dedup). KHONG tinh so tien. KHONG xac dinh thu
+      tuc (tham khao y kien to chuc dai dien nguoi lao dong, bao truoc 30
+      ngay cho UBND cap tinh theo Dieu 42 Khoan 6/Dieu 44) co duoc tuan thu
+      hay khong -- khong co downstream nao tieu thu ket qua do trong he
+      thong hien tai.
+    items:
+      - fact_key: "can_cu_cham_dut_hop_dong_dieu_34"
+        value_type: "categorical"
+        allowed_values:
+          - "het_han_hop_dong"
+          - "hoan_thanh_cong_viec_theo_hop_dong"
+          - "hai_ben_thoa_thuan_cham_dut"
+          - "nld_bi_ket_an_tu_hoac_cam_lam_cong_viec_theo_ban_an"
+          - "nld_nuoc_ngoai_bi_truc_xuat"
+          - "nld_chet_mat_tich_hoac_mat_nang_luc_hanh_vi_dan_su"
+          - "nsdld_ca_nhan_chet_hoac_cham_dut_hoat_dong_khong_nguoi_dai_dien"
+          - "nld_bi_xu_ly_ky_luat_sa_thai"
+          - "nld_don_phuong_cham_dut_theo_dieu_35"
+          - "nsdld_don_phuong_cham_dut_theo_dieu_36"
+          - "nsdld_cho_thoi_viec_theo_dieu_42_43"
+          - "giay_phep_lao_dong_het_hieu_luc"
+          - "thu_viec_khong_dat_yeu_cau"
+        # Reviewed, code-owned narrowing (sufficiency_models.py
+        # narrow_selected_checklists_by_resolved_facts): ONLY the Dieu 34
+        # Khoan 11 / Dieu 42-43 organizational-decision ground keeps this
+        # checklist applicable -- every other ground belongs exclusively to
+        # dieu_kien_huong_tro_cap_thoi_viec instead.
+        applicable_values:
+          - "nsdld_cho_thoi_viec_theo_dieu_42_43"
+        value_labels:
+          het_han_hop_dong: >-
+            Hợp đồng lao động đã hết hạn theo thời hạn đã ký.
+          hoan_thanh_cong_viec_theo_hop_dong: >-
+            Đã hoàn thành xong công việc theo đúng hợp đồng lao động.
+          hai_ben_thoa_thuan_cham_dut: >-
+            Người lao động và người sử dụng lao động cùng đồng ý, thỏa thuận
+            chấm dứt hợp đồng (không phải một bên tự quyết).
+          nld_bi_ket_an_tu_hoac_cam_lam_cong_viec_theo_ban_an: >-
+            Người lao động bị tòa án kết án phạt tù (không hưởng án treo) hoặc
+            bị cấm làm công việc ghi trong hợp đồng theo bản án/quyết định của
+            tòa án đã có hiệu lực.
+          nld_nuoc_ngoai_bi_truc_xuat: >-
+            Người lao động là người nước ngoài bị trục xuất theo bản án,
+            quyết định của tòa án hoặc cơ quan nhà nước có thẩm quyền.
+          nld_chet_mat_tich_hoac_mat_nang_luc_hanh_vi_dan_su: >-
+            Người lao động chết, bị tòa án tuyên bố mất năng lực hành vi dân
+            sự, hoặc mất tích.
+          nsdld_ca_nhan_chet_hoac_cham_dut_hoat_dong_khong_nguoi_dai_dien: >-
+            Người sử dụng lao động là cá nhân đã chết/mất năng lực hành vi dân
+            sự/mất tích, hoặc (nếu không phải cá nhân) đã chấm dứt hoạt động
+            hoặc không còn người đại diện theo pháp luật.
+          nld_bi_xu_ly_ky_luat_sa_thai: >-
+            Người lao động bị xử lý kỷ luật theo hình thức sa thải.
+          nld_don_phuong_cham_dut_theo_dieu_35: >-
+            CHÍNH NGƯỜI LAO ĐỘNG là bên chủ động, tự ý xin nghỉ việc/đơn
+            phương chấm dứt hợp đồng -- KHÔNG PHẢI công ty cho nghỉ. Dùng giá
+            trị này khi người trả lời nói "tôi tự xin nghỉ", "tôi chủ động
+            nghỉ việc".
+          nsdld_don_phuong_cham_dut_theo_dieu_36: >-
+            CÔNG TY/NGƯỜI SỬ DỤNG LAO ĐỘNG là bên chủ động đơn phương chấm dứt
+            hợp đồng, cho người lao động nghỉ việc vì lý do liên quan tới năng
+            lực làm việc, sức khỏe, hoặc vi phạm của người lao động -- KHÔNG
+            PHẢI do người lao động tự xin nghỉ, và KHÔNG PHẢI do thay đổi cơ
+            cấu/công nghệ/kinh tế/sáp nhập (xem giá trị riêng bên dưới). Dùng
+            giá trị này khi người trả lời nói "công ty cho tôi nghỉ", "công ty
+            đơn phương chấm dứt hợp đồng với tôi", "công ty sa thải/cho thôi
+            việc tôi" vì lý do cá nhân của người lao động.
+          nsdld_cho_thoi_viec_theo_dieu_42_43: >-
+            Công ty cho người lao động thôi việc vì thay đổi cơ cấu tổ chức,
+            công nghệ, lý do kinh tế, hoặc do sáp nhập/chia tách/hợp nhất/bán/
+            chuyển đổi loại hình doanh nghiệp -- một quyết định mang tính tổ
+            chức/kinh doanh, không liên quan tới cá nhân người lao động.
+          giay_phep_lao_dong_het_hieu_luc: >-
+            Giấy phép lao động của người lao động nước ngoài hết hiệu lực.
+          thu_viec_khong_dat_yeu_cau: >-
+            Đang trong thời gian thử việc (chưa ký hợp đồng chính thức), kết
+            quả thử việc không đạt yêu cầu, hoặc một bên hủy bỏ thỏa thuận thử
+            việc.
+        weight: 3
+        blocking: true
+        askable: true
+        priority: 5
+        cau_hoi: >-
+          Hợp đồng lao động của bạn chấm dứt vì lý do gì? Ví dụ: hết hạn hợp
+          đồng; hai bên thỏa thuận chấm dứt; bạn tự ý xin nghỉ (đơn phương
+          chấm dứt); công ty đơn phương cho bạn nghỉ; công ty cho bạn nghỉ vì
+          thay đổi cơ cấu/công nghệ/lý do kinh tế, hoặc do sáp nhập/chia
+          tách/bán/chuyển đổi loại hình doanh nghiệp; bạn bị kỷ luật sa thải;
+          hay một lý do khác (hoàn thành công việc theo hợp đồng, thử việc
+          không đạt, giấy phép lao động hết hạn, bạn/công ty qua đời hoặc mất
+          năng lực hành vi dân sự, bị tòa án/cơ quan nhà nước xử lý)?
+        vi_sao_hoi: >-
+          Chỉ một số căn cứ chấm dứt hợp đồng nhất định tại Điều 34 Bộ luật
+          Lao động 2019 mới phát sinh quyền lợi: các Khoản 1, 2, 3, 4, 6, 7,
+          9, 10 dẫn tới trợ cấp thôi việc theo Điều 46; các Khoản 5, 8, 12, 13
+          thì không.
+        owner_ids:
+          - "khoan:dieu:139264:main:34:1"
+          - "khoan:dieu:139264:main:34:2"
+          - "khoan:dieu:139264:main:34:3"
+          - "khoan:dieu:139264:main:34:4"
+          - "khoan:dieu:139264:main:34:5"
+          - "khoan:dieu:139264:main:34:6"
+          - "khoan:dieu:139264:main:34:7"
+          - "khoan:dieu:139264:main:34:8"
+          - "khoan:dieu:139264:main:34:9"
+          - "khoan:dieu:139264:main:34:10"
+          - "khoan:dieu:139264:main:34:11"
+          - "khoan:dieu:139264:main:34:12"
+          - "khoan:dieu:139264:main:34:13"
+          - "khoan:dieu:139264:main:46:1"
+        provenance: >-
+          raw_text cua 13 khoan Dieu 34 va Dieu 46 Khoan 1 doc truc tiep tu
+          build/poc/nodes.embedded.jsonl (doc_name="139264") ngay 2026-08-02
+          (id="khoan:dieu:139264:main:34:1".."13" va "...46:1"). Danh sach
+          can cu duoc tro cap (Khoan 1,2,3,4,6,7,9,10) va khong duoc (Khoan
+          5,8,12,13) khop voi dieu_kien_ap_dung da duyet trong
+          data/labor_formulas.json (formula_id="tro_cap_thoi_viec", duyet
+          2026-08-01). Doi chieu lai cung ngay voi Van ban hop nhat
+          18/VBHN-VPQH 2026 (luatvietnam.vn, WebFetch 2026-08-02): khong phat
+          hien sua doi cua Luat 71/2025, 113/2025, 124/2025/QH15 doi voi Dieu
+          34/46.
+        review_status: "approved"

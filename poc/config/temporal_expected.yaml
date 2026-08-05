@@ -1,0 +1,106 @@
+schema_version: "1.0"
+seed: 20260727
+minimum_fixture_count: 20
+minimum_pair_count: 10
+dev_fraction: 0.6
+fixtures:
+  - fixture_id: land_01_before_new_law
+    pair: dat_dai
+    split: dev
+    query: {kind: version_at, owner_id: "dieu:32833:main:1", date: "2024-07-31"}
+    expected: {status: ACTIVE, source_doc_name: "32833"}
+  - fixture_id: land_02_exact_new_law
+    pair: dat_dai
+    split: test
+    query: {kind: version_at, owner_id: "dieu:177815:main:1", date: "2024-08-01"}
+    expected: {status: ACTIVE, source_doc_name: "177815"}
+  - fixture_id: land_03_article_190_before
+    pair: dat_dai
+    split: dev
+    query: {kind: version_at, owner_id: "khoan:dieu:177815:main:190:1", date: "2024-03-31"}
+    expected: {status: NOT_YET_EFFECTIVE}
+  - fixture_id: land_04_article_190_exact
+    pair: dat_dai
+    split: test
+    query: {kind: version_at, owner_id: "khoan:dieu:177815:main:190:1", date: "2024-04-01"}
+    expected: {status: ACTIVE, source_doc_name: "177815"}
+  - fixture_id: land_05_original_252_never_effective
+    pair: dat_dai
+    split: dev
+    query: {kind: version_at, owner_id: "khoan:dieu:177815:main:252:1", date: "2024-08-01"}
+    expected: {status: ACTIVE, source_doc_name: "170509", also_status: never_effective}
+  - fixture_id: land_06_254_clause_1_new
+    pair: dat_dai
+    split: dev
+    query: {kind: transition, rule_id: land_254_clause_1_new_law, facts: {decision_before_2024_08_01: true, approved_plan_before_2024_08_01: false}}
+    expected: {status: RESOLVED, effect: apply_new_law}
+  - fixture_id: land_07_254_clause_2_old_plan
+    pair: dat_dai
+    split: test
+    query: {kind: transition, rule_id: land_254_clause_2_continue_old_plan, facts: {approved_plan_before_2024_08_01: true}}
+    expected: {status: RESOLVED, effect: continue_old_approved_plan}
+  - fixture_id: land_08_256_default_old
+    pair: dat_dai
+    split: dev
+    query: {kind: transition, rule_id: land_256_clause_2_default_old, facts: {file_received_before_2024_08_01: true, requests_new_law: false}}
+    expected: {status: RESOLVED, effect: apply_old_law}
+  - fixture_id: land_09_256_opt_in_new
+    pair: dat_dai
+    split: test
+    query: {kind: transition, rule_id: land_256_clause_2_opt_in_new, facts: {file_received_before_2024_08_01: true, requests_new_law: true}}
+    expected: {status: RESOLVED, effect: apply_new_law}
+  - fixture_id: land_10_no_transition_no_fallback
+    pair: dat_dai
+    split: dev
+    query: {kind: version_at, owner_id: "dieu:32833:main:1", date: "2024-08-02"}
+    expected: {status: EXPIRED_NO_FALLBACK}
+  - fixture_id: traffic_01_before_nd100
+    pair: giao_thong
+    split: dev
+    query: {kind: version_at, owner_id: "khoan:dieu:140152:main:5:3", date: "2019-12-31"}
+    expected: {status: NOT_YET_EFFECTIVE}
+  - fixture_id: traffic_02_exact_nd100
+    pair: giao_thong
+    split: test
+    query: {kind: version_at, owner_id: "khoan:dieu:140152:main:5:3", date: "2020-01-01"}
+    expected: {status: ACTIVE, source_doc_name: "140152"}
+  - fixture_id: traffic_03_before_nd123
+    pair: giao_thong
+    split: dev
+    query: {kind: version_at, owner_id: "khoan:dieu:140152:main:5:3", date: "2021-12-31"}
+    expected: {status: ACTIVE, source_doc_name: "140152"}
+  - fixture_id: traffic_04_exact_nd123
+    pair: giao_thong
+    split: dev
+    query: {kind: version_at, owner_id: "khoan:dieu:140152:main:5:3", date: "2022-01-01"}
+    expected: {status: ACTIVE, source_doc_name: "153339"}
+  - fixture_id: traffic_05_exact_nd168
+    pair: giao_thong
+    split: test
+    query: {kind: version_at, owner_id: "khoan:dieu:173920:main:6:3", date: "2025-01-01"}
+    expected: {status: ACTIVE, source_doc_name: "173920"}
+  - fixture_id: traffic_06_point_m_before
+    pair: giao_thong
+    split: dev
+    query: {kind: point_at, owner_id: "khoan:dieu:173920:main:6:3", point_id: "diem:khoan:dieu:173920:main:6:3:m", date: "2025-12-31"}
+    expected: {status: NOT_YET_EFFECTIVE}
+  - fixture_id: traffic_07_point_m_exact
+    pair: giao_thong
+    split: dev
+    query: {kind: point_at, owner_id: "khoan:dieu:173920:main:6:3", point_id: "diem:khoan:dieu:173920:main:6:3:m", date: "2026-01-01"}
+    expected: {status: ACTIVE}
+  - fixture_id: traffic_08_emissions_dependency
+    pair: giao_thong
+    split: dev
+    query: {kind: point_at, owner_id: "khoan:dieu:173920:main:32:1", point_id: "diem:khoan:dieu:173920:main:32:1:b", date: "2026-01-01"}
+    expected: {status: OUT_OF_COVERAGE, temporal_status: external_dependency}
+  - fixture_id: traffic_09_completed_conduct
+    pair: giao_thong
+    split: test
+    query: {kind: transition, rule_id: nd_168_article_54_completed_conduct, facts: {conduct_completed: true, conduct_end_date: "2024-12-31", detection_date: "2025-01-02"}}
+    expected: {status: RESOLVED, effect: use_law_at_conduct_time}
+  - fixture_id: traffic_10_ongoing_conduct
+    pair: giao_thong
+    split: test
+    query: {kind: transition, rule_id: nd_168_article_54_ongoing_conduct, facts: {conduct_completed: false, detection_date: "2025-01-02"}}
+    expected: {status: RESOLVED, effect: use_law_at_detection_time}

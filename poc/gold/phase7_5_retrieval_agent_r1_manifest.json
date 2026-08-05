@@ -1,0 +1,28 @@
+{
+  "claim_ceiling": "TECHNICAL_EVALUATION_ONLY",
+  "config_sha256": "d84c02c0841facba6d2cfcfed7baeed06598c642d300e4bad38026db3710a058",
+  "dev_query_count": 24,
+  "domains": [
+    "dat_dai",
+    "giao_thong",
+    "lao_dong"
+  ],
+  "gold_path": "poc/gold/phase7_5_retrieval_agent_r1.yaml",
+  "gold_sha256": "f0d1786c8c06ea4c95265b26647b619306216a97c34e3d57f516be68183284f2",
+  "independent_legal_signoff": false,
+  "queries_per_domain": {
+    "dev": 8,
+    "sealed": 4
+  },
+  "query_count": 36,
+  "query_set_version": "2026-07-30.r1.2",
+  "review_method": "Codex-assisted source-text target freeze before remediation execution",
+  "schema_version": "1.0",
+  "sealed_query_count": 12,
+  "sealed_question_overlap_with_phase7_seen": 0,
+  "sealed_question_overlap_with_prior_phase7_5": 0,
+  "sealed_target_overlap_with_dev": 0,
+  "sealed_target_overlap_with_phase7_seen": 0,
+  "sealed_target_overlap_with_prior_phase7_5": 0,
+  "sealed_used_for_tuning": false
+}

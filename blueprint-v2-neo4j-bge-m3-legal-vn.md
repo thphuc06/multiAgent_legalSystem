@@ -1,7 +1,14 @@
 # Blueprint v2: Hệ thống Database cho Legal Multi-Agent VN
-### Neo4j-only (Graph + Vector) · halong-embedding local · Local → Cloud
+### Neo4j graph + exact-local vector retrieval · BGE-M3 local · Local → Cloud
 
-**Assumption đã chốt qua thảo luận:** hackathon, 3 domain sâu (lao động, giao thông-hành chính, đất đai) + generalist fallback, LLM baseline local **Ollama `qwen3:8b` không adapter** cho pass tự động/agent test (sau có thể nâng API model lớn; Legal LoRA chỉ là future experiment sau benchmark), embedding local `hiieu/halong_embedding`, **gộp toàn bộ về Neo4j** (không dùng Qdrant riêng), schema tiếng Việt không dấu, nội dung tiếng Việt có dấu nguyên văn.
+**Assumption đã chốt qua triển khai:** PoC có 3 domain sâu (lao động, giao
+thông-hành chính, đất đai); generalist chỉ là hướng mở rộng sau khi có
+corpus/taxonomy/gold riêng. LLM baseline local là **Ollama `qwen3:8b` không
+adapter** cho pass tự động hiện có; agent chưa được build. Embedding local là
+**`BAAI/bge-m3@5617a9f61b028005a4858fdac845db406aefb181`**,
+Neo4j là graph database duy nhất, retrieval authoritative dùng exact-local
+artefact đã hash-lock (không dùng vector DB riêng), schema tiếng Việt không
+dấu, nội dung tiếng Việt có dấu nguyên văn.
 
 ---
 
@@ -11,10 +18,10 @@
 ┌──────────────────────────────────────────────────────────┐
 │  KHO 1: NEO4J (1 instance duy nhất)                       │
 │  ├─ Graph: nodes + relations + raw text (trong PhienBan)  │
-│  ├─ Vector: embedding là property trên node               │
-│  │   + Vector Index (HNSW built-in, Neo4j 5+)             │
-│  └─ Trả lời: "liên quan gì, hiệu lực khi nào" (traversal) │
-│              + "user đang nói về điều nào" (vector search)│
+│  ├─ Vector: embedding 1024-D là property trên PhienBan    │
+│  │   + idx_phienban HNSW dùng làm shadow diagnostic       │
+│  └─ Controlled expansion + temporal resolution từ Điều    │
+│      seed do local exact trả về                             │
 ├──────────────────────────────────────────────────────────┤
 │  KHO 2: STRUCTURED TABLES (SQLite + JSON, ngoài Neo4j)    │
 │  ├─ traffic_penalty_table.sqlite  (bảng phạt NĐ 168)      │
@@ -23,11 +30,16 @@
 │  └─ land_procedure_flows.json     (thủ tục tuần tự)       │
 │  → Tri thức nghiệp vụ curated tay, tool của agent đọc     │
 └──────────────────────────────────────────────────────────┘
-+ Embedding model (halong_embedding) chạy local — là "máy tạo
-  vector", KHÔNG phải nơi lưu; vector tạo ra nằm trong Neo4j.
++ BGE-M3 chạy local để tạo query/document vector. Artefact float32 exact-local
+  là retrieval authoritative; cùng vector được import vào Neo4j để kiểm chứng
+  và chạy ANN shadow, không tạo thêm vector database/service.
 ```
 
-**Vì sao bỏ Qdrant:** quy mô hackathon (~5-10K node) thì vector index built-in của Neo4j đủ nhanh; gộp 1 DB = bớt 1 service phải chạy/deploy/debug, và cho phép **1 câu Cypher duy nhất làm cả vector search + graph traversal + temporal filter** (ví dụ ở mục 5) — điều mà kiến trúc 2 DB phải làm 2 bước.
+**Vì sao bỏ Qdrant:** quy mô PoC hiện tại cho phép exact cosine vectorized trên
+artefact local đã hash-lock; không cần thêm service. Neo4j chịu trách nhiệm
+graph/temporal expansion và exact conformance oracle. ANN built-in chỉ là
+shadow diagnostic vì dev Phase 6 cho thấy post-filter ANN không đủ ổn định để
+làm authoritative backend.
 
 ---
 
@@ -46,7 +58,7 @@
 | Trường | Xác nhận | Bẫy / lưu ý khi dùng |
 |---|---|---|
 | `legal_area` | ✅ ~250 nhãn distinct | **71.0% row = "Chưa phân loại"** (112,784 row). Tên nhãn thật khác tên đoán: `Lao động, tiền lương, tiền công` (1,373), `Đất đai` (2,861), `Đường bộ` (942) — PHẢI liệt kê giá trị thật bằng `df['legal_area'].value_counts()` trước khi viết filter, không đoán tên nhãn |
-| `doc_type` / `legal_type` | ✅ slug không dấu + tên đầy đủ, 25 loại | Có sẵn `van_ban_hop_nhat` — xem Dataset #3 |
+| `doc_type` / `legal_type` | ✅ slug không dấu + tên đầy đủ, 28 loại theo scan đủ 32 shard đã pin (card ghi 25) | Có sẵn `van_ban_hop_nhat` — xem Dataset #3 |
 | `scope` | ✅ `trung_uong` (34.3%) / `dia_phuong` (65.7%) | 2/3 corpus là văn bản cấp tỉnh — corpus sâu 3 domain chủ yếu cần `trung_uong` |
 | `issuing_authority` | ✅ 266 giá trị | Dùng được cho filter lớp 2 (xem Bước 0) |
 | `issue_date` | ✅ ISO YYYY-MM-DD | Là ngày **ban hành**, KHÔNG phải ngày hiệu lực — `hieu_luc_tu` vẫn phải lấy từ regex "có hiệu lực từ ngày..." + UTS_VLC |
@@ -74,16 +86,33 @@
 
 ### Models (tất cả free, chạy local)
 
-**1. hiieu/halong_embedding** — embedding CHÍNH (đã chốt, spec ĐÃ XÁC NHẬN từ model card)
-- Fine-tune từ `intfloat/multilingual-e5-base` trên ~100K cặp câu hỏi–tài liệu tiếng Việt. Dẫn đầu nhóm nhẹ VN-MTEB, không cần word-segmentation. Apache 2.0.
-- **Dimension: 768** — hardcode số này vào `vector.dimensions` khi tạo index (sai là Neo4j reject insert). Đổi model sau = encode lại toàn bộ, chốt trước khi chạy corpus.
-- **max_seq_length: 512 tokens** — điều luật dài hơn sẽ bị CẮT CỤT THẦM LẶNG → xem quy tắc chunking ở Bước 5.
-- **Prefix `query:`/`passage:`: KHÔNG dùng.** Model gốc E5 bắt buộc prefix, nhưng usage example chính thức của halong encode text thô không prefix — theo model card. Quy tắc thật sự: **NHẤT QUÁN tuyệt đối giữa lúc encode index và lúc encode query** (cùng có hoặc cùng không); nếu muốn chắc ăn, benchmark 2 cách trên 20-30 query mẫu trước khi encode cả corpus.
-- Bonus: train với **Matryoshka loss** → có thể `truncate_dim=256` giảm RAM/tăng tốc với mất mát tối thiểu nếu máy yếu.
+**1. BAAI/bge-m3** — embedding canonical hiện hành
+- Commit khóa:
+  `5617a9f61b028005a4858fdac845db406aefb181`; offline,
+  `trust_remote_code=False`.
+- **Dense dimension: 1024**. Dimension/index lấy từ strict YAML + model
+  manifest; runtime Python không hardcode.
+- Native context 8192 token; Phase 5/6 hiện dùng **effective 512 token gồm
+  special tokens** để giữ window policy và phép so sánh với baseline đã đóng
+  băng. Không silent truncate: text dài chia paragraph → sentence → token,
+  overlap 64, normalize từng window → mean → normalize.
+- **Không dùng prefix `query:`/`passage:`**, không lowercase, không metadata,
+  `truncate_dim=None`; query và passage cùng bare NFC/LF text.
+- BGE-M3 còn hỗ trợ sparse và multi-vector, nhưng PoC hiện chỉ kiểm chứng
+  dense retrieval. Không tự bật hybrid/multi-vector khi chưa có gold/gate.
+- Model card khai báo MIT; chưa kết luận quyền publish raw/local artefact khi
+  `risk-compliance.md` chưa tồn tại.
+- Promotion evidence Codex-assisted: top-1 dev 13/18 so với HaLong 9/18,
+  sealed 11/12 so với 9/12; top-5 không giảm và dated accuracy giữ 1.0.
 
-**2. bkai-foundation-models/vietnamese-bi-encoder** — phương án B benchmark song song (train trên Zalo Legal 2021, đúng domain, nhưng bắt buộc word-segment bằng `pyvi`/`underthesea`).
+**2. contextboxai/halong_embedding** — baseline lịch sử 28/07/2026, không còn
+là runtime default. Config cũ được giữ ở
+`poc/config/embedding_baseline_halong_2026-07-28.yaml`.
 
-**3. `qwen3:8b` qua Ollama, không adapter** — LLM local baseline cho pass tự động (domain tagging) + chạy agents khi test. Snapshot máy dev đã kiểm tra: Qwen3 8.2B, `Q4_K_M`, context length 40960, hỗ trợ tools/thinking. Luật hiện hành vẫn phải lấy từ graph/tools; không coi trí nhớ model là nguồn pháp lý. Production sau này có thể swap API model lớn qua interface chung. Legal LoRA/QLoRA không thuộc pipeline Bước 0–6 hoặc v1; chỉ cân nhắc sau benchmark, dưới alias riêng và không thay/xóa model gốc.
+**3. bkai-foundation-models/vietnamese-bi-encoder** — phương án benchmark
+tương lai, chưa thuộc runtime hiện hành.
+
+**4. `qwen3:8b` qua Ollama, không adapter** — LLM local baseline cho pass tự động (domain tagging) + chạy agents khi test. Snapshot máy dev đã kiểm tra: Qwen3 8.2B, `Q4_K_M`, context length 40960, hỗ trợ tools/thinking. Luật hiện hành vẫn phải lấy từ graph/tools; không coi trí nhớ model là nguồn pháp lý. Production sau này có thể swap API model lớn qua interface chung. Legal LoRA/QLoRA không thuộc pipeline Bước 0–6 hoặc v1; chỉ cân nhắc sau benchmark, dưới alias riêng và không thay/xóa model gốc.
 
 ---
 
@@ -91,7 +120,7 @@
 
 Quy ước ngôn ngữ: **schema tiếng Việt KHÔNG dấu** (`SUA_DOI`, `:VanBan`), **nội dung tiếng Việt CÓ dấu nguyên văn** (text trong PhienBan — Verifier phải string-match được với văn bản gốc), giá trị kỹ thuật dùng ISO/English (`2024-08-01`, `id`).
 
-### Node types (6 loại + node vector phụ trợ)
+### Node types (đúng 6 loại của graph lõi)
 
 ```
 (:VanBan)    {so_hieu, loai: Luat|ND|TT|QD|VBHN, ten, co_quan_ban_hanh,
@@ -104,14 +133,9 @@ Quy ước ngôn ngữ: **schema tiếng Việt KHÔNG dấu** (`SUA_DOI`, `:Van
               nguon: goc|sua_doi_boi_X|VBHN_Y}
              ← raw text VÀ embedding đều nằm ở ĐÂY
 (:KhaiNiem)  {ten, dinh_nghia_ref}
-
-# Node vector phụ trợ cho retrieval đặc thù domain (thay 5 collection Qdrant cũ):
-(:HanhViGT)  {mo_ta, embedding, penalty_ref}   # câu mô tả hành vi giao thông ngắn
-                                               # → fuzzy-match "vượt đèn vàng"
-(:ChunkFallback) {text, embedding, source_ref} # chunk generalist toàn corpus
 ```
 
-**Quyết định thiết kế quan trọng nhất (giữ nguyên):** `Dieu/Khoan/Diem` là node identity bất biến; text + embedding nằm trong `PhienBan` — một Điều nhiều PhienBan theo thời gian (hiện thực hóa Work/Expression của SAT-Graph không cần ontology phức tạp). **Hệ quả hay cho vector search:** mỗi phiên bản có embedding riêng → search tự phân biệt được bản 2013 vs 2024.
+**Quyết định thiết kế quan trọng nhất (giữ nguyên):** `Dieu/Khoan/Diem` là node identity bất biến; text + embedding nằm trong `PhienBan` — một Điều nhiều PhienBan theo thời gian (hiện thực hóa Work/Expression của SAT-Graph không cần ontology phức tạp). `HanhViGT`, `ChunkFallback` hoặc node retrieval phụ khác không thuộc graph lõi Phase 0–6; nếu một phase sau cần chúng thì phải có quyết định schema, fixture và gate riêng.
 
 ### Relations (9 loại — giữ nguyên, đã validate qua thảo luận)
 
@@ -119,15 +143,17 @@ Quy ước ngôn ngữ: **schema tiếng Việt KHÔNG dấu** (`SUA_DOI`, `:Van
 |---|---|---|---|
 | `THUOC` | Diem→Khoan→Dieu→VanBan | Regex hierarchy (deterministic) | 🟢 |
 | `CO_PHIEN_BAN` | Dieu/Khoan → PhienBan | Từ VBHN + văn bản sửa đổi | 🟡 |
-| `SUA_DOI` | VanBan → Dieu/Khoan đích | Keyword "sửa đổi, bổ sung" + số điều; extraction sẵn hỗ trợ 1 phần | 🟡 |
-| `BAI_BO` | VanBan → Dieu/VanBan | Keyword "bãi bỏ", "hết hiệu lực" | 🟡 |
-| `THAY_THE` | VanBan → VanBan | Keyword "thay thế" + metadata vbpl. ⚠️ Có trường hợp thay thế MỘT PHẦN (vd NĐ 168/2024 chỉ thay phần đường bộ của NĐ 100/2019) → các cặp như vậy model bằng `SUA_DOI`/`BAI_BO` cấp Điều hoặc thêm property `pham_vi` trên edge | 🟡 |
-| `HUONG_DAN` | ND/TT → Luat/Dieu | Cụm "quy định chi tiết/hướng dẫn thi hành..." + phần Căn cứ | 🟢 |
-| `DAN_CHIEU` | Dieu → Dieu | statute_refs sẵn + regex "quy định tại Điều X" | 🟡 miss ~10-20% dẫn chiếu ẩn |
-| `CHUYEN_TIEP` | Dieu → VanBan cũ/mới | Điều tên "Điều khoản chuyển tiếp" (luật VN đặt tên chuẩn) | 🟢 |
-| `DINH_NGHIA` | Dieu → KhaiNiem | Điều "Giải thích từ ngữ" (format chuẩn) | 🟢 |
+| `SUA_DOI` | VanBan sửa đổi → Dieu/Khoan/Diem đích | Keyword "sửa đổi, bổ sung" + target resolve cụ thể; giữ source span | 🟡 |
+| `BAI_BO` | VanBan bãi bỏ → VanBan/Dieu/Khoan/Diem đích | Keyword "bãi bỏ", "hết hiệu lực"; giữ phạm vi và ngày hiệu lực trên edge | 🟡 |
+| `THAY_THE` | VanBan → VanBan | Chỉ materialize khi câu hiệu lực nói rõ thay thế **toàn bộ** văn bản. Thay thế một phần (như phạm vi đường bộ NĐ 168/2024 tác động NĐ 100/2019) bắt buộc model bằng `SUA_DOI`/`BAI_BO` tới provision đích; không dùng `THAY_THE {pham_vi: ...}` để giả lập thay thế một phần | 🟡 |
+| `HUONG_DAN` | VanBan hướng dẫn → VanBan/Dieu/Khoan đích | Phải có cụm tác nghiệp "quy định chi tiết/hướng dẫn thi hành" gắn với target; phần Căn cứ đứng một mình chỉ sinh candidate | 🟢 |
+| `DAN_CHIEU` | Dieu/Khoan/Diem → VanBan/Dieu/Khoan/Diem | Resolve tới identity cụ thể nhất từ `statute_refs` + regex; không nối thẳng tới `PhienBan` | 🟡 miss ~10-20% dẫn chiếu ẩn |
+| `CHUYEN_TIEP` | Dieu/Khoan chuyển tiếp → VanBan/Dieu/Khoan chịu tác động | Chỉ materialize sau review; edge giữ loại chuyển tiếp, điều kiện, phạm vi và interval | 🟢 |
+| `DINH_NGHIA` | Dieu/Khoan → KhaiNiem | Điều "Giải thích từ ngữ"; nếu mỗi Khoản định nghĩa một thuật ngữ thì nối từ Khoản | 🟢 |
 
 5/9 relation + toàn bộ hierarchy build **hoàn toàn deterministic** — lý do bài toán khả thi trong khung hackathon, không phụ thuộc LLM extraction đắt/sai.
+
+Mọi relation nghiệp vụ nối vào node **identity**; chỉ `CO_PHIEN_BAN` được nối tới `PhienBan`. Nếu cùng một triplet xuất hiện nhiều lần, graph giữ một edge semantic và gộp danh sách evidence span, không ghi đè provenance hoặc nhân đôi edge.
 
 ---
 
@@ -135,6 +161,13 @@ Quy ước ngôn ngữ: **schema tiếng Việt KHÔNG dấu** (`SUA_DOI`, `:Van
 
 ```
 BƯỚC 0 — Kéo dữ liệu về + lọc (0.5 ngày)
+  [ĐÃ TRIỂN KHAI LOCAL 27/07/2026] TECHNICAL_PASS:
+  - exact 32 shard/revision + fingerprint PASS; 8/8 core có body
+  - review 600 audit + 150 proposal; materialize 146 văn bản approved
+    (lao_dong=47, giao_thong=50, dat_dai=49), đủ hai cặp temporal
+  - offline rerun giữ nguyên curation/corpus hash
+  - filter-quality độc lập vẫn INCONCLUSIVE; diagnostic precision=0.7834,
+    recall=0.6667, nên chỉ GO Bước 1 với corpus curate thủ công
   pip install datasets
   from datasets import load_dataset
   ds = load_dataset("tmquan/vbpl-vn")          # tải về máy, cache ~/.cache/huggingface
@@ -161,28 +194,41 @@ BƯỚC 0 — Kéo dữ liệu về + lọc (0.5 ngày)
          trên TITLE (không có summary), chỉ chạy cho generalist corpus,
          không blocking pipeline chính
 
-BƯỚC 1 — Parse hierarchy (1 ngày)
-  Regex: ^Điều \d+\. / ^\d+\. (khoản) / ^[a-đ]\) (điểm)
-  Cross-check bằng extracted_json ARTICLE entities + num_sentences — KHÔNG dùng
-  structure_json: structure_json là cấu trúc văn bản GENERIC
-  (document→section→paragraph→sentence, median 1 paragraph/văn bản), KHÔNG phải
-  hierarchy pháp lý Chương→Điều→Khoản→Điểm; regex bước này không thay được.
-  (ARTICLE entities trộn lẫn heading và dẫn chiếu chéo → chỉ dùng đếm đối chiếu,
-   không dùng làm nguồn chính.)
-  → Xuất JSON TRUNG GIAN: ./build/nodes.jsonl + ./build/edges.jsonl
+BƯỚC 1 — Parse hierarchy theo char-span (ĐÃ TRIỂN KHAI LOCAL 27/07/2026)
+  Parser deterministic trên raw Markdown một dòng; offset Unicode [start,end),
+  không reflow text. structure_json.sentences CHỈ dùng để kiểm tra lexical span;
+  structure_json.meta/sections bị cấm làm hierarchy, extracted_json chỉ diagnostic.
+  Grammar: Điều có suffix và "."/":"; Khoản 1/1a/10b; Điểm theo allowlist pháp lý
+  (hỗ trợ a1/b2, loại f/j/w/z). State machine xử lý sequence, quote/amendment,
+  main/attached_NN và lưu Chương/Mục trong heading_path.
+  ID: van_ban:<doc_name>; dieu:<doc_name>:<component_key>:<so>;
+  khoan:<dieu_id>:<so>; diem:<khoan_id>:<ky_hieu>.
+  Văn bản không có Điều giữ VanBan-only, không tạo Điều giả. Candidate mơ hồ
+  abstain và review YAML phải khớp template SHA-256.
+  → Xuất JSON trung gian: ./build/poc/hierarchy/nodes.base.jsonl +
+    ./build/poc/hierarchy/edges.hierarchy.jsonl
   (JSON trung gian = hợp đồng ổn định: parser không biết Neo4j tồn tại,
    sau đổi DB không sửa parser; dev/test parser bằng NetworkX cho nhanh)
+  Kết quả: TECHNICAL_PASS — 146 văn bản, 23.714 node, 23.568 THUOC,
+  151 component, 8/8 core, offline rerun cùng hash. Gold 30 văn bản là
+  Codex-assisted baseline freeze nên metric 1,0 chỉ chứng minh regression/integrity,
+  chưa phải parser accuracy độc lập.
 
-BƯỚC 2 — Edges deterministic (1-1.5 ngày, +0.5 ngày audit)
-  Audit TRƯỚC khi build DAN_CHIEU: trên subset curated, đo
-  % row có statute_refs khác rỗng; đối chiếu ngẫu nhiên 10-20 văn bản giữa
-  dẫn chiếu regex tự bắt vs statute_refs sẵn → quyết định nguồn chính/bù
-  (sample có row nhiều mention "Điều N" nhưng statute_refs rỗng — không được
-  mặc định coverage tốt).
-  HUONG_DAN (phần "Căn cứ" + tiêu đề), THAY_THE, CHUYEN_TIEP, DINH_NGHIA,
-  DAN_CHIEU (statute_refs sẵn + regex — theo kết quả audit trên). Phân loại
-  SUA_DOI/BAI_BO bằng cửa sổ ngữ cảnh ±1 câu quanh mỗi statute_ref (tìm động
-  từ hiệu lực).
+BƯỚC 2 — Edges deterministic (ĐÃ TRIỂN KHAI LOCAL 27/07/2026)
+  Union regex + 8.041 statute_refs trên corpus; statute_refs chỉ là mention/span
+  signal, không phải target truth. Resolve theo số hiệu duy nhất, alias allowlist,
+  current document/component; ambiguous hoặc ngoài corpus thì abstain, không tạo
+  node giả. Specific relation thắng DAN_CHIEU trên cùng mention/target.
+  Materialize đúng 6 relation SUA_DOI, BAI_BO, THAY_THE, HUONG_DAN, DAN_CHIEU,
+  DINH_NGHIA; CHUYEN_TIEP chỉ là candidate cho Bước 3. Không tạo PhienBan,
+  CO_PHIEN_BAN hoặc ngày temporal. Mọi edge có stable ID không chứa ngày,
+  endpoint/provenance và exact evidence_spans; semantic duplicate được gộp.
+  → TECHNICAL_PASS: 146 văn bản, 206 KhaiNiem, 4.550 edge
+    (296/154/6/100/3.747/247 theo thứ tự 6 relation), 4.759 unresolved,
+    17 transition candidate, 577/577 audit decision, offline rerun cùng hash.
+  Gold 45 văn bản (15/domain, gồm 8 core) là Codex-assisted regression gold:
+  5 relation đủ power đạt technical gate; THAY_THE chỉ 2 gold positive nên
+  INCONCLUSIVE. Không có NĐ168 -[:THAY_THE]-> NĐ100 toàn văn.
 
 BƯỚC 3 — Temporal layer (1.5-2 ngày — phần chất xám)
   a) hieu_luc_tu: regex "có hiệu lực thi hành từ ngày..."
@@ -198,17 +244,20 @@ BƯỚC 4 — LLM-assisted pass (1 ngày, qwen3:8b không adapter, có kiểm so
 
 BƯỚC 5 — EMBEDDING PASS (0.5-1 ngày) ← thay bước Qdrant cũ
   from sentence_transformers import SentenceTransformer
-  model = SentenceTransformer("hiieu/halong_embedding")   # 768-dim, max 512 tokens
-  vec = model.encode(text).tolist()   # ← BẮT BUỘC .tolist(): json không serialize
+  model = SentenceTransformer(
+      "BAAI/bge-m3",
+      revision="5617a9f61b028005a4858fdac845db406aefb181",
+      trust_remote_code=False,
+  )
+  model.max_seq_length = 512
+  vec = model.encode(text, normalize_embeddings=True).tolist()
+                                      # ← BẮT BUỘC .tolist(): json không serialize
                                       #   numpy array, Neo4j driver cũng không nhận
-  Encode 3 nhóm (KHÔNG prefix — nhất quán với lúc encode query ở runtime):
-  - PhienBan.text        → PhienBan.embedding   (lao động + đất đai, chunk = Điều/Khoản)
-  - HanhViGT.mo_ta       → HanhViGT.embedding   (mỗi dòng bảng phạt = 1 node, câu ngắn)
-  - ChunkFallback.text   → ChunkFallback.embedding (chunk ~500 từ, toàn corpus còn lại)
-  ⚠️ QUY TẮC 512 TOKENS: điều luật > ~450 tokens sẽ bị model cắt cụt thầm lặng.
-  Xử lý: PhienBan dài → tách embedding theo Khoản (mỗi Khoản 1 node PhienBan con
-  nối THUOC lên Điều), hoặc chấp nhận vector chỉ là "seed" rồi graph traversal
-  lấy full text (text đầy đủ vẫn nguyên vẹn trong property, chỉ embedding bị cắt).
+  Chỉ encode PhienBan.text → PhienBan.embedding 1024-D.
+  Không tạo embedding cho VanBan/Dieu/Khoan/Diem/KhaiNiem.
+  ⚠️ QUY TẮC EFFECTIVE 512 TOKENS: direct encode >512 fail trước model.
+  PhienBan dài được window paragraph → sentence → token, overlap 64;
+  không tạo node chunk mới và không mất full text/offset.
   Ghi embedding vào nodes.jsonl (mỗi node thêm field embedding: [...])
 
 BƯỚC 6 — Import Neo4j + tạo Vector Index (0.5 ngày)
@@ -232,10 +281,10 @@ BƯỚC 6 — Import Neo4j + tạo Vector Index (0.5 ngày)
 
   6c. SAU KHI import xong toàn bộ — mới tạo Vector Index:
       CREATE VECTOR INDEX idx_phienban FOR (p:PhienBan) ON (p.embedding)
-        OPTIONS {indexConfig: {`vector.dimensions`: 768,
+        OPTIONS {indexConfig: {`vector.dimensions`: 1024,
                                `vector.similarity_function`: 'cosine'}};
-      CREATE VECTOR INDEX idx_hanhvi   FOR (h:HanhViGT) ON (h.embedding) OPTIONS {...};
-      CREATE VECTOR INDEX idx_fallback FOR (c:ChunkFallback) ON (c.embedding) OPTIONS {...};
+      → PoC chỉ có đúng một vector index `idx_phienban`; dimension thực tế
+        được render từ manifest/config, không phải literal Python.
       → Index sau import = HNSW build 1 lần (batch populate) thay vì rebuild
         liên tục theo từng insert. Check tiến độ: SHOW VECTOR INDEXES
         → đợi populationPercent = 100.0 rồi mới query.
@@ -255,56 +304,67 @@ BƯỚC 7 — Structured tables (1-1.5 ngày, LLM extract thô + NGƯỜI REVIEW
 
 ## 4. Triển khai LOCAL
 
-```yaml
-# docker-compose.yml — chỉ còn 1 service hạ tầng
-services:
-  neo4j:
-    image: neo4j:5-community
-    ports:
-      - "7474:7474"    # Browser UI — vũ khí demo
-      - "7687:7687"    # Bolt — driver python kết nối
-    environment:
-      - NEO4J_AUTH=neo4j/yourpassword
-    volumes:
-      - ./neo4j_data:/data        # ← dữ liệu nằm trên đĩa máy bạn, backup = copy folder
-```
+Compose hiện hành nằm ở `poc/neo4j/docker-compose.poc.yml`; không sao chép
+snippet cũ thành một contract thứ hai. Contract bắt buộc:
+
+- Neo4j Community `5.26.28` được pin và kiểm tra digest từ config;
+- chỉ bind `127.0.0.1:7474` và `127.0.0.1:7687`;
+- authentication bắt buộc, password lấy từ environment và không commit;
+- dùng named volume riêng; `down` mặc định giữ volume;
+- reset chỉ qua CLI có `--confirm-reset` sau khi xác minh đúng Compose
+  project/volume;
+- heap/page-cache, batch và index options lấy từ YAML, không hardcode Python.
 
 - Embedding model chạy trong process Python; `qwen3:8b` chạy qua Ollama với model digest/template được ghi vào manifest — model là "máy tạo vector/text", không phải service lưu trữ. Không cần tải checkpoint train hoặc adapter LoRA cho pipeline này.
-- Structured tables: file `.sqlite`/`.json` nằm cạnh code, agent tool đọc trực tiếp.
-- App agents (LangGraph): 1 process Python, kết nối Neo4j qua bolt://localhost:7687.
+- Structured tables và agent/LangGraph chưa thuộc Phase 0–6; không tạo file
+  rỗng hoặc claim đã chạy.
 - Dev parser (bước 1-3): không cần Neo4j chạy — làm việc trên JSONL + NetworkX, chỉ bật Neo4j khi import và chạy hệ thống.
 
 ---
 
 ## 5. Retrieval RUNTIME — cách 2 kho phối hợp
 
-**Pattern chuẩn (mọi domain đều theo khung này):** vector tìm entry point → graph traversal lấy context đầy đủ → temporal filter cưỡng bức. Với Neo4j-only, cả 3 nằm trong **1 câu Cypher**:
+**Pattern Phase 6 hiện hành:** temporal/domain eligibility chạy trước exact
+cosine; vector tìm entry point ở local artefact, sau đó stable Điều IDs mới
+được gửi sang Neo4j để controlled expansion. Không dùng raw ANN top-k rồi mới
+lọc temporal.
 
-```cypher
-// Query mẫu của Labor Agent: tìm điều luật + kéo chuỗi hướng dẫn, đúng hiệu lực
-CALL db.index.vector.queryNodes('idx_phienban', 5, $query_vector)
-YIELD node AS pb, score
-MATCH (d:Dieu)-[:CO_PHIEN_BAN]->(pb)
-WHERE pb.hieu_luc_tu <= $as_of_date
-  AND (pb.hieu_luc_den IS NULL OR pb.hieu_luc_den > $as_of_date)   // temporal filter
-OPTIONAL MATCH (nd:VanBan)-[:HUONG_DAN]->(d)                        // kéo chuỗi NĐ/TT
-OPTIONAL MATCH (d)-[:DAN_CHIEU]->(d2:Dieu)-[:CO_PHIEN_BAN]->(pb2:PhienBan)
-WHERE pb2.hieu_luc_den IS NULL
-RETURN d.id, pb.text, score, collect(nd.so_hieu) AS van_ban_huong_dan,
-       collect({dieu: d2.id, text: pb2.text}) AS dan_chieu
-ORDER BY score DESC
+```text
+query
+  → BGE-M3 dense query vector (bare text, 1024-D)
+  → local_exact_vectorized(
+       taxonomy/domain filter,
+       half-open temporal eligibility,
+       PhienBan/Khoan → Dieu dedupe,
+       stable-ID tie-break)
+  → top-5 Dieu seeds
+  → Neo4j controlled expansion(
+       hierarchy ≤2 hop,
+       one direct legal hop from allowlist,
+       restricted VanBan bridge,
+       same as_of_date,
+       limit+1 overflow detection)
 ```
+
+Neo4j `idx_phienban` vẫn được probe bằng
+`db.index.vector.queryNodes()` để diagnostic/conformance, nhưng không được đổi
+seed authoritative. Related identity phải resolve phiên bản theo cùng
+`as_of_date`; không dùng `hieu_luc_den IS NULL` làm đại diện cho “đúng tại
+thời điểm hỏi”. Query không ngày phải giữ temporal ambiguity, không tự chọn
+“latest”.
 
 Biến thể theo domain (đúng nguyên tắc "epistemic shape" đã thiết kế):
 
 | Domain | Bước vector | Bước graph/table | Ghi chú |
 |---|---|---|---|
-| Lao động | query → `idx_phienban` | traversal `HUONG_DAN` kéo NĐ/TT + `labor_formulas.json` cho tool tính | như Cypher trên |
-| Giao thông | câu user → `idx_hanhvi` (chuẩn hóa "vượt đèn vàng" → hành vi chuẩn) | `penalty_ref` → **tra SQLite** lấy mức phạt (KHÔNG semantic search con số) | vector chỉ làm bước chuẩn hóa ngôn ngữ |
-| Đất đai | query → `idx_phienban` | traversal **2 lần as_of_date** (thời điểm sự việc + hiện tại) qua `CHUYEN_TIEP` | bitemporal — điểm demo mạnh nhất |
-| Generalist | query → `idx_fallback` | traversal nông 1 hop nếu chunk có source_ref | tự khai báo confidence thấp |
+| Lao động | query → local exact trên `PhienBan.embedding` | traversal `HUONG_DAN`; công thức lao động chỉ được thêm khi có artefact/review riêng | Phase 6 mới dừng ở retrieval + expansion |
+| Giao thông | query → local exact trên `PhienBan.embedding` | traversal legal-text có kiểm soát | chưa có bảng phạt/hành vi chuẩn hóa, không được trả mức phạt |
+| Đất đai | query → local exact trên `PhienBan.embedding` | resolve phiên bản theo đúng `as_of_date`, rồi traversal `CHUYEN_TIEP` trong budget | coverage temporal hiện bị giới hạn bởi fixture Phase 3 |
+| Generalist | chưa thuộc corpus/gate Phase 0–6 | không tạo index hay node fallback giả | phải có corpus, taxonomy và gold riêng trước khi mở |
 
-Verifier dùng cùng Neo4j: resolve citation "Điều 37 BLLĐ" → node → so text — 1 nguồn sự thật duy nhất.
+Trong Phase 6, `local_exact_vectorized` là retrieval authoritative; Neo4j giữ
+`idx_phienban` làm shadow diagnostic/conformance và thực hiện graph expansion có
+budget. Verifier/Q&A chưa được triển khai trong Phase 0–6.
 
 ---
 
@@ -313,7 +373,10 @@ Verifier dùng cùng Neo4j: resolve citation "Điều 37 BLLĐ" → node → so 
 Nguyên tắc: **code không đổi, chỉ đổi connection string + model endpoint.** Hai mức, làm mức 1 trước:
 
 ### Mức 1 — Lift-and-shift (1 buổi, đủ cho demo online)
-1 VPS/EC2 (t3.large trở lên vì Neo4j JVM + embedding model): copy nguyên docker-compose + folder `neo4j_data` lên, chạy `docker compose up`. App agents chạy cùng máy. Embedding halong (~nhỏ, CPU chạy được với corpus này) load trong app process. Trỏ domain + mở port là có demo online. **Ưu:** không đổi 1 dòng code. **Nhược:** tự quản server.
+1 VPS/EC2 đủ RAM cho Neo4j JVM + BGE-M3: copy compose và import lại từ
+artefact hash-locked. BGE-M3 float32 lớn hơn HaLong; CPU phù hợp smoke nhưng
+GPU nên được benchmark nếu cần latency/QPS. Không copy/publish raw/local
+artefact khi chưa có quyết định compliance.
 
 ### Mức 2 — Managed services (khi cần scale/production)
 | Thành phần local | Đổi thành | Ghi chú |
@@ -321,7 +384,7 @@ Nguyên tắc: **code không đổi, chỉ đổi connection string + model endp
 | Neo4j Docker | **Neo4j AuraDB** (có Free tier) | Managed, chỉ đổi URI `neo4j+s://xxx.databases.neo4j.io`; free tier có giới hạn node/relationship — check quota trước khi migrate, corpus hackathon thường vừa |
 | `qwen3:8b` local, không adapter | **API model lớn** hoặc alias `qwen3-legal-vn:8b` chỉ sau khi qua eval gate | Cả hai là future improvement qua interface chung; LoRA không phải bước bắt buộc trước cloud |
 | Agents process | Container trên ECS/Cloud Run, hoặc **Bedrock AgentCore Runtime** nếu theo AWS stack | AgentCore cho sẵn session isolation, memory store, observability trace — trace này khớp yêu cầu audit_log của Verifier |
-| halong_embedding | Giữ chạy CPU trong app container (đơn giản nhất) hoặc endpoint riêng (SageMaker/GPU) nếu QPS cao | Corpus nhỏ → CPU đủ, đừng phức tạp hóa sớm |
+| BGE-M3 pinned | Load cùng app cho QPS thấp hoặc endpoint GPU riêng khi đã benchmark | Giữ đúng revision, 1024-D, bare-text policy và model/input manifest |
 | SQLite tables | Giữ nguyên file trong container, hoặc chuyển RDS/DynamoDB nếu cần nhiều instance ghi | Read-only nên file là đủ rất lâu |
 
 **Thứ tự migrate khuyến nghị:** dữ liệu export/import bằng chính JSON trung gian (nodes.jsonl/edges.jsonl) — chạy lại script import trỏ vào AuraDB là xong, không cần dump/restore Neo4j phức tạp. Đây là lợi ích thứ hai của việc giữ JSON trung gian làm hợp đồng.
@@ -337,25 +400,34 @@ Nguyên tắc: **code không đổi, chỉ đổi connection string + model endp
 ✅ **Deterministic chiếm đa số:** 5/9 relation + hierarchy bằng regex.
 
 ⚠️ **4 điểm kiểm soát chặt:**
-1. Chốt dimension + prefix của halong_embedding TRƯỚC khi encode corpus (đổi sau = encode lại toàn bộ).
+1. Giữ revision/dimension/text policy BGE-M3 khóa trong config + manifest;
+   đổi contract phải chạy lại model comparison, full embedding và index migration.
 2. Temporal cấp Điều: đầy đủ cho 2 cặp demo, còn lại cấp văn bản — trung thực về giới hạn.
 3. Structured tables: người review từng con số, parse từ bản gốc không tin markdown tự convert.
-4. DAN_CHIEU miss ~10-20% dẫn chiếu ẩn — generalist fallback + vector đỡ.
+4. `DAN_CHIEU` ẩn có thể bị miss; không bù bằng generalist chưa có. Phải đo
+   trên gold/review và ghi `INCONCLUSIVE` hoặc mở phase cải thiện extractor.
 
 ❌ **Không khả thi nếu:** phủ 158K văn bản full temporal trong 1 hackathon. Kiến trúc plugin cho mở rộng dần.
 
-**Con số chốt:** ~100-150 văn bản curated · ~5-10K node · ~15-30K edge · 3 vector index trong Neo4j · 2 kho (Neo4j + structured tables) · 6.5-8.5 ngày công.
+**Trạng thái PoC đã đo:** 149 `VanBan`, 10.350 `PhienBan` có embedding,
+một `idx_phienban`; số corpus-specific này chỉ thuộc report/blueprint,
+không hardcode trong runtime Python. Q&A/agent/LangGraph chưa được build/test.
 
 ---
 
 ## Phụ lục A: Checklist "chống sập" theo ngày
 
 - [ ] **Ngày 1-2:** Parser → `nodes.jsonl` + `edges.jsonl`. Load NetworkX kiểm tra: có orphan node không (Điều không THUOC văn bản nào), edge có trỏ tới id không tồn tại không.
-- [ ] **Ngày 3:** Script embedding — không prefix (nhất quán!), `.tolist()`, tách chunk theo Khoản nếu >~450 tokens.
+- [ ] **Ngày 3:** Script embedding — BGE-M3 pinned, dense 1024-D, bare
+  text/no-prefix, effective 512-token windowing, `.tolist()` strict JSON.
 - [ ] **Ngày 4:** Script import — constraint TRƯỚC, `UNWIND` + `MERGE`, batch 500-1000.
-- [ ] **Ngày 5:** Tạo 3 vector index SAU import → `SHOW VECTOR INDEXES` đợi `populationPercent = 100.0`.
-- [ ] **Ngày 6:** Smoke test Cypher: `CALL db.index.vector.queryNodes('idx_phienban', 5, $vec)` với 10 câu hỏi mẫu — nhặt đúng Điều chưa? Test luôn temporal filter với 1 cặp phiên bản.
-- [ ] **Ngày 7+:** LangGraph agents nối vào Neo4j + structured tables, UI.
+- [ ] **Ngày 5:** Tạo đúng một `idx_phienban` SAU import → `SHOW VECTOR
+  INDEXES` đợi `populationPercent = 100.0`; exact-local vẫn authoritative.
+- [ ] **Ngày 6:** Chạy local exact retrieval, Neo4j exact/ANN diagnostic,
+  temporal fixtures và controlled-expansion fixtures; kiểm tra overflow
+  fail-closed.
+- [ ] **Phase sau:** chỉ nối Q&A/agent/LangGraph hoặc structured tables sau
+  một plan/gate riêng; Phase 0–6 không claim các chức năng này.
 
 ## Phụ lục B: Lộ trình học Neo4j (free, graphacademy.neo4j.com)
 1. Neo4j Fundamentals (~1h) → 2. Cypher Fundamentals (~1h) — **học xong 2 cái này là bắt đầu code parser được** (parser chưa đụng Neo4j)

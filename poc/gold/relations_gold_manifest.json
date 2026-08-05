@@ -1,0 +1,245 @@
+{
+  "document_count": 45,
+  "documents": [
+    {
+      "doc_name": "9613",
+      "domain": "dat_dai",
+      "split": "dev"
+    },
+    {
+      "doc_name": "32833",
+      "domain": "dat_dai",
+      "split": "dev"
+    },
+    {
+      "doc_name": "37913",
+      "domain": "dat_dai",
+      "split": "dev"
+    },
+    {
+      "doc_name": "38531",
+      "domain": "dat_dai",
+      "split": "dev"
+    },
+    {
+      "doc_name": "43110",
+      "domain": "dat_dai",
+      "split": "dev"
+    },
+    {
+      "doc_name": "43422",
+      "domain": "dat_dai",
+      "split": "dev"
+    },
+    {
+      "doc_name": "66612",
+      "domain": "dat_dai",
+      "split": "dev"
+    },
+    {
+      "doc_name": "67860",
+      "domain": "dat_dai",
+      "split": "dev"
+    },
+    {
+      "doc_name": "178604",
+      "domain": "dat_dai",
+      "split": "dev"
+    },
+    {
+      "doc_name": "36140",
+      "domain": "dat_dai",
+      "split": "test"
+    },
+    {
+      "doc_name": "37902",
+      "domain": "dat_dai",
+      "split": "test"
+    },
+    {
+      "doc_name": "43302",
+      "domain": "dat_dai",
+      "split": "test"
+    },
+    {
+      "doc_name": "63830",
+      "domain": "dat_dai",
+      "split": "test"
+    },
+    {
+      "doc_name": "169363",
+      "domain": "dat_dai",
+      "split": "test"
+    },
+    {
+      "doc_name": "177815",
+      "domain": "dat_dai",
+      "split": "test"
+    },
+    {
+      "doc_name": "6037",
+      "domain": "giao_thong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "21261",
+      "domain": "giao_thong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "21872",
+      "domain": "giao_thong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "37654",
+      "domain": "giao_thong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "75221",
+      "domain": "giao_thong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "77611",
+      "domain": "giao_thong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "140152",
+      "domain": "giao_thong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "153533",
+      "domain": "giao_thong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "173067",
+      "domain": "giao_thong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "13421",
+      "domain": "giao_thong",
+      "split": "test"
+    },
+    {
+      "doc_name": "16860",
+      "domain": "giao_thong",
+      "split": "test"
+    },
+    {
+      "doc_name": "17846",
+      "domain": "giao_thong",
+      "split": "test"
+    },
+    {
+      "doc_name": "111060",
+      "domain": "giao_thong",
+      "split": "test"
+    },
+    {
+      "doc_name": "170620",
+      "domain": "giao_thong",
+      "split": "test"
+    },
+    {
+      "doc_name": "173920",
+      "domain": "giao_thong",
+      "split": "test"
+    },
+    {
+      "doc_name": "19840",
+      "domain": "lao_dong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "37502",
+      "domain": "lao_dong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "43808",
+      "domain": "lao_dong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "75517",
+      "domain": "lao_dong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "78039",
+      "domain": "lao_dong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "94000",
+      "domain": "lao_dong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "152668",
+      "domain": "lao_dong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "153913",
+      "domain": "lao_dong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "173103",
+      "domain": "lao_dong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "82244",
+      "domain": "lao_dong",
+      "split": "test"
+    },
+    {
+      "doc_name": "139264",
+      "domain": "lao_dong",
+      "split": "test"
+    },
+    {
+      "doc_name": "159190",
+      "domain": "lao_dong",
+      "split": "test"
+    },
+    {
+      "doc_name": "173110",
+      "domain": "lao_dong",
+      "split": "test"
+    },
+    {
+      "doc_name": "173642",
+      "domain": "lao_dong",
+      "split": "test"
+    },
+    {
+      "doc_name": "173647",
+      "domain": "lao_dong",
+      "split": "test"
+    }
+  ],
+  "documents_per_domain": 15,
+  "documents_sha256": "3f9ea9c78cff629aec70f74396865f5f74e2d069f841a1fb8468bc0eff46a6e9",
+  "evaluation_scope": "Codex-assisted regression/integrity; not independent legal accuracy",
+  "gold_frozen_at": "2026-07-27T07:15:36+00:00",
+  "gold_record_count": 3060,
+  "gold_sha256": "b837c373df8b2f2c57017692c75333d29c24f09dfee629aa8a7cf1ad3e9488fd",
+  "independent_accuracy_evaluation": false,
+  "independent_legal_signoff": false,
+  "maximum_claim": "TECHNICAL_PASS",
+  "relation_run_hash": "aaa89285502b56661b2cbfd05aa38123924aa83975d0ad943f56fe3181b52ec1",
+  "rule_version_at_freeze": "2026-07-27.1",
+  "schema_version": "1.0",
+  "sealed_test_independence": false,
+  "seed": 20260727,
+  "split_policy": "document_level_60_40_stratified_by_assigned_domain"
+}

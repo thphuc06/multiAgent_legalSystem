@@ -1,0 +1,23 @@
+# Phase 7.9 overlay: which numeric-intent question, in the lao_dong domain,
+# routes to which data/labor_formulas.json formula. Kept as its own file
+# (never merged into the sealed phase7_7_specialist_lao_dong.yaml) so that
+# file's bytes never change after sealing -- see
+# document/phase7_9-numeric-calculator-lao-dong-plan.md.
+#
+# Each route's patterns must combine a numeric cue (mức/bao nhiêu/công
+# thức/cách tính/tính như thế nào) with the formula's own identifying
+# term, in either order -- never the formula term alone, which would also
+# match a purely definitional question ("Trợ cấp thôi việc là gì?").
+numeric_formula_routes:
+  - formula_id: tro_cap_thoi_viec
+    patterns:
+      # cue before the term: "Mức trợ cấp thôi việc...", "Công thức tính
+      # trợ cấp thôi việc...", "Cách tính trợ cấp thôi việc..."
+      - '\b(mức|bao\s+nhiêu|công\s+thức|cách\s+tính).{0,40}trợ\s+cấp\s+thôi\s+việc\b'
+      # term before the cue: "Trợ cấp thôi việc được tính bao nhiêu tiền?",
+      # "Trợ cấp thôi việc tính như thế nào?"
+      - '\btrợ\s+cấp\s+thôi\s+việc\b.{0,40}(mức|bao\s+nhiêu|công\s+thức|cách\s+tính|tính\s+(như\s+thế\s+nào|ra\s+sao))'
+  - formula_id: tro_cap_mat_viec_lam
+    patterns:
+      - '\b(mức|bao\s+nhiêu|công\s+thức|cách\s+tính).{0,40}trợ\s+cấp\s+mất\s+việc\s+làm\b'
+      - '\btrợ\s+cấp\s+mất\s+việc\s+làm\b.{0,40}(mức|bao\s+nhiêu|công\s+thức|cách\s+tính|tính\s+(như\s+thế\s+nào|ra\s+sao))'

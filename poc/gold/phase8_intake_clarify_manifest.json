@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "fixture_set_version": "2026-07-31.1",
+  "gold_path": "poc/gold/phase8_intake_clarify.yaml",
+  "gold_sha256": "5e89e67c5268f02bb4f24926e9dbaca51b2cbcac07d264263d400a4bd58053af",
+  "fixture_count": 14,
+  "dev_fixture_count": 6,
+  "negative_fixture_count": 4,
+  "sealed_fixture_count": 4,
+  "domain": "lao_dong",
+  "sealed_used_for_tuning": false,
+  "sealed_question_overlap_with_dev_or_negative": 0,
+  "independent_legal_signoff": false,
+  "review_method": "Codex-assisted, reusing questions already live-confirmed in Phase 7.7/7.8 (same unchanged specialist) now driven through the real compiled LangGraph intake graph; all 14 candidates confirmed live 2026-07-31 on the first run, no retuning needed.",
+  "claim_ceiling": "TECHNICAL_EVALUATION_ONLY"
+}

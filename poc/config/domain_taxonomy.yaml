@@ -1,0 +1,30 @@
+schema_version: "1.0"
+taxonomy_version: "2026-07-27.1"
+labels:
+  - id: lao_dong
+    name_vi: Lao động
+    description: "Quan hệ lao động, việc làm, tiền lương, bảo hiểm xã hội, công đoàn, an toàn và vệ sinh lao động."
+    inclusion_rules:
+      - "Quyền, nghĩa vụ và quan hệ giữa người lao động với người sử dụng lao động."
+      - "Tiền lương, thời giờ làm việc, thời giờ nghỉ ngơi, bảo hiểm xã hội và công đoàn."
+    exclusion_rules:
+      - "Quy định kỹ thuật giao thông không điều chỉnh quan hệ lao động."
+      - "Quản lý, sử dụng đất không có nội dung lao động thực chất."
+  - id: giao_thong
+    name_vi: Giao thông đường bộ
+    description: "Phương tiện, người điều khiển, kết cấu hạ tầng, trật tự, an toàn và xử phạt trong giao thông đường bộ."
+    inclusion_rules:
+      - "Quy tắc giao thông, giấy phép lái xe, phương tiện và an toàn kỹ thuật đường bộ."
+      - "Xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ."
+    exclusion_rules:
+      - "Giao thông đường thủy, hàng hải hoặc hàng không nếu không có quy định đường bộ."
+      - "Quy định lao động chung không trực tiếp điều chỉnh hoạt động giao thông đường bộ."
+  - id: dat_dai
+    name_vi: Đất đai
+    description: "Quản lý, sử dụng, giao, thuê, thu hồi, bồi thường, giá, đăng ký đất đai, nhà ở và bất động sản gắn với đất."
+    inclusion_rules:
+      - "Quyền sử dụng đất, giao đất, cho thuê đất, thu hồi đất và bồi thường."
+      - "Đăng ký đất đai, giá đất, nhà ở và bất động sản gắn với đất."
+    exclusion_rules:
+      - "Quy định lao động hoặc giao thông không có đối tượng điều chỉnh về đất."
+

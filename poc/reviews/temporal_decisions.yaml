@@ -1,0 +1,110 @@
+schema_version: '1.0'
+template_sha256: 805f58dd7c1e5eadefed20810ff0badbaccaf1fe33e73db65b672c1ee3264040
+review_method: Codex-assisted bounded temporal audit
+independent_legal_signoff: false
+decisions:
+  conflict:land_2013_metadata_expiry:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  conflict:nd_100_history_incomplete:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:land_2013_article_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:land_2024_article_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:land_2024_article_190_clause_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:land_2024_article_252_clause_1_law_43:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:land_2024_article_252_clause_1_original:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:nd_100_article_5_clause_3_nd_123:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:nd_100_article_5_clause_3_original:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:nd_168_article_32_clause_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:nd_168_article_6_clause_3:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  support:132982:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  support:153339:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  support:170509:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  transition:land_254_clause_1_new_law:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  transition:land_254_clause_2_continue_old_plan:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  transition:land_256_clause_2_default_old:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  transition:land_256_clause_2_opt_in_new:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  transition:nd_123_article_5_benefit_comparison:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  transition:nd_168_article_54_completed_conduct:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  transition:nd_168_article_54_ongoing_conduct:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.

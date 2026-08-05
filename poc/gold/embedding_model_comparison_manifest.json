@@ -1,0 +1,15 @@
+{
+  "baseline_embedding_config_sha256": "7e56a94120c6f703fb1bebb1eabe10381f99125721166b323f2f2772de359406",
+  "baseline_retrieval_gold_sha256": "d615f03994202807d45bb9467b4910744ff80dab640ea86bc389a1f67c745a57",
+  "candidate_config_sha256": "12faa7f69fd39d9c648e538ea2e81c4ac3082336d94d8af1db99783e4aed249e",
+  "comparison_gold_sha256": "c1de078153464523a0ff6681f02aaf6641c5a28d1a037a6eedf5bccffc608416",
+  "dev_count": 18,
+  "independent_legal_signoff": false,
+  "maximum_claim": "TECHNICAL_EXPERIMENT",
+  "phase3_hash": "db6194a4212bd8d00b29877bf10592a8a129fcdddaca408a78ef30ba9814e097",
+  "query_count": 30,
+  "schema_version": "1.0",
+  "sealed_test_execution_limit": 1,
+  "sealed_test_used_for_tuning": false,
+  "test_count": 12
+}

@@ -1,0 +1,415 @@
+schema_version: "1.0"
+query_set_version: "2026-07-29.1"
+seed: 20260729
+review_method: >-
+  Codex-assisted source-text target freeze before retrieval-agent execution;
+  no independent current-law or legal-opinion signoff
+independent_legal_signoff: false
+sealed_used_for_tuning: false
+queries:
+  - <<: &approved_ready
+      expected_status: EVIDENCE_READY
+      provenance: "Frozen parsed legal-source text and Phase 6 metadata, blind to Phase 7.5 scores"
+      review_status: approved
+      reviewer: "Codex-assisted"
+      notes: "Technical retrieval target only; not legal advice or independent legal validation."
+    query_id: labor_dev_probation_pay
+    split: dev
+    domain: lao_dong
+    text: "Tiền lương trong thời gian thử việc của người lao động tối thiểu bằng bao nhiêu phần trăm mức lương công việc?"
+    as_of_date: null
+    expected_owner_id: "dieu:139264:main:26"
+    expected_dieu_id: "dieu:139264:main:26"
+    expected_version_id: "phien_ban:dieu:139264:main:26:139264:a5417118bc17"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "a5417118bc17fe7acf5ef1bb24665164d67c688a9fb0a4991e2523698ef99d85"
+  - <<: *approved_ready
+    query_id: labor_dev_overtime_pay
+    split: dev
+    domain: lao_dong
+    text: "Người lao động làm thêm giờ vào ngày thường được trả lương tối thiểu theo tỷ lệ nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:139264:main:98:1"
+    expected_dieu_id: "dieu:139264:main:98"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:98:1:139264:7b4f5d71c537"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "7b4f5d71c5374d44958391a68cc5ac6866c0561a3dd702207b917f9c11497163"
+  - <<: *approved_ready
+    query_id: labor_dev_annual_leave
+    split: dev
+    domain: lao_dong
+    text: "Người lao động làm đủ mười hai tháng được nghỉ hằng năm và hưởng nguyên lương như thế nào?"
+    as_of_date: null
+    expected_owner_id: "dieu:139264:main:113"
+    expected_dieu_id: "dieu:139264:main:113"
+    expected_version_id: "phien_ban:dieu:139264:main:113:139264:ccf3c9678e30"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "ccf3c9678e300faacbab5bd9131bda43d64a0a315f2911642dd72485fec2e46d"
+  - <<: *approved_ready
+    query_id: labor_dev_overtime_time_wage
+    split: dev
+    domain: lao_dong
+    text: "Quy định nào nêu tiền lương làm thêm giờ của người lao động hưởng lương theo thời gian?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:152668:main:55:1"
+    expected_dieu_id: "dieu:152668:main:55"
+    expected_version_id: "phien_ban:khoan:dieu:152668:main:55:1:152668:bbe01b345b63"
+    expected_source_doc_name: "152668"
+    evidence_text_sha256: "bbe01b345b6332f2c88c18e1e540993c89c0c7ee3a2a23169ce7d00eb6a2a3f3"
+  - <<: *approved_ready
+    query_id: labor_dev_probation_underpayment_rule
+    split: dev
+    domain: lao_dong
+    text: "Trong Nghị định 12/2022/NĐ-CP về xử phạt lao động, hành vi trả lương thử việc thấp hơn tám mươi lăm phần trăm được quy định tại khoản nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:153913:main:10:2"
+    expected_dieu_id: "dieu:153913:main:10"
+    expected_version_id: "phien_ban:khoan:dieu:153913:main:10:2:153913:8b3b8450e3c7"
+    expected_source_doc_name: "153913"
+    evidence_text_sha256: "8b3b8450e3c7dab7d09086ce0736505b4cfbbc25ed1885029b8dc66b7cbf1608"
+  - <<: *approved_ready
+    query_id: labor_dev_raise_allowance_agreement
+    split: dev
+    domain: lao_dong
+    text: "Chế độ nâng lương, phụ cấp và trợ cấp cho người lao động được thỏa thuận hoặc quy định ở đâu?"
+    as_of_date: null
+    expected_owner_id: "dieu:139264:main:103"
+    expected_dieu_id: "dieu:139264:main:103"
+    expected_version_id: "phien_ban:dieu:139264:main:103:139264:2a8211ace2bf"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "2a8211ace2bfc5ff0fc7c0c69af6d5d6bb119ba7de9c79c19e6ab50892b9dcc6"
+  - <<: *approved_ready
+    query_id: labor_dev_return_after_maternity
+    split: dev
+    domain: lao_dong
+    text: "Việc bảo đảm công việc và tiền lương cho người lao động trở lại sau nghỉ thai sản được quy định thế nào?"
+    as_of_date: null
+    expected_owner_id: "dieu:139264:main:140"
+    expected_dieu_id: "dieu:139264:main:140"
+    expected_version_id: "phien_ban:dieu:139264:main:140:139264:58b20c9f28bc"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "58b20c9f28bc10a010a295fd27029900ce9842f4051c600654334937f23750b9"
+  - <<: *approved_ready
+    query_id: labor_dev_strike_definition
+    split: dev
+    domain: lao_dong
+    text: "Đình công của người lao động được định nghĩa là sự ngừng việc có những đặc điểm gì?"
+    as_of_date: null
+    expected_owner_id: "dieu:139264:main:198"
+    expected_dieu_id: "dieu:139264:main:198"
+    expected_version_id: "phien_ban:dieu:139264:main:198:139264:745b437c522f"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "745b437c522f1e0f352548893a1a280540cae698aff28ea337e09bc05102b41d"
+
+  - <<: *approved_ready
+    query_id: traffic_dev_driver_documents
+    split: dev
+    domain: giao_thong
+    text: "Người lái xe tham gia giao thông đường bộ phải mang theo những giấy tờ nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:56:1"
+    expected_dieu_id: "dieu:170620:main:56"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:56:1:170620:441154a07615"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "441154a07615a6b656f86ff0fc3e8a4683a0222b606100d9c969f9f00a304431"
+  - <<: *approved_ready
+    query_id: traffic_dev_keep_right
+    split: dev
+    domain: giao_thong
+    text: "Người tham gia giao thông đường bộ phải đi đúng chiều, làn đường và chấp hành báo hiệu như thế nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:10:1"
+    expected_dieu_id: "dieu:170620:main:10"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:10:1:170620:fd14a10c0e32"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "fd14a10c0e32d837a5b5471d717620c18a6f829ad64f7739a53353237f6d3f1f"
+  - <<: *approved_ready
+    query_id: traffic_dev_speed_distance
+    split: dev
+    domain: giao_thong
+    text: "Người lái xe phải tuân thủ tốc độ và khoảng cách an toàn tối thiểu với xe phía trước ra sao?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:12:1"
+    expected_dieu_id: "dieu:170620:main:12"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:12:1:170620:694d6f2d1b9f"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "694d6f2d1b9facb21497efc345f1edd7cd8251aac025f2cb630b11d5b81a5bc9"
+  - <<: *approved_ready
+    query_id: traffic_dev_bus_route_schedule
+    split: dev
+    domain: giao_thong
+    text: "Xe buýt và xe chở người bốn bánh gắn động cơ phải hoạt động, dừng và đỗ theo yêu cầu nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:44:1"
+    expected_dieu_id: "dieu:170620:main:44"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:44:1:170620:8ab6d701d7d9"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "8ab6d701d7d9e1d5c548f66438956a2358a31f81ac6d8b3c5fd1ee7866a45809"
+  - <<: *approved_ready
+    query_id: traffic_dev_no_driver_license
+    split: dev
+    domain: giao_thong
+    text: "Quy định cấm điều khiển xe cơ giới không có giấy phép lái xe nằm tại khoản nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:9:1"
+    expected_dieu_id: "dieu:170620:main:9"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:9:1:170620:bb26a91afe4a"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "bb26a91afe4a60814b4abb5f766211c2aaecff89f1c79c62812537f6bbac9020"
+  - <<: *approved_ready
+    query_id: traffic_dev_vehicle_lights
+    split: dev
+    domain: giao_thong
+    text: "Xe cơ giới và xe máy chuyên dùng phải bật loại đèn nào khi tham gia giao thông?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:26:1"
+    expected_dieu_id: "dieu:170620:main:26"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:26:1:170620:fac0fe42272d"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "fac0fe42272d9182252b71d46ed365f15ad7d196e9e0fee823e0bf4562ec3a5f"
+  - <<: *approved_ready
+    query_id: traffic_dev_four_wheel_transport
+    split: dev
+    domain: giao_thong
+    text: "Xe bốn bánh gắn động cơ vận chuyển hành khách hoặc hàng hóa phải đáp ứng các yêu cầu nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:48:1"
+    expected_dieu_id: "dieu:170620:main:48"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:48:1:170620:f7b57ad50aae"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "f7b57ad50aae1798b8dab6094be2b26ebd44d87c0b2d3427fccf1342fc83992c"
+  - <<: *approved_ready
+    query_id: traffic_dev_license_classes
+    split: dev
+    domain: giao_thong
+    text: "Các hạng giấy phép lái xe A1, A, B1 và B được phân loại tại khoản nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:57:1"
+    expected_dieu_id: "dieu:170620:main:57"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:57:1:170620:3a9f9e37dafa"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "3a9f9e37dafa9777fe79ca9612484d19a4c8591ccdc870c0e904766411100cd8"
+
+  - <<: *approved_ready
+    query_id: land_dev_recovery_compensation_violation
+    split: dev
+    domain: dat_dai
+    text: "Những hành vi vi phạm quy định về thu hồi đất, bồi thường, hỗ trợ và tái định cư được liệt kê tại đâu?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:169363:main:109:3"
+    expected_dieu_id: "dieu:169363:main:109"
+    expected_version_id: "phien_ban:khoan:dieu:169363:main:109:3:169363:b1d02ffd386d"
+    expected_source_doc_name: "169363"
+    evidence_text_sha256: "b1d02ffd386dd99e61e16c507b88ed4c493285060ef17958edc7c9b2056e67f8"
+  - <<: *approved_ready
+    query_id: land_dev_sell_asset_on_annual_lease
+    split: dev
+    domain: dat_dai
+    text: "Theo Luật số 31/2024/QH15, điều kiện bán tài sản gắn liền với đất được Nhà nước cho thuê thu tiền hằng năm được quy định ở đâu?"
+    as_of_date: null
+    expected_owner_id: "dieu:177815:main:46"
+    expected_dieu_id: "dieu:177815:main:46"
+    expected_version_id: "phien_ban:dieu:177815:main:46:177815:b187ea95ab4d"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "b187ea95ab4d4d62a877bbf87c0fe47cc5ea83b7d637bc313727ff00a4e04450"
+  - <<: *approved_ready
+    query_id: land_dev_house_compensation
+    split: dev
+    domain: dat_dai
+    text: "Theo Luật số 31/2024/QH15, nhà ở hoặc công trình phục vụ đời sống của hộ gia đình, cá nhân phải tháo dỡ khi thu hồi đất được bồi thường theo giá trị nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:177815:main:102:1"
+    expected_dieu_id: "dieu:177815:main:102"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:102:1:177815:bd85cb69b93b"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "bd85cb69b93b331dc0371511cdb1fb97cab16c4c47a2aef087a66d9229914f16"
+  - <<: *approved_ready
+    query_id: land_dev_perennial_crop_compensation
+    split: dev
+    domain: dat_dai
+    text: "Theo Luật số 31/2024/QH15, bồi thường cây lâu năm được xác định theo thiệt hại thực tế và sản lượng chưa thu hoạch thế nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:177815:main:103:2"
+    expected_dieu_id: "dieu:177815:main:103"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:103:2:177815:ed2586231240"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "ed258623124012ee75c7021c07c85fb1293af6845eaa080e93ef8cbe942034b9"
+  - <<: *approved_ready
+    query_id: land_dev_public_ownership
+    split: dev
+    domain: dat_dai
+    text: "Đất đai thuộc hình thức sở hữu nào và ai đại diện chủ sở hữu thống nhất quản lý?"
+    as_of_date: null
+    expected_owner_id: "dieu:177815:main:12"
+    expected_dieu_id: "dieu:177815:main:12"
+    expected_version_id: "phien_ban:dieu:177815:main:12:177815:7136067e85ee"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "7136067e85ee4129e7061079dc43ee32dae5dcecb18ac6483ed7a9b64ce542a2"
+  - <<: *approved_ready
+    query_id: land_dev_land_fund_principles
+    split: dev
+    domain: dat_dai
+    text: "Việc phát triển, quản lý và khai thác quỹ đất phải tuân theo những nguyên tắc nào?"
+    as_of_date: null
+    expected_owner_id: "dieu:177815:main:112"
+    expected_dieu_id: "dieu:177815:main:112"
+    expected_version_id: "phien_ban:dieu:177815:main:112:177815:c9523cda9672"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "c9523cda96728220db9d75918eac5dfc0fe5727d03894f13c93622bdff0e4dba"
+  - <<: *approved_ready
+    query_id: land_dev_land_supervision
+    split: dev
+    domain: dat_dai
+    text: "Theo Luật số 31/2024/QH15, Quốc hội, Mặt trận Tổ quốc và Hội đồng nhân dân giám sát việc quản lý, sử dụng đất đai tại quy định nào?"
+    as_of_date: null
+    expected_owner_id: "dieu:177815:main:230"
+    expected_dieu_id: "dieu:177815:main:230"
+    expected_version_id: "phien_ban:dieu:177815:main:230:177815:4141fb8bd337"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "4141fb8bd33769af780ebd3498f656b370abda72b8debf3b72ea209f52007455"
+  - <<: *approved_ready
+    query_id: land_dev_2024_law_scope
+    split: dev
+    domain: dat_dai
+    text: "Luật số 31/2024/QH15 quy định phạm vi điều chỉnh về quản lý, sử dụng đất và quyền, nghĩa vụ của người sử dụng đất như thế nào?"
+    as_of_date: null
+    expected_owner_id: "dieu:177815:main:1"
+    expected_dieu_id: "dieu:177815:main:1"
+    expected_version_id: "phien_ban:dieu:177815:main:1:177815:58e7bde27ffb"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "58e7bde27ffbcd4f0a0354a6138b5f5f209d525e3b27f5c750e122b58a100c21"
+
+  - <<: *approved_ready
+    query_id: labor_sealed_night_hours
+    split: sealed
+    domain: lao_dong
+    text: "Khoảng thời gian nào được tính là giờ làm việc ban đêm của người lao động?"
+    as_of_date: null
+    expected_owner_id: "dieu:139264:main:106"
+    expected_dieu_id: "dieu:139264:main:106"
+    expected_version_id: "phien_ban:dieu:139264:main:106:139264:c5bb1a4ca420"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "c5bb1a4ca42018bc38e9148ef4d63d54586515e0c08a2e015a9927126a6e5c64"
+  - <<: *approved_ready
+    query_id: labor_sealed_shift_rest
+    split: sealed
+    domain: lao_dong
+    text: "Trước khi chuyển sang ca làm việc khác, người lao động theo ca được nghỉ ít nhất bao lâu?"
+    as_of_date: null
+    expected_owner_id: "dieu:139264:main:110"
+    expected_dieu_id: "dieu:139264:main:110"
+    expected_version_id: "phien_ban:dieu:139264:main:110:139264:7547795ca8fc"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "7547795ca8fc46b2cf7059800fdc0fe4e858f6e49c93d07520b1ae9646c64350"
+  - <<: *approved_ready
+    query_id: labor_sealed_seniority_leave
+    split: sealed
+    domain: lao_dong
+    text: "Số ngày nghỉ hằng năm của người lao động tăng thêm theo mỗi năm năm thâm niên như thế nào?"
+    as_of_date: null
+    expected_owner_id: "dieu:139264:main:114"
+    expected_dieu_id: "dieu:139264:main:114"
+    expected_version_id: "phien_ban:dieu:139264:main:114:139264:0b805f0487d0"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "0b805f0487d0532d3cffc8a4b3899ab27480686c68cb6aa89174654ee5fb524e"
+  - <<: *approved_ready
+    query_id: labor_sealed_work_permit_term
+    split: sealed
+    domain: lao_dong
+    text: "Giấy phép lao động có thời hạn tối đa và số lần gia hạn như thế nào?"
+    as_of_date: null
+    expected_owner_id: "dieu:139264:main:155"
+    expected_dieu_id: "dieu:139264:main:155"
+    expected_version_id: "phien_ban:dieu:139264:main:155:139264:6dedfdf28414"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "6dedfdf284144cbb09c920b57fc139883f3c2f88ad0dc89237e08668b4cfd1a4"
+
+  - <<: *approved_ready
+    query_id: traffic_sealed_stop_definition
+    split: sealed
+    domain: giao_thong
+    text: "Dừng xe được hiểu là trạng thái đứng yên tạm thời nhằm những mục đích nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:18:1"
+    expected_dieu_id: "dieu:170620:main:18"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:18:1:170620:e43206196cf5"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "e43206196cf55d407ab6e8f04ad7d471f03aa35fa7dcd70d02bf47836d854fa8"
+  - <<: *approved_ready
+    query_id: traffic_sealed_pedestrian_rules
+    split: sealed
+    domain: giao_thong
+    text: "Người đi bộ phải đi và qua đường theo các quy tắc an toàn nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:30:1"
+    expected_dieu_id: "dieu:170620:main:30"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:30:1:170620:05ed4e29881b"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "05ed4e29881b6fb61cf7acf2231af5b66df537e741392265d12f2f4258eb944c"
+  - <<: *approved_ready
+    query_id: traffic_sealed_plate_auction
+    split: sealed
+    domain: giao_thong
+    text: "Biển số xe được đưa ra đấu giá và biển số không được lựa chọn được xử lý như thế nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:37:1"
+    expected_dieu_id: "dieu:170620:main:37"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:37:1:170620:740142303617"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "7401423036173fea81d4e8770d978b9593ed4adef1b412c8aea8b3d2381bb2f2"
+  - <<: *approved_ready
+    query_id: traffic_sealed_oversize_vehicle
+    split: sealed
+    domain: giao_thong
+    text: "Những trường hợp nào làm xe cơ giới hoặc xe máy chuyên dùng được xem là xe quá khổ giới hạn?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:52:1"
+    expected_dieu_id: "dieu:170620:main:52"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:52:1:170620:43a8897a0e1e"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "43a8897a0e1e98bda0a86448e43c070d3e2f5c8d0c2f91a0d07d634b61331353"
+
+  - <<: *approved_ready
+    query_id: land_sealed_agricultural_exchange
+    split: sealed
+    domain: dat_dai
+    text: "Cá nhân chỉ được chuyển đổi quyền sử dụng đất nông nghiệp trong phạm vi nào và được miễn khoản thu nào?"
+    as_of_date: null
+    expected_owner_id: "dieu:177815:main:47"
+    expected_dieu_id: "dieu:177815:main:47"
+    expected_version_id: "phien_ban:dieu:177815:main:47:177815:5477cb037035"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "5477cb03703545ccdb430d1b507688a81c25c607bfb6aaa18c7d6f009bc9a887"
+  - <<: *approved_ready
+    query_id: land_sealed_planning_funding
+    split: sealed
+    domain: dat_dai
+    text: "Kinh phí cho việc lập, thẩm định, phê duyệt và công bố quy hoạch sử dụng đất được bảo đảm từ đâu?"
+    as_of_date: null
+    expected_owner_id: "dieu:177815:main:63"
+    expected_dieu_id: "dieu:177815:main:63"
+    expected_version_id: "phien_ban:dieu:177815:main:63:177815:e6f4e9fcc752"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "e6f4e9fcc752aaa9ae38b71df4b37034c1e87ac8cc2d3441525ff316799877bb"
+  - <<: *approved_ready
+    query_id: land_sealed_independent_compensation_project
+    split: sealed
+    domain: dat_dai
+    text: "Khi nội dung bồi thường, hỗ trợ và tái định cư được tách thành dự án độc lập thì việc thu hồi đất thực hiện theo đâu?"
+    as_of_date: null
+    expected_owner_id: "dieu:177815:main:93"
+    expected_dieu_id: "dieu:177815:main:93"
+    expected_version_id: "phien_ban:dieu:177815:main:93:177815:2c6fd8cd7f9a"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "2c6fd8cd7f9a791b6a1ef25fe9c9e138fa254f07b6119b6a4a9c5753a601b600"
+  - <<: *approved_ready
+    query_id: land_sealed_annual_crop_compensation
+    split: sealed
+    domain: dat_dai
+    text: "Giá trị sản lượng dùng để bồi thường cây hằng năm trên đất được xác định theo vụ thu hoạch nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:177815:main:103:1"
+    expected_dieu_id: "dieu:177815:main:103"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:103:1:177815:5385ece33d72"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "5385ece33d72b37fbb1bb5b93a1cd57bcbe1b8e913336416f1de860c50adfe9d"

@@ -1,0 +1,27 @@
+schema_version: "1.0"
+reviewer: "Codex-assisted"
+reviewed_at: "2026-07-27"
+review_scope: >-
+  Title/metadata review of the 150-document balanced proposal. Core and temporal
+  documents were checked explicitly; approval is not independent legal sign-off.
+review_template_sha256: "f6658f383a643282e176f9a85b233178e5b2ca2ed7703036cc13b4d5bbc0c4fe"
+default:
+  status: approved
+  domains: predicted
+overrides:
+  "77981":
+    status: rejected
+    domains: []
+    note: health-care regime for beneficiaries, outside labor scope
+  "24047":
+    status: rejected
+    domains: []
+    note: correction-center student administration, incidental labor wording
+  "169600":
+    status: rejected
+    domains: []
+    note: ministry organizational structure, not substantive labor law
+  "10762":
+    status: rejected
+    domains: []
+    note: rural production credit, not land or housing law

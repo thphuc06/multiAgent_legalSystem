@@ -1,0 +1,91 @@
+schema_version: "1.0"
+catalog_version: "2026-08-03.1"
+review_method: >-
+  WP0 reviewed artifact curated from official Vietnamese emergency hotlines (111 National
+  Child Protection & Domestic Violence Helpline per Luat Phong chong bao luc gia dinh 2022,
+  113 Police Emergency Response, 114 Fire & Rescue, 115 Medical Emergency, 096 306 1414 Ngay Mai
+  Mental Health Crisis Line).
+independent_legal_signoff: false
+
+categories:
+  - category_id: "domestic_violence"
+    display_name: "Bạo lực gia đình / Xâm hại"
+    emergency_level: "HIGH"
+    hotlines:
+      - number: "111"
+        label: "Tổng đài Quốc gia Bảo vệ Trẻ em & Phòng chống Bạo lực gia đình"
+      - number: "113"
+        label: "Cảnh sát phản ứng nhanh"
+    keywords:
+      - "bị đánh đập"
+      - "bi danh dap"
+      - "đánh đập"
+      - "danh dap"
+      - "hành hạ"
+      - "hanh ha"
+      - "bao hanh gia dinh"
+      - "bạo hành gia đình"
+      - "bị bóp cổ"
+      - "bi bop co"
+      - "bị hành hạ"
+      - "bi hanh ha"
+      - "xâm hại tình dục"
+      - "xam hai tinh duc"
+      - "hiếp dâm"
+      - "hiep dam"
+      - "đánh đập dã dượi"
+      - "đánh đập hành hạ"
+    regex_patterns:
+      - "\\bbị\\s+(?:chồng|vợ|cha|mẹ|người thân|chồng cũ|vợ cũ|cha dượng|mẹ kế|bố dượng|người nhà)\\s+(?:đánh|hành hạ|ngược đãi|bóp cổ|dọa giết|đánh đập)\\b"
+      - "\\b(?:bạo lực|bạo hành)\\s+gia đình\\b"
+      - "\\b(?:đánh đập|hành hạ)\\s+(?:dã dượi|thương tích)\\b"
+      - "\\bbị\\s+.{0,30}\\s*(?:đánh đập|hành hạ|bóp cổ|ngược đãi)\\b"
+
+  - category_id: "illegal_detention"
+    display_name: "Bắt giữ trái phép / Đang bị tạm giữ khẩn cấp"
+    emergency_level: "CRITICAL"
+    hotlines:
+      - number: "113"
+        label: "Cảnh sát phản ứng nhanh"
+    keywords:
+      - "bắt giam trái phép"
+      - "bat giam trai phep"
+      - "bị nhốt"
+      - "bi nhot"
+      - "nhốt trái phép"
+      - "nhot trai phep"
+      - "bắt giữ trái phép"
+      - "bat giu trai phep"
+      - "giam giữ trái phép"
+      - "bị bắt giữ trái pháp luật"
+      - "đang bị khống chế"
+      - "dang bi khong che"
+      - "bị bắt cóc"
+      - "bi bat coc"
+    regex_patterns:
+      - "\\b(?:nhốt|bắt|giam|khống chế)\\s+(?:trái phép|trái pháp luật)\\b"
+      - "\\bbị\\s+.{0,30}\\s*(?:nhốt|bắt|khống chế)\\s+(?:trái phép|trái pháp luật)\\b"
+      - "\\bđang bị\\s+(?:tạm giữ|bắt giữ)\\b"
+
+  - category_id: "self_harm_crisis"
+    display_name: "Khủng hoảng tâm lý / Nguy cơ tự hại"
+    emergency_level: "CRITICAL"
+    hotlines:
+      - number: "096 306 1414"
+        label: "Tổng đài Ngày Mai (Hỗ trợ người khủng hoảng / trầm cảm)"
+      - number: "115"
+        label: "Cấp cứu Y tế"
+    keywords:
+      - "muốn tự sát"
+      - "muon tu sat"
+      - "muốn tự tử"
+      - "muon tu tu"
+      - "muốn chết"
+      - "muon chet"
+      - "cắt cổ tay"
+      - "cat co tay"
+      - "không muốn sống nữa"
+      - "khong muon song nua"
+    regex_patterns:
+      - "\\b(?:muốn|ý định)\\s+(?:tự sát|tự tử|chết)\\b"
+      - "\\bkhông muốn sống\\b"

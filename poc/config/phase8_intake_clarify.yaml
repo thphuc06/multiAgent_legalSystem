@@ -1,0 +1,17 @@
+schema_version: "1.0"
+rule_version: "2026-07-31.1"
+max_clarify_rounds: 1
+
+gates:
+  minimum_dev_fixtures: 6
+  minimum_negative_fixtures: 4
+  sealed_fixtures: 4
+  required_dev_accuracy: 1.0
+  required_negative_accuracy: 1.0
+  required_sealed_accuracy: 1.0
+  required_fresh_stability: 1.0
+  sealed_execution_limit: 1
+
+input_contract:
+  phase7_7_config_sha256: "a2cd91ec3b7fe52853190b9453de327070857200c4818dfc72bbd398ff1523c7"
+  phase7_8_fact_catalog_sha256: "62a88fd017834e2b3e62a5939088ff21dc9e65cba0cfbd98722d20601a92a3ef"

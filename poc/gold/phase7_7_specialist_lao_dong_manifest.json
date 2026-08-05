@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "fixture_set_version": "2026-07-30.1",
+  "gold_path": "poc/gold/phase7_7_specialist_lao_dong.yaml",
+  "gold_sha256": "9363f117498c0a4a6d4f5884665957c155cb3c12fdcfe905a261a38622128785",
+  "config_sha256": "daedcfe184611cf02d699473fe6bbe9435de12307afc708d0d7129a75983451a",
+  "fixture_count": 42,
+  "dev_fixture_count": 18,
+  "negative_fixture_count": 12,
+  "sealed_fixture_count": 12,
+  "domain": "lao_dong",
+  "sealed_used_for_tuning": false,
+  "sealed_question_overlap_with_dev_or_negative": 0,
+  "independent_legal_signoff": false,
+  "review_method": "Codex-assisted authoring of new tra_cứu labor-law lookup questions, cross-checked live against the real Phase 6/7.5/7.6 pipeline during dev-phase tuning; three fixtures (LAC_DE-exhausted, THIEU_LUAT, and one direct-hit case) were confirmed against real model output before freeze",
+  "claim_ceiling": "TECHNICAL_EVALUATION_ONLY"
+}

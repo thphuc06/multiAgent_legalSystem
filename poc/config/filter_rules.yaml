@@ -1,0 +1,125 @@
+schema_version: "1.0"
+rule_version: "2026-07-27.4"
+seed: 20260727
+unknown_label: "Chưa phân loại"
+deep_scope: "trung_uong"
+legal_area_requires_confirmation: [lao_dong]
+domains:
+  lao_dong:
+    legal_area_allowlist:
+      - "Lao động, tiền lương, tiền công"
+    title_patterns:
+      - "\\blao động\\b"
+      - "\\bngười lao động\\b"
+      - "\\bngười sử dụng lao động\\b"
+      - "\\btiền lương\\b"
+      - "\\bviệc làm\\b"
+      - "\\bbảo hiểm xã hội\\b"
+      - "\\bcông đoàn\\b"
+      - "\\ban toàn,? vệ sinh lao động\\b"
+      - "\\blương\\b"
+      - "\\blương hưu\\b"
+      - "\\bphụ cấp\\b"
+      - "\\bthù lao\\b"
+      - "\\btiền thưởng\\b"
+      - "\\băn giữa ca\\b"
+      - "\\blàm thêm giờ\\b"
+      - "\\bthời giờ làm việc\\b"
+      - "\\bthời giờ nghỉ ngơi\\b"
+      - "\\bthương lượng tập thể\\b"
+      - "\\bthỏa ước lao động\\b"
+      - "\\btranh chấp lao động\\b"
+      - "\\bbảo hộ lao động\\b"
+      - "\\ban toàn lao động\\b"
+    authority_patterns:
+      - "\\bbộ lao động"
+      - "\\bbảo hiểm xã hội việt nam\\b"
+      - "\\btổng liên đoàn lao động việt nam\\b"
+    authority_title_patterns:
+      - "\\blao động\\b"
+      - "\\bviệc làm\\b"
+      - "\\btiền lương\\b"
+      - "\\bbảo hiểm\\b"
+      - "\\bcông đoàn\\b"
+  giao_thong:
+    legal_area_allowlist:
+      - "Đường bộ"
+    title_patterns:
+      - "\\bgiao thông đường bộ\\b"
+      - "\\btrật tự,? an toàn giao thông\\b"
+      - "\\bđường bộ\\b"
+      - "\\bphương tiện giao thông\\b"
+      - "\\bgiấy phép lái xe\\b"
+      - "\\bxử phạt[^.]{0,80}giao thông\\b"
+    authority_patterns:
+      - "\\bbộ giao thông vận tải\\b"
+      - "\\bbộ công an\\b"
+    authority_title_patterns:
+      - "\\bgiao thông\\b"
+      - "\\bđường bộ\\b"
+      - "\\bphương tiện\\b"
+      - "\\blái xe\\b"
+  dat_dai:
+    legal_area_allowlist:
+      - "Đất đai"
+      - "Nhà ở"
+    title_patterns:
+      - "\\bđất đai\\b"
+      - "\\bquyền sử dụng đất\\b"
+      - "\\bthu hồi đất\\b"
+      - "\\bbồi thường[^.]{0,80}đất\\b"
+      - "\\bgiá đất\\b"
+      - "\\bđăng ký đất đai\\b"
+      - "\\bgiấy chứng nhận quyền sử dụng đất\\b"
+      - "\\bnhà ở\\b"
+      - "\\bbất động sản\\b"
+    authority_patterns:
+      - "\\bbộ tài nguyên và môi trường\\b"
+      - "\\bbộ nông nghiệp và môi trường\\b"
+      - "\\bbộ xây dựng\\b"
+    authority_title_patterns:
+      - "\\bđất\\b"
+      - "\\bnhà ở\\b"
+      - "\\bbất động sản\\b"
+      - "\\bđịa chính\\b"
+title_domain_overrides:
+  dat_dai:
+    - "\\btổ chức thi hành luật đất đai\\b"
+global_exclusion_title_patterns:
+  - "\\bđính chính\\b"
+  - "\\bdanh sách[^.]{0,80}(khen thưởng|công nhận)\\b"
+  - "^về việc công bố (luật|pháp lệnh|nghị quyết)$"
+  - "\\bdanh mục bệnh truyền nhiễm[^.]{0,120}(vắc xin|sinh phẩm y tế)\\b"
+  - "\\b(chia|điều chỉnh)[^.]{0,60}địa giới hành chính\\b"
+  - "\\bchứng thực bản sao\\b"
+  - "\\b(hóa chất|chế phẩm)[^.]{0,120}(diệt côn trùng|diệt khuẩn)\\b"
+  - "\\bthiết bị y tế\\b"
+  - "\\bdịch vụ chứng thực thông điệp dữ liệu\\b"
+  - "\\bbáo cáo thống kê ngành y tế\\b"
+  - "\\bxác nhận nội dung quảng cáo\\b"
+  - "\\bgiao thông đường thủy nội địa\\b"
+  - "\\bngười có công với cách mạng\\b"
+  - "\\bthực hiện dân chủ trong nội bộ hội đồng dân tộc\\b"
+  - "\\bquy chế làm việc mẫu của hội đồng nhân dân\\b"
+  - "\\bđi công tác nước ngoài\\b"
+  - "\\bdoanh nghiệp nước ngoài[^.]{0,100}(thuốc|nguyên liệu làm thuốc)\\b"
+  - "\\bdịch vụ chứng thực chữ ký số\\b"
+  - "\\btủ sách pháp luật\\b"
+  - "\\bbáo cáo đánh giá an toàn nhà máy điện\\b"
+  - "\\bvệ sinh an toàn thực phẩm\\b"
+  - "\\bhoạt động xét nghiệm trong khám bệnh\\b"
+  - "\\bhoạt động thống kê ngành khoa học\\b"
+  - "\\btruy xuất nguồn gốc thực phẩm\\b"
+  - "^luật báo chí\\b"
+  - "\\bvùng nước cảng biển\\b"
+  - "\\bthực hiện kết luận thanh tra của lực lượng công an\\b"
+  - "\\bquản lý gỗ quý\\b"
+review:
+  thin_per_domain: 15
+  final_per_domain: 50
+  final_min_documents: 100
+  final_max_documents: 150
+  audit_selected: 300
+  audit_excluded: 150
+  audit_probability: 150
+  dev_fraction: 0.5

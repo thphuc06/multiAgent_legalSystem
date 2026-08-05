@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "fixture_set_version": "2026-08-01.2",
+  "gold_path": "poc/gold/phase7_9_numeric_calculator.yaml",
+  "gold_sha256": "c9842103a035a876bbbbf18ab775c2cf1a3e626e2b85756635acbd643c3da100",
+  "numeric_calculator_config_path": "poc/config/phase7_9_numeric_calculator_lao_dong.yaml",
+  "numeric_calculator_config_sha256": "ea16f6ab90bcf908c32f8d6487b5f8ed34780e68559cb8ee34da7949984f14ae",
+  "fixture_count": 13,
+  "dev_fixture_count": 5,
+  "negative_fixture_count": 4,
+  "sealed_fixture_count": 4,
+  "domain": "lao_dong",
+  "sealed_used_for_tuning": false,
+  "sealed_question_overlap_with_dev_or_negative": 0,
+  "independent_legal_signoff": false,
+  "review_method": "Every fixture executed live against the real Phase 6/7.5/7.6/7.7 pipeline plus the Phase 7.9 numeric_formula_routes overlay (SpecialistRuntime(numeric_calculator_enabled=True), real Neo4j + real qwen3:8b) during dev-phase tuning before freeze. Both real formulas remain review_status='pending_legal_review', so every routed amount-question fixture observes the real CALCULATOR_UNREVIEWED outcome. Retrieval grounding for severance amount-questions proved wording-sensitive live (several tried phrasings returned EVIDENCE_ABSTAIN or REQUEST_BUDGET_EXCEEDED); only phrasings confirmed live to reach a clean VERIFIED/DU path were kept. The sealed split's trợ cấp mất việc làm calculator-reaching case is intentionally not duplicated -- only one live-tested phrasing for that specific formula reliably grounded, and it is already used in dev; the Phase 7.7 compatibility divergence check (neg_numeric_calculation_phrasing) independently re-confirms mất việc làm routing end-to-end. Sealed cohort is v2: the v1 sealed execution attempt (fixture_set_version 2026-08-01.1) was killed mid-run by an infrastructure timeout before producing any report; per the sealed protocol (same precedent as Phase 7.8's own v2->v3 incident) it is treated as consumed and never retried with the same questions -- v2 is an entirely new, disjoint sealed cohort, live-confirmed after the incident. dev/negative are unchanged from v1.",
+  "claim_ceiling": "TECHNICAL_EVALUATION_ONLY"
+}

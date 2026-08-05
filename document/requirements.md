@@ -2,6 +2,16 @@
 ### Stakeholder · User stories · Phạm vi · FR/NFR · Acceptance criteria
 
 > **Vai trò file này:** chốt "làm gì, không làm gì, thế nào là xong" ở mức người dùng và hệ thống. Nguyên tắc đã thống nhất: file này **định tính** — mọi con số đo được (accuracy, latency target...) nằm duy nhất ở `eval-benchmark-plan.md` §8; acceptance criteria mức spec kỹ thuật nằm ở `agent-orchestration-spec.md` §8. Mỗi requirement gắn nhãn MoSCoW (M = Must cho demo hackathon / S = Should / C = Could) — `roadmap.md` dùng nhãn này để cắt scope khi thiếu giờ.
+>
+> **Implementation boundary 02/08/2026:** các requirement dưới đây vẫn là
+> target v1, không phải toàn bộ trạng thái đã đạt. Phase 0–12 đã lần lượt
+> promote dữ liệu/temporal graph, bounded retrieval + verification, một
+> specialist lao động, clarification, phân loại/trích xuất và Case File
+> context; Phase 12 đạt `GO_NEXT_CASE_FILE_CONTEXT_EXTENSION`. Phase 13
+> sufficiency checklist + bounded initial clarification đã có plan tại
+> `phase13-intake-sufficiency-clarification-plan.md` nhưng **chưa implement**.
+> Chưa có Router đa nhãn, second specialist, Aggregator, Communicator hay
+> user story end-to-end được promotion.
 
 ---
 
@@ -60,6 +70,26 @@ Persona chính: **Chị Hoa, 34 tuổi, công nhân, không có kiến thức ph
 - Tài khoản người dùng, lưu hồ sơ lâu dài, học từ dữ liệu người dùng (episodic memory ghi ở multiagent doc §5 là hạng mục v2 — v1 không lưu gì sau phiên, xem NFR-4).
 - Phủ 158K văn bản với temporal cấp Điều; cập nhật văn bản mới tự động theo thời gian thực (corpus là snapshot có ghi ngày build).
 - Huấn luyện, merge hoặc deploy Legal LoRA/QLoRA. V1 dùng `qwen3:8b` không adapter; LoRA là thí nghiệm tương lai, chỉ được mở sau khi có baseline GraphRAG/tools và test set đóng băng.
+
+### 3.1 Milestone trung gian bắt buộc trước v1 multi-agent
+
+Phase 7.5 bóc `retrieval_evidence` thành một subagent/subgraph chạy độc lập. Nó
+chỉ thỏa một lát cắt kỹ thuật của FR-4 và FR-9:
+
+- nhận question + domain/date do harness cung cấp;
+- dùng Phase 6 retrieval/graph trong bounded loop;
+- trả EvidencePacket hoặc typed abstention;
+- ghi trace ID/hash/budget có thể audit;
+- không tạo LegalOpinion, remedy, deadline hoặc final answer.
+
+Phase 7.5 không chứng minh US-1..US-10, không thay Definition of Done v1 và
+không được báo cáo là Q&A/agent-ready. Bản đầu fail replacement sealed
+`11/12` và giữ nguyên no-go lịch sử; R4 version hóa riêng đã pass sealed mới
+`12/12`. Vì vậy chỉ được lập và kiểm thử composition tiếp theo với
+deterministic Verification. Contract ở
+`phase7_5-retrieval-evidence-subagent-plan.md`; kết quả ở
+`phase7_5-completion-report.md`; metric/gate ở `eval-benchmark-plan.md` §2.1
+và §8.
 
 ## 4. Functional requirements (đối chiếu component)
 

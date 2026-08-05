@@ -1,0 +1,248 @@
+schema_version: "1.0"
+query_set_version: "2026-07-29.1"
+review_method: "Codex-assisted paraphrases frozen before either model was scored"
+independent_legal_signoff: false
+sealed_test_used_for_tuning: false
+queries:
+  - query_id: labor_dev_probation_pay_colloquial
+    base_query_id: labor_dev_probation_pay
+    split: dev
+    text: "Thử việc thì lương tối thiểu phải đạt tỷ lệ nào so với lương chính thức của vị trí?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Semantic retrieval comparison only."
+  - query_id: labor_dev_probation_pay_compressed
+    base_query_id: labor_dev_probation_pay
+    split: dev
+    text: "Mức sàn tiền công khi đang thử việc so với lương của công việc?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Semantic retrieval comparison only."
+  - query_id: labor_dev_overtime_pay_colloquial
+    base_query_id: labor_dev_overtime_pay
+    split: dev
+    text: "Đi làm ngoài giờ vào ngày làm việc bình thường thì ít nhất được nhân lương bao nhiêu?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Semantic retrieval comparison only."
+  - query_id: labor_dev_overtime_pay_compressed
+    base_query_id: labor_dev_overtime_pay
+    split: dev
+    text: "Hệ số lương tối thiểu cho ca tăng giờ ngày thường?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Semantic retrieval comparison only."
+  - query_id: labor_dev_annual_leave_colloquial
+    base_query_id: labor_dev_annual_leave
+    split: dev
+    text: "Làm đủ một năm thì ngày phép năm hưởng đủ lương được tính như thế nào?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Semantic retrieval comparison only."
+  - query_id: labor_dev_annual_leave_compressed
+    base_query_id: labor_dev_annual_leave
+    split: dev
+    text: "Quyền nghỉ phép có lương sau mười hai tháng làm việc?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Semantic retrieval comparison only."
+  - query_id: labor_test_overtime_formula_colloquial
+    base_query_id: labor_test_overtime_formula
+    split: test
+    text: "Tính tiền tăng ca của lao động nhận lương theo thời gian cần áp dụng công thức nào?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed comparison query; not used for candidate tuning."
+  - query_id: labor_test_overtime_formula_compressed
+    base_query_id: labor_test_overtime_formula
+    split: test
+    text: "Cách quy đổi lương giờ thực trả sang tiền làm ngoài giờ?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed comparison query; not used for candidate tuning."
+  - query_id: labor_test_probation_violation_colloquial
+    base_query_id: labor_test_probation_violation
+    split: test
+    text: "Doanh nghiệp trả lương thử việc chưa tới tám mươi lăm phần trăm có thể bị phạt theo điều khoản nào?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed comparison query; not used for candidate tuning."
+  - query_id: labor_test_probation_violation_compressed
+    base_query_id: labor_test_probation_violation
+    split: test
+    text: "Chế tài khi tiền thử việc dưới mức tám mươi lăm phần trăm?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed comparison query; not used for candidate tuning."
+
+  - query_id: traffic_dev_driver_documents_colloquial
+    base_query_id: traffic_dev_driver_documents
+    split: dev
+    text: "Khi chạy xe trên đường, tài xế bắt buộc đem theo bộ giấy tờ gì?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Semantic retrieval comparison only."
+  - query_id: traffic_dev_driver_documents_compressed
+    base_query_id: traffic_dev_driver_documents
+    split: dev
+    text: "Giấy tờ người điều khiển phương tiện phải xuất trình khi tham gia giao thông?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Semantic retrieval comparison only."
+  - query_id: traffic_dev_speeding_old_version_colloquial
+    base_query_id: traffic_dev_speeding_old_version
+    split: dev
+    text: "Ô tô chạy nhanh hơn giới hạn từ năm đến dưới mười ki-lô-mét mỗi giờ bị xử lý theo quy định nào?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Uses the base fixture date inside Phase 3 coverage."
+  - query_id: traffic_dev_speeding_old_version_compressed
+    base_query_id: traffic_dev_speeding_old_version
+    split: dev
+    text: "Mức phạt ô tô vượt tốc độ từ năm đến chưa tới mười ki-lô-mét mỗi giờ?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Uses the base fixture date inside Phase 3 coverage."
+  - query_id: traffic_dev_prohibited_turn_patch_colloquial
+    base_query_id: traffic_dev_prohibited_turn_patch
+    split: dev
+    text: "Sau sửa đổi, lái ô tô rẽ trái ở chỗ có biển cấm rẽ trái được quy định ra sao?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Uses the base fixture date inside Phase 3 coverage."
+  - query_id: traffic_dev_prohibited_turn_patch_compressed
+    base_query_id: traffic_dev_prohibited_turn_patch
+    split: dev
+    text: "Đi ô tô vào nơi cấm rẽ trái theo phiên bản quy định đã sửa?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Uses the base fixture date inside Phase 3 coverage."
+  - query_id: traffic_test_speeding_new_version_colloquial
+    base_query_id: traffic_test_speeding_new_version
+    split: test
+    text: "Đầu năm 2025, ô tô vượt giới hạn từ năm đến dưới mười ki-lô-mét mỗi giờ thuộc điều xử phạt nào?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed comparison query using the base fixture date."
+  - query_id: traffic_test_speeding_new_version_compressed
+    base_query_id: traffic_test_speeding_new_version
+    split: test
+    text: "Quy định năm 2025 về ô tô chạy quá tốc độ năm đến dưới mười ki-lô-mét mỗi giờ?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed comparison query using the base fixture date."
+  - query_id: traffic_test_vehicle_paint_colloquial
+    base_query_id: traffic_test_vehicle_paint
+    split: test
+    text: "Tự đổi màu sơn hoặc nhãn hiệu xe máy thì chủ xe bị xử lý ở quy định nào?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed comparison query using the base fixture date."
+  - query_id: traffic_test_vehicle_paint_compressed
+    base_query_id: traffic_test_vehicle_paint
+    split: test
+    text: "Chế tài chủ mô tô tự ý đổi nhãn hiệu, màu xe?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed comparison query using the base fixture date."
+
+  - query_id: land_dev_old_scope_colloquial
+    base_query_id: land_dev_old_scope
+    split: dev
+    text: "Trước tháng tám năm 2024, luật cũ điều chỉnh việc quản lý và sử dụng đất trong phạm vi nào?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Uses the base fixture date inside Phase 3 coverage."
+  - query_id: land_dev_old_scope_compressed
+    base_query_id: land_dev_old_scope
+    split: dev
+    text: "Phạm vi điều chỉnh của luật đất đai trước tháng tám năm 2024?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Uses the base fixture date inside Phase 3 coverage."
+  - query_id: land_dev_new_scope_colloquial
+    base_query_id: land_dev_new_scope
+    split: dev
+    text: "Khi luật đất đai mới bắt đầu có hiệu lực tháng tám năm 2024, điều nào nói về phạm vi áp dụng?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Uses the base fixture date inside Phase 3 coverage."
+  - query_id: land_dev_new_scope_compressed
+    base_query_id: land_dev_new_scope
+    split: dev
+    text: "Phạm vi điều chỉnh theo luật đất đai mới từ tháng tám năm 2024?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Uses the base fixture date inside Phase 3 coverage."
+  - query_id: land_dev_sea_reclamation_colloquial
+    base_query_id: land_dev_sea_reclamation
+    split: dev
+    text: "Nhà nước khuyến khích dùng vốn và kỹ thuật để làm dự án lấn biển ở quy định nào?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Uses the base fixture date inside Phase 3 coverage."
+  - query_id: land_dev_sea_reclamation_compressed
+    base_query_id: land_dev_sea_reclamation
+    split: dev
+    text: "Chính sách ưu tiên vốn, công nghệ cho hoạt động lấn biển?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Uses the base fixture date inside Phase 3 coverage."
+  - query_id: land_test_effective_date_patch_colloquial
+    base_query_id: land_test_effective_date_patch
+    split: test
+    text: "Văn bản sửa đổi đã dời ngày bắt đầu áp dụng Luật Đất đai 2024 sang thời điểm nào?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed comparison query using the base fixture date."
+  - query_id: land_test_effective_date_patch_compressed
+    base_query_id: land_test_effective_date_patch
+    split: test
+    text: "Ngày hiệu lực mới của Luật Đất đai 2024 sau sửa đổi?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed comparison query using the base fixture date."
+  - query_id: land_test_recovery_compensation_violation_colloquial
+    base_query_id: land_test_recovery_compensation_violation
+    split: test
+    text: "Sai phạm trong thu hồi, bồi thường, hỗ trợ hoặc bố trí tái định cư được xử lý theo điều nào?"
+    transformation: colloquial_paraphrase
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed comparison query; no current-law claim."
+  - query_id: land_test_recovery_compensation_violation_compressed
+    base_query_id: land_test_recovery_compensation_violation
+    split: test
+    text: "Các vi phạm về thu hồi đất và đền bù tái định cư?"
+    transformation: compressed_semantic
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed comparison query; no current-law claim."

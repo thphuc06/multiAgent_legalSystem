@@ -1,0 +1,4537 @@
+schema_version: '1.0'
+template_sha256: 180fd556eba0678b3e451b0ea81ce2613777cc73100cb325e8a5013ebb859b95
+review_method: Codex-assisted conservative abstention review
+independent_legal_signoff: false
+decisions:
+  df947bb6d966f93909af:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6edb90714bccf3679c10:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0a7a6f52bbf6b282f9a2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  02db35749cc33410c6a6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  42c5a591bd668ebde9c0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5c4f12411b9494cac715:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  102d3c7d07f85f392069:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1d1b51ccae3621d9cdd3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dfaa5694a991ed7bfe81:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0fed40caffcc1ac12277:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8f354d19bef2551bf24b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  baa95faa9c401282ab33:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  958855b0b6f8d9362c7e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4af0bf241b0db2871a64:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bb6d2aa3b51ce641c73b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ab3fbcd04c610aeabe51:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3c826f14305e53d7445e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  938e3a2b7a441c453308:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1ff98c452ffb3ad39271:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f9c1957ac07d1718ff5f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  86c2201f962d440f5831:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c3804a6169948a68abf4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8002dc6c6cf4833f1a67:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  91e822a5181076963e3b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cf7965f16e91a20858ef:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  34f20d6ad782c3641b14:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8cc454881901b060fc4c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b81b8dffdf970a5c5b20:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  334607c2e0b93ed070c5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a0f281ab13ffdcd88abc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d21315836dcd3f5b0b3a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9c8d4a1887a71a15296e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ab58a2f6a33527bd36e3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bd0a71c4b9ba33099ef6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6971549bb7d3f095303d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cf24b11153ec996aba6f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2b28bd58af013c3e32d7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cd90135ce928411dbe82:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7c48b6d131ffce8d4e89:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8e6d53a6693341cf311c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  90e2f37592e2b3090a73:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6684f0224523f8106901:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  172ddeec6af85cef46e1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a1443508ad2b02d3ba03:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0d68df6cec3e40a6d7b3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  633939a1b952bd0ae610:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  23b4f15b1e8f9aab541e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  78c03c7b27e56db2cc6c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8a96954f8ed979cb5f8d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9c14e9e5831a67ff5a14:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8fb7e661ac894b558b3b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a308fc5238fc4abd640c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c772705641332adef3cf:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5a8b670ee9d0102f74d0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  93013dacf71dfa6556e6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2d8e66e2d01490668a86:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4f7733862d6df11f3fca:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5b1b0889f76eb513e80a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d84f9d4a3fcd837dbeb9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b58f16a8d257f1c5d734:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c5a514213a23f73552ba:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ebc5d31c3e624a23b5da:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  022172bbb8ab1266d2a1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  364ed0fe926cd4aada8e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  30822132c5a8951f9474:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4bbb400573d0ae2a6c3a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b96d9965c4e96e1f7f7a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2f98fc0db783a8397cda:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e5a40793992aa8db0103:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e29a70b3ce3d7564ef66:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  71013c9cbea9eed2b5cb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b9fb01324c129ae4e503:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f2d4ad0a1df18eb845ed:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e56190ecfc8782963748:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9280557db066cbd1ee0e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b2a3483678e26f98b8cd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f2587898622c5754e4c7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c955836bce4ca75bfad9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  121273d8f9a689e0b8b4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e651e6518aa97bb2310f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  97bb75467e23897c685b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b04920e5b3a0d584230b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  035f618375a2eaee3171:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  67fb6e34a43115258bbd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2d77de567bba2a2a5e16:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f1a0ad18204a33adf5cb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  87014bec5264a3a7c04f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ffa0c6aa3d933a4b64cf:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2c9cb4e10704f6fbe252:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ff39601cd8da0bc87221:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  751776e4a444279c1662:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  04a7afb7f108316bccb1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  444b859983d5a66b7e09:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  542845f89e19e4ee656e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3342affd320353da31d4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2bc24a420f1ec580a5e1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  76698ef2f66f52bd429b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a04825a6729719e55970:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  93eb094022914ae0c28f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3f881fcaf800dd73b314:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d9e9c1de069432c0795e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  adffa8f53c0bdbdd030b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  284e1013735b2bfdee66:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  388f64d83109e3666c7c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  542472c8c1ceb9aff4fc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  46114385dfa9878e380c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e5a5b0fbf915999627a1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fbe49188d613be421f5a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5c4621fa0fdd7f6ea7c3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fe4b042407c5d7d7c310:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8b16d03fbbd04bc2b974:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0f49ba9acc23fcb12795:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cef7fe6d3a8a35469bb9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  37dd9d9075ac7645b227:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ccef1c5cdc9d4279a8a0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3dbcd7c66e3f198d4dfa:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7c18f05fa7c5e98da228:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dd2283efb13b24385dfc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  08654235fe5cbb0dbe81:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c574dbcd6fb01719662f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0dee62b2693a418b7c74:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e2bc2b25c8fbebd1537a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  33bf776758335c134757:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  523b503cb0801ad9d2c0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f6347f06d78f58af54c1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1e739c0a0f33b8433ef7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b9a4a55713a076b5198b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8c4a245166ac14612e65:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  78378529edcfd778079a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0105cb23f78253325975:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1d8ccbabf6efb6851ab4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9bc86a2c9a90a5a6f65f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2d00b4a50fd383e20eff:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9bd904438b6947ad243f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  579f9d77737c4a40d11f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b511e0dd75735796d7c1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  882744319bfcbbb359b8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5e70933f4f9f07a485b4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9cbcdb7c5bc0d47f30e6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  29fbf17b4d4a184306a5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dbb3f15b0a59708fa1a8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  897ff2a1a1e2995655b7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  96e6c7909d2cd52992b3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  922862db704610200cb0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ca64a144726b203187ba:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c3d6223315a26cd499d4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  215a25176dd0c1f4fbb7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  75b82ecd2c484dca15a8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2ba6e684f82bbd826fb1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0cd7c4438ff5b7f3e334:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  591703b2de28d7081258:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  979225ac07fd06ee3f68:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  30e36b78bf70afe2b1df:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  646c7a6434940994c97a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8ed680ba9b4c9d275c31:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c0ae0ed553173a45a88b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6267d7a7176ea537c3a7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ebd578b6e91dd0dfa635:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  841ec45fe1ce5aac7505:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f6a19d322442390edc6b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6dc7c06fc07ca21f1c64:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c5edb95a1afc5cf54667:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fa63dfd9cefe6f36d28c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b6dc6cb2efdedecd7523:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ce41ba14b6abfefdb8fd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  61a86b3cc9af61536638:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  510642c9eb41c492913e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8cf12a2a9b1742b704fa:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ebd3f31cedd98364ac50:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cde6e8cfa7bc0ee1fe42:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cebc1b37849b3a522b6a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  41678689c2c4cfc3ccca:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  929c77825a3716f32301:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d96d5a4690e1b6945cd6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  63c275b0aa082aa2caf4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4a3910329880a19ba855:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  19106ca3986ee1856cec:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  478bb342cdf1dd0af329:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  252ff56489d488a10ea4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d1e03ddfbf66bccd2bbb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  75a5b130fd3e2083a7dd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  48bb1a2194d808366539:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c21c5a4efcffa3e4d7d1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ffd2741cdf5d357e7c8d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2eec0ad32bb871596546:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ef304d4bf44878773395:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ca8d05e4a562af7baa18:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8a0cd9a1936125f4a5f8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4f54cabd20b60fd5fb13:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8f97e6b907035ffe2d83:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  57b2126ff2fe6d52a810:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f4497a14568c287aa7f5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0dabd6cbc043dd2be9ff:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  237518af8e836406ed56:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2e2de653643c849fa07a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  08173492b0fdc01c9240:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1e54aa4693c4b5481a2c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  646f86a462769e1ddd7c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dda481a037a2fa84c780:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1c9e593391568e6ad98a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9b02898356e04f0a5dc4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c2ba23c6449f673027b5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  440213601d4d91aebe50:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  64f7af7fffb544065749:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b86bfeb5a7cb2f0a9bb7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1a02e2f4316c79a60c70:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6dfe5aad2c4009efee2e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bcfdbef51792b515d2d7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  93e07df971c660142e05:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  81c53dbe89e173ea70b1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  753c068ce930f1fb9f79:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  82f20defc4d17af24a8c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  caff3718b032cade857c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cf1a90a63a4bc1817e2d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7fd95742fc963f67ee6b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  63c9a9238fc18c09b854:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  499dde25c849a0f6f0d7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0a0bec85ace3ed5aa0d0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  77b6987d5c3f02c94e77:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ed6d81e0bbf75583efec:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  06a6c9ddd5ef69247598:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  53abd6ff8d91f100c6f5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9251ee8f8954751e7457:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  16e7553e3360bf1130d0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9053f576e75a3e318f6e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2b1e76664e5bf8a13d08:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  433b5c18ad1320a1b10a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c73145b1102c22234a2f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  db4fb02496dc3147b0ab:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  24ef9844f0c5f5c57c55:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bb3d8afb6a0c0f15b182:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a020551d052c9e0494dc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e11912bb7d7243952219:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ecaa4fa37112b1e065a3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3dd5628e33ffa6182868:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a0a177a9e9e7f423925d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4d1bc8b68e71c7c19ec8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8c3e0253ca555572f7f2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  610706cef8bb60325151:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  14b3ca9ff8f439472825:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3bb14759d0036522a4db:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e021e756a2f5e58fb4c9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  31c8da5ae54e24fe0671:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c7596032ee2b1d3c4b26:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  32e3ab9a9f60eaf3cdce:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9829f06c1348dcd9b47c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d2d259ae379579328fc6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8f3167572e1d3387cee3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0a175bd00b1656e4cd7f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  17ac964cc8490042d885:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  27054c1e838ec84dbca5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cb447137d3afb293f9fc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  09b41f888310e77f74e5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f0902699a2058fad2d74:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0e465dbca870d75eb57d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fcd7ea74c3e9ef6d2ff4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a9e5547912053d8bfbc7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c394c7e2310b6bfb794c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  01636d459c1860de172b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3ebd54439dfd0497c99d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  16564c0edd0e8501dac5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  480f8a731bfb4a915a57:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  003348ab8736dab02e98:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  27dd04056ffb1bf20606:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f2a9f51a45a7f52716b2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0d9a9871f31e7111f0df:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6eb8ed74a4e449f10982:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5da2966812e325878f2b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bfae86ee51d474e31c6c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6b3f5c6e6253163656ab:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fcc94cf9220e2ac35db8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0d53fff706ff2d2ded20:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8c7d759d04f80f875e0e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e58fcc95f8b3325bb2fd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  40c77601fb0063248181:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  64d86fbee0c4081b023d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  630a38c0f88c74f9ad9e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e93aadc5b759bdc178c5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  53038a078e73a6b590e1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0e1f08f46b6a072c5d4c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3d8b4bc359b1c8d0683d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7b1d3b7131a19739778d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4908a3c1b4666e4a08c1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3b2462f8ba3463713e87:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e8d2a21126fe5a6a4261:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8bb9cde8a707f17ed175:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6662e67e4aaf81775e76:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2730b397c706db9d356a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ae23e517a52bae6c70f2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e92134ef8ad0b2e8ed56:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a6098fbbf80709bd7f23:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  46c0106b4d33844948c3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  28b673bc8b54fed4b5f5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0e4d63116172db6fc0e9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  78d4b1ecb0570bc1eb5f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  888e56570fb9b26b6025:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  57a82591ac675bdff8e1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a73452a4a8cec96c63f4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bb70b1636417e0f39cf6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4548f50e94615e4b704d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3645cf8884f7ed933db6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a41a26cb657e44102185:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2938ead22b4256de35e1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  597e611ea14e8b535f29:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cd0132001f5b826403ec:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c893b74236df2716ba47:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  66098380c7f3d8b5e9b8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a9380cd6c50b51e45b4b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  04a965e8356a0f60b574:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4a30ea498812a9c10f50:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6b6419c487e524895f71:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dfc193fae589658b8b17:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2e0cf2824598f123654c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  126423056f4bfca4f1a2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2e978fe42c4002ec41dd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d0208c3aa9e9f56ec867:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  af753702e7db7cb3ef1f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9a290df437a2ddfb9b4b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d82fcdb091998dab9e16:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6ea2116e6f16749bf18a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  185dd8d27fcd79bda72f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9472aba58ecef2ca46ee:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  91c29cfff9cc220123f6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e93801b60a27f9cff984:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  22e91ce17bc67f25b62d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ff7b4f75f7fce91cc955:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0e25517367842f511b91:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  413d5fd902c404a2be48:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d3d6ec8e0451b2602194:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  25a784dd6685a63c5c8b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  628a35782f8cd9ac049b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ebf5e7c80c1250bcff18:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a80e29d0d44d9e9b94a2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ed9285ce0a7a014e3711:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f78d68971a267895585b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bcf2a4916de842520a6d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  061b5a62595c67a803ff:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3b86b43cf71440267b1f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  95877dd16ec07d5229ce:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  41f732bbb2b011654446:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ed72d69c3c6d9a45e98b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  252eef3a3fdcab92c436:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8ad59c9f99138838f3ce:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ccc2ca1a49798d74f88e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  42ac9d27e7bbc4e10e90:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  738432edc8247b01b93c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  85e4e7abf4d063a2ba1f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1270fcae4c13e5095427:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dabc4c6d79fb2d64729e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c166918692341399466f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4cfe0556df5d665d4fb7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ca8418226f90bc45ef00:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  595844585efe3113c976:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6d6d483f75e6cbd9390d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6be5a6e6c7815c012e91:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a32c653cb7cd733acc00:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8fe6f58872d577a5f37c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2824cccd291c12da9694:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  86e3cbf005901a014dc1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e2cff0b64923ca94f59a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  293b3587391e3ed42f4e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  47fddb3d685719c0ca88:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f23082a92a0b0dfbc968:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8e683292f4769a41d374:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  58e2a7b75e19a84889a1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  306c5f81b0bd446e7f3f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  21d147e48f77adef03a3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d9ec766d87deb8b18b19:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f93a525bc56048e8cfee:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4a9a6e6b6239fe3c377f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  771b6bfce735652e70a1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  12682ae4e6f9e03b487e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2c965721e218b21c741c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c3b3039f43837b27e4cc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d4e0979beaede0b8b769:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a9525ff75e933cecf984:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2a3f29c9cc85a36f9e8f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  55e2d6b166e0364e1fd0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f2da3b34ece9e20b3e58:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  808c6a0c96b8e6f1aa04:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9bb9643d4a5a540ac1af:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d6562c9511196263b6dc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b4f244dfc3fb96b7796b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a71518f0f77a166a4cb0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  90cd060dbff7c78ecf1d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  17e61df33ef471b3f069:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  244feee0756c3123ad1d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8b84d8598150646f2f5e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  23211e6f869b2b96c31f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b54d75441c74246e769c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3bf664d43f626fa4acb1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  49ea8d585370ad85fd2a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b8564c0130d655468ea5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  401ce7136294af7d16b5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  53d6fc23875bcffe5818:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  25104872a5874b360ab7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  832734b3c52d1d137aff:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2dcf470e34154b82bc07:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c130c9c31665b5b0542e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  99e64d8a96a61496feb4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  388f65acf4bdc4ac4978:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bee06f3d70ed91273362:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  14d87edea72577761fbd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b0cf952e3c4148fcd84b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3f95bd9d3be6cee1ce77:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  11492fa9e02deee5800d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  601cfe987714a5ef1530:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6de341475cfc62ff1936:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bb8e9b20bbcd47082be6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3494dd920ddf37eab76d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ac8d080e56462a9c77b1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a7573da83f70fa4072ba:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7e44d754007156d946d1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6330e23074242cb1ce22:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7e01808b7ecd800298d5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  acca8a908ee4bacdd711:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  564fd77a525354dd1b1a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  348b7c5f0f60665af802:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d3c448a74b2570ad44ae:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9cc73ffe2b4e56105411:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c469662f0151ef98e889:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a724e72c7021e69bd021:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6ef2c58191eaa1f4b2eb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  78ec6d92aa4168770762:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f500ca208ef1e53e81fb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8d573b82f0a49df6f23d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2f86d00c4ba5f9feb267:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1e106527e3b47e5037be:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  444e76066bdec023deaf:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2e3d56a8b3e1cf9fae7f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bfa7fc523749bb8ffd28:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b47f27a129d3ca515967:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8ce81026501abc5c51ba:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  664a234547982c43af50:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  667e5153d963fbbb7776:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c8e91318103bf9bcaa3e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a92ac12101a628f54b12:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  42adfbad2262edf08f0b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c70ab88c3748ab5ebd66:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  42f41eefc05b926d079f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e05cff75e32b7cb3dcb2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  31488dcc983ec49d3018:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  451d52624a79dde64395:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2c38a74a10beef4ab805:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0c706a39336a457f0db3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fd0e56571c1b07a72943:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  43377e09bc153cfa3468:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4b5f29dc64a0f1b4e403:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bbe6b42ee98105b4a588:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  78c45ada392930058a6e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9999478eb02fd7b10510:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d79719a3a7be9a9947d5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1a8dd96b2c45fa60bfb7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ab3c07f3037bf0bcff1c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7de384b69a67e836f7f8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bd031cbc89426a1428df:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5dce82e9afc121962b6d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  67c11003aa7b31250b55:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ec63565405ceb23c37a0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d31fb8ebffc3025ec4e0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a9e8d9d5cdde1ee4c44a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1ce28ec4849e7a5cd880:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ef3762220a9f167ed2a2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  03846d374f18d89f4032:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9d0bfda59154ea6952bb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  be715a5d1b9d5b99d36a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ee7568afd708792e5d76:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d545b33d72d07ac69998:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  47990993e53fba1eccf3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d7828aadfaeb1b4c1243:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  36d30c671f425a37bcc9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  aef252a9249c6e77c523:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b95ee1ab406d5db235bd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  44236e70392fc46ff078:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f59c54583d0a63693485:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  21784cfc9bb00a575600:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  81b378f1d859c59ba72a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  65cc4e0ff665f797c7b1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9aebdef4205ac2ea1304:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f97a00ce21e4a7b01e1b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9a5aa58ed2603a90d7aa:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7fbb9752d065dabd477d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  34a8b8991289b880f9c5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9f054106d3c860f6c1d0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4a98519b8245b9f34872:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  48b1f312bdc788d88e68:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2eb5ce601385e81cf8fb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cec66e7db8e348003958:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5d84d7b02ad41d9df215:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2a0b27c329bbc5150623:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  44c4104120a704437692:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  32fdfb650bc61142be89:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  573395effb471804d381:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ced0a5809cd450d6d5ac:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  94571f323deab31d4086:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1793b2d21c061c0290f5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0497656d8f1d63bbe8ee:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  af7e465bf170029e4a75:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b5413001cd84cc9a7172:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7737c443fbb6b94d08b3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  72b53f9b5676b79af264:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2be0f9b93d5f607e8785:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  992b782b97e6ef2d9b0b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e304d2deff229ebb5093:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  15bccd3ce7b60eefe543:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  16b314d80e9210ba3722:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dfae0403d5331ac528f8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e7e3cf5d73dc694cdb5c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  85a2bb58f51ae5268957:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9bc9fd5af3ce9866abdf:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8e3998d8fe883fb13f9a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  131aeac4623ccd14888b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f6db553b5e0db2d6e5ee:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  31039447ea35aa3e5060:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c8b5eb5e48d1f3243386:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0b8fd88854694cee8103:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  488f14dea8453acf02da:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6737ab083066dbc28362:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  60923f761871930e8461:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2ec9ee85a39fc78b2933:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  63e7c0015d5c99e2300b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ce02e813def8a4f78477:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a305f3180a10ccc3ba3b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  33358e5f638b49b2f1ba:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  14dde04775f1d8ca231e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  23d6156d13a577d081b0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f10d3d4890334d90e178:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6cb6849e335d250221b7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ef1f807d2a5d880bff34:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9d25d77650d888cd2625:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  df1d541c6021d0f71901:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7468c44a391ddfbb5734:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  05d3e31e0511739b161d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  96760421d915482a1c28:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3c61e1e189ba1755c8f4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5396a990a5363a058e7f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8d07b45fabc57fb3d051:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8ed122fb20e1f6d29cf2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  438940c4f099e4a19860:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9d77dc925ef77792673c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  37c0e875f9627af256e8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  80c11949e2272abc87b6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  410d180d163b8cdba15d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  65f27ae361c7ff99eac0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  37cad0ad3e0f72a52718:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f7bca877591bf4863bc9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  44c901369d1778ce6536:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  97b0371b7e23da03fe2c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f9e653de8479032ac212:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6c5299f99a736cd90cc6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  65ecc58e2fb8f9a51413:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6817b1d3230047073594:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9a3478b8ea47111dffd5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d750f7f83d2a68355056:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5577c27d219d479dda30:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e107f09890a1413d282c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a315d32f750cf3d4fdd0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fdd1696e8f9a03a846e5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4d4a18ca07ddaf6d9b4c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f2960fee250b202edc2c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f59801b6e647ae987d2b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cc1edc637d60d5c5f351:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e9a613be70de3da7cb3a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  60c978c4a2d78b294fa7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  58ce40999b88d5026c66:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9c5abf3d2cfda4c15269:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  da3148200a31be8bcbbd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  de65378c79021aad1d8e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a3f1231a955b023782e9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  09a6643d052e9cdadce5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a20260dba9c79e7c0bb0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6073c31f9ab33e96c518:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a6b6e0ff543c46899410:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  27b2e019894891cd83b8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0b54979f93496129db24:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  18f25a0eb85b47dca347:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0b5d115f6c26c07e1f70:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  67a3e633812d5ad2e4ea:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fe749bed817d5c184224:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9d00d1bc7f0157a71b01:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  83373f4744b6e7df9350:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c052df3af3cada3b93bf:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  aa72e614658d56713264:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2189e2ad18379491f057:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  69b1411a5a4dc75ae2c3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e8a1c4d1194b1d0c6b1e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b1b4af3e0d74ddb267b4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c1d46ffc0645b85fdaeb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f09c2fc86e8b211a68bc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d6ba9f26169718c361ff:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b2ee84d119ca9554e214:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c8a3307e71db1574fe8d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8507beb826ec84c288ef:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2d525ef91d062533c511:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  751470da1c3d354bc5d7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ab1717ab9b125b155ff5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  559af6f8a8abe8cdfe73:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0316e4d399d2fbaa3db8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  25642544d7cdd0ea982b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a4e836d4cb7cca0536a9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5958b2bd53a708ed8b31:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  55e2a4d0763f493a3eb0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b29d611b09ef329e5f49:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  aae40249471cafd9af6d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  21e87c4f033791a66c84:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b319b28abcd908ecfa29:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bfafe49278e70999d44a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0e3b8944e0b8e614b238:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f9de91f5a115ab287dc1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  497cc9b4152b41dac2a7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e48f1c4931d300cf76dc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  37e82332178f668a563c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  78864f10a188652d9eaa:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b62092d4fd32448ac83f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c89ed25678ab63f717f9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0d3c0b82ae12e1f2cfcb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b2378b20c6d6a0b350e0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  993829c2c99f59ef34e3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  81dd87a7dbfc68593a37:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a8a18f72db464242bb4a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  622b9a148df82d1e926e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  77cf45ea06a73719115d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f56dae002539b6364dbb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  38c4ea47310c6d29cf20:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a69eb0a22c29cb36006a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9a4815ad583f26a67c61:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6ea194fe55103c3baa2d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  51165f9fc0e1998077a6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a0b23f203e6563fb8dcf:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5c84202561fe78feed52:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  30dae9df94bac2ce24ac:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  eff904a5b78f9e735a00:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  96d001feccc42cf9f706:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5e667ccedc3b8e4eea70:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e77913c68356194c0cf4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  30cf4eb861ff77351837:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e19062a6150437f43c20:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a3950003cd7f1ce0e7cb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e2296d832546dab42ac6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  799b69935d4408ae412f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e2d3000d522d4ed25bbe:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dce40622f66ffb789c53:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  332161231f1833cac82a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  179b590c0e2710e1cea4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0c69945d6408e90f2d08:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0b628c6a5486a79daddd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1575255e28ce24896304:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f33d700f54d4c7abc04d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0351a352cd77852f93ae:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  52bfd3b6093fa102d16d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6390a9569e3e59670eb7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  451d6f9f516388d32d59:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  79191bd7941b3ec9524c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b5a92f87564b6f69973b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2adbb44176a8706dd8e0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  842bd7d955b093149581:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9f741602f560babf31eb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5913cb25c8092daf3aae:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ab8137082525edcfd480:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0c96c0a3f672e8352c10:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1a82e977a9f52b76c1f1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c1ec2740b28467751a50:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dc06742a5837da2f9d42:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e5bece9b0d7769fe3d30:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6814e6d12556c4ec9904:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  54ee0457c42b15c1e443:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fa8cae721ba9faebdf0f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e20b56f45a779c4c3711:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  31b8e70e24690e288eb9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  239b068cf74dbea45f0d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5ab9ef77dd3f1dc0f197:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  25de8251a221fa38ace9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ae3d28a09f3d64c854f2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5f002de84861776784dd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f2784b891b08063007b0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3c858d1afc721a369635:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  36ee657b821b3317bb76:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a1024a37c57d2b00ee61:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b2b137d68482f41031df:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  983142f0dab66160b506:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  46f4844f267f434e2d66:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d90995bff7ecf6a9f1ef:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  969ca9593c11c16196fb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3194d805b8087293b137:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  650d22d0b2d163951d49:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f3a7028fa9c2e6a68bd7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  076e302e89a37157c000:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  363eff6857ffdfc495c1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c8df80411d22414255e8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5b72f63bfafd0f1ccedb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  be8ca69d6703d20936f4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  abac3ba9d96f0a91cdb7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f4eea4bea6600b455c07:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  52970a0ba86bd436f3e0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d5e1abb112cb8a79e251:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3d3da85d06fd9b7dabac:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7828aec3958da3864bfb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b0313bad2059eea8df3f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0fe80293ff870a20dc4c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  344a056015bec41552cd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  468c3f350378be236154:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  105751862c5bb585a03d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  90ca2cbf8d3273476f81:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  19f05bac927ae16bba67:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  93cd242e1f53b7699a6e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e41b2c397b173f725559:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  470d35f2580abee7d195:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6bfcdbe5970d67f899eb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  20ecbf2e4ea16406ebaf:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  50f253bc9f4986d51b98:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  84fbf5295266d2765405:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2cc5d9b97ce5d355ed5d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  275524b4ef402bc916a4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1dfb5b58a7d8c00e9d05:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d32652dcab9d3c7bd53f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  70043983a1f3aec3ba74:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8c8d4d26fd7f80139ca3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  194b5df2f25c0e903a4e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  541bcf009441825f3cc3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  03629c454d61266a2cf5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7abb0b853c864fb39651:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ee2047f3b583a1f5b362:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  80d04960babd48155936:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  32b24ca4cd1bff44db68:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4b8886c9746bc6f3c8e7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6d11c2ef4942068b8d16:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  10e3a42a177a62de007a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1a9fefbbfabeb94a2058:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6e119fc4dbcf27786849:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d3fa67932d8b5d97d134:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d5e3c42780494b823031:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a1e4931cf13abc539d3c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9b20b92c0d99fe186475:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  57ca683220fb3c142e24:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  49d90e9e1e617a56e550:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8ad5d097f1468ca20ffd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  84e220dd6f1bb9061b74:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fd01a1085f6199c58d61:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  81c293dc6411503eab5a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b097b210cb71f7fd0348:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  43402c32cf23c7a1f867:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b2a9e65f8cf3443e8332:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cdb4e7dcb7c848710fa1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d742cf161d3720aaf319:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6fa745e35d49af1e6f54:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7bf4a3761e3446c22911:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  48ffb8b27218c014fdae:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5c58e7cb0d2663d0540a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  093c6437568f8123f93b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  38176c33c257dcbe2ae6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a59ce37b28935ad5d306:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  95da0992b8e303e4e867:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b34cb0a05c68878cd1d3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f773914328c3653c352c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e2f82d9801e2401e918c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ad1f1a1f960b581548aa:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  98344bbbaea1c0eb8bae:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e63370aab284feba6cc1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9e1dcf21f690214eb2cd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6d4516cd07097624076b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  29a4a9880535e01523a6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  214b1eb7f3f29afce5cc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9ca9ed0812a8a2f0434d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  61b594284169f89bf93b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  24531891cefda6439cbc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3dc1fb0ece9cc72bb158:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  36de46ee50abb80e8ea5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f10483640df25eec2e64:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  eb9e92ca4cac00ec5030:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  899e49c9ea177bd91d31:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  eee9361695f586d7dff1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6e5d400b25875769a717:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4e14b32f59dbfaecf932:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3e11a3432f8e66b03f1e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  88b3ded979722b456a16:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0db76aa27e7fdc91496a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  563fa6a7f8dcad64e817:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d5d7763c02677d7961c6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7a3bf042c10883179674:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  164d14e3d144ea6efeec:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a60c93f2f702f6814488:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d24a5e7cfce08f12cdbc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0088d3d1aab6a91bc65f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  13d295e976de23235dbc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cd72eaf0401105fdbcc8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fe809e8e53cff4a0635f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5aec50b3fdd58aaeaa8f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0952c45562c5abae7b7e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9a9b5fb52c48bc185f3c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0ed8767e735736b114b7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5340129d80276b3b86d9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b9389655c5e7d7da6cb7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2560c7c27facfbc8a0b6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d23ca32751d38f19cef9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c075ed4f65100ec80f59:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  409bdd79a74a0343383a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d11c925f563f57691c58:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5e336f83dcb4eca78e12:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f44a9683332968d9427e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8213ff09dab2173b5d7d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3eec6b50b3289253c51e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3b21f87857dfc29dae5d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  adf59f3ba130cecd7748:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f345813d9f3d4863bb5a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  28f481c65fba3b2864d2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7a615dcaf8bc7c20df79:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ded9b298aff79a10a1ed:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2e507fbb8d8d68644394:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  be8e289705ceaa2bb302:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e8bf37b902d837be39c4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7745aaba0271ec846eca:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2f1d95692c046d43623c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ffd43cfb402daa0b0a19:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  065c07b9779745fe732d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ffe050eb2faeaccc9f10:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4dfe52a903563c45daad:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e873ee47932fdfd94cf5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  72621187e1f16cf99101:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  12df9e2a64568d5d8276:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ea980acc2e738493f584:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dad60d763067ec528cb7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1530c324af7d9ea8d6ec:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b4c23515d5e13c065673:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  77af3d14db68292b702d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d177eb937375497ad140:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  abc1abf6623d0236a637:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a8e6ffa66ca5aa621da5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  988411ba0f19bbd75fae:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8be6b0e6fca66dbcb2e2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  53cd7e9e1df9e0eba254:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2021e74fe86850772030:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c8a1ed338f1f40c38625:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b40f992c02b207e9ad7e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b15d936365e468e90c94:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  54a31a8d9c564e918864:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5c696fc8d4b0a9a6a038:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ccd0f40fcc205589f5b0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b08e43a0009c1fe76742:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  75fc9c4311bc24626b14:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1a6f2983b5e7da4659b1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f2306076f6e90f061257:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8ae42859b180e8602079:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ad37bf538665b7337492:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  51ccafe84430403fa7d3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d65ef27c694857075e66:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2eff6a2d97b584f55c53:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  538a4cca6130a46a688a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  00b8b82957e7bffe6ef6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c4a5c54c5fb35fd89403:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  466c425472319554f45b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4edb6e7967df2d3a0ffa:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  484f51586144464a82b7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  de76db839a4ed89e04fb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ce6c4e114f4f5f8fb7ae:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  de32869046832c72fd57:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6a95a8ae01f3bf83a9ca:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  703ec674207f4deb4586:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4a741606b9577cc85132:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6f23bb139a865bb7436b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  12517790712da0b97d0c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fda9c33e504c04056093:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5de16c5a74c2d8fffb58:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  866a4f05bbb2803b60df:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8b88423789f3c4c7fad3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7c8419c3329b18131a55:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6fd69a077db976a15fcd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d1cd0b9a9530277ee3ae:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b5b08f047625743d1fb1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6a2d710424715c8bb7c6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  90fcdbac83ac722786f0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c9f0f3ccd6f80b71a9ad:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6cabf96a5a91d52dd8d1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7ad611b66af2f7e2e89e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0381f53973565df21d26:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b2a03ad59e2545046f8d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  acb83223b230eeaf90ac:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0f8f0d3939163309b148:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1d1ebf7ad340337b2965:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  647ab209bed4ccb80b5c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  204cbc042ff02ce65971:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  25822124d5bcfdfdc155:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7bace8f5eb5ac55f7026:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  84381462b9a7af262f22:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f443e62b04654c77d547:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d153378fb85294ec6f5b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  833316ab8bb73290746c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a1578c23215a6d8c3a7b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  66458fd1128a003f45da:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d80fd136327fee66de17:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cbeeada9188410a5dd22:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  92257f75f83e59ccaaee:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d60694f57e9b223db605:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6946b4f198e8e4b6e944:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  97ca0daee5220db49fb1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  027ee7d2ec5abcbcb158:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  79ff83da6dbdbf9f5655:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  17050d010984ddd286cf:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8633505353784ab52859:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  35c2223056b053888db4:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4247f4b20a4b2c28eebf:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0653b93a77b8824f041f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ca33cc70ed5795aea3c8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  df022602c337a7f49d63:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cfb5a58dd0de7ad75238:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8eb07ff5c60eda6b8840:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  38f15093cf39e5a4e649:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d0afb0cb826e36840cf0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ba2b7f0b4989fced703c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c975ea45d9c7d96b6738:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  61a5a6a94a6fb3775e80:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0dde1e65afd458c2420c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7db6cba9b75ace2af83b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c2e4fa651ceac91d7f2f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  daab6a9e6af69e90cf94:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1340312224a40e7f05c1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  56c2d9bab6ec4ce3815b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8ec26e4bcf4af8dde517:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9d0787f2d3c320b25e65:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6690467ed22bd9b06a2b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ac7e8eb3de89cf88c87a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d6ddc8a6b24e2caa8f88:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  eb234f4fa427e3f1b37a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cd7c3add7acbc4d31af7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cbd8c8bfee1f301c34e1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  537fe4eacd0d2d0d39db:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8a4431a6fc9b5d7e6ee3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e22dde6a420ee41c136d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9443f29b6b2be7ded93d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b74c7d0d9e4c35b320e2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fbb0d70bdaa3e6164010:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f7c1619bae0c5cd22bd9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3b52e8d33d8cd240c87a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d3753d2db658b51a10e1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1d3428ee27204fd2421b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fb424f26d2009fb78de5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  32d8f1b794f8c4c46087:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f48ffea0a506dd43f6f5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5062364c2420ae049364:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4c53d0740c41b114a66b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  683e042db849b4d4d688:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5ac6c2e8839ad09d8db0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  01c3c8b0292dc82b99a8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ba2f534b405aff62b61f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9b318b1f9069ebde0ca0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  744800cb1842b21b2dc9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  575503eb5949a699f1fd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b75b193a2ea26284b9a1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b39cd51ddbc7b190ae01:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7b6c179e9b41874905ae:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3dd60643bf17a31d552b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e16af16c8a756217c2ce:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5f0095580e2da1864669:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  756073fc10a6dd91ba75:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6ed0d884e727b6feae83:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6fc3452ac1d7d9073cbe:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  05a3e3262741f1b12602:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  84d650f1c204aac00a1c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7f6a18a0cdee02f7d84a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  255529ff91126385eec3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  aa7fc0b9c15cfd2cd4a3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  912a2f8e65dc456accd1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d056bc828aebf839d09e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3a370cc87ce4d634ea97:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  eed73b153bfc9c1d5526:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4d6dd69a80b544018d7c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  07e3f1040f7042738baa:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  86f01b7f1cd187959609:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  012815ae1cb38d4a2b3d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a429099a41b0c3d6e8a7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4a91d296c87057dd207f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  89c3f91a278f782254c0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9998e48f8fd536e5048c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  53d0482e56132db972fa:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dab0e593157b5cf2ac0c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bf11e4e2b21e823ce307:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9879df10b3f5410bdf0a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  94460402f0b212a43b3a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  867df82380e7bb7ec954:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  80338e2ae9d14a1e4598:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a5609d165a9f0d1af632:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  020bfe9a51613efd7243:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f8d3c8c57946a8ffc6a5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dc17ded684c56a31ecf5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2cd1d26c7cfdedc379cf:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  208df2802e245d53ef7b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5d367533a6eceaf276be:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  106b57b8e3461bb5c712:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e67f8875041c080a8145:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e0a2304f253276cdd03b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  16c6dfbaae19508f2240:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8c2420f6c137c604e324:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  446ea0ff2235abc2c912:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  93781ff35158c5fb9069:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  28e26358ef52e14fc70d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7dcf6f9f5b394e73da31:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bda544336db649d700b2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0638b1e6b20b2dff9678:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0524ac83913599624246:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a6c3d619528cce62b15e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  07dab8d545bca99e695c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7760ecebdf778c1e4dd8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0acfa7422191cdf70967:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  43c948210a949c72ce84:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1886428f2a92195e46bb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f0dcd3fdd68bb004239e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0282727e9375b46989e6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8b39b2bf19a2cc22d507:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  331d15b033d31a5f850f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4a45cbfde51749ebd92e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e6aeab5062693fb36484:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dee33065efe38bf49869:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ad8eb2f0d957883b76b8:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1d6078fc246c067d7c82:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  23490303fa01be76de72:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4a8a4b083738a05f633d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  31e8b6571e3e635e2440:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a45f5778af039834c43c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6b8aac689867808b9167:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d82f829ec839f63849ad:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4195f4f4dd9c760f613e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7661dab9418345cea2c0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  121218b94ee06012d3eb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8106c0f9a14b94beb935:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  518243e54a38b0ac6da7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9c6f9bb338ae6e9f7e60:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  58a8732ef66cca41921f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fc29a24bf771e74dc961:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  90577e376483aeaa2447:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3cbac45139c0b8dffa8d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c4882360149e95ce8d90:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  338867217ec4f12ae1d7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  77ef72448c83e38cf57d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0bc5f362cf75bf1a6f30:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c4790160a661d5ca5d78:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e19c94180657d3505288:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  85f5a60f07bd0824c729:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  304617f978cb9836f9ef:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ad340e58fa4c331db10c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f27178c5f011d325bd1f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a66bbfde10c1519a7fbb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e787d997c967f8766858:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1fd7254e1543b29ed5d3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b7bebbf280d4fb30c1da:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e8597981ec7e0bd0d9a3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ef8518994a95e5a6ca87:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b16823e766addc9a751b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ab951086520a6bc4d121:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b4d4bb53c347eecfd3ca:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  093ee56ccd0cdbfda432:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5d0f7b889470868b0cb1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  458f5386b1adf9e05915:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dd22d079122682e0bb98:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  1751838038620fc404a5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0672056a8644c3a5cc8c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d2704c1c3f26c05f6ecd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c4cc04227d323ceb0051:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  10041d65258eee4ef0e9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8f9ce38d8f9e1651a9de:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  08e057ce6f6261c11a85:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  649d4074b48ddb7242d1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  78a8dd566e1c7a0022b5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f2d96f468811d95ecfdc:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d2411ed09c35064b24b6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0ddbeadd2a1027feb9e6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  77dd463db4a9ee189de9:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  adc2ca7e9782bdff6e3d:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a09b3d2e146e67df5d60:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7de5fec79d80c8d37a61:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5201cbc19f82651ecb94:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3098f16c26d5d486b99b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  be7471abaa2f806ae7f6:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d29fc212e60a136e4d3f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  01889b078376d13fb8ca:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  215cd78e0b56dd0a1c78:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  993e971dd76eda88fcf5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5826aa0d2fa782321157:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c967ca96acc5d8da861b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6cf6368ec6fb4d0b799e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  fcfec2f5c6b9b49558df:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2274769f94bb75e41fb1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  509b3686df1e17365120:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  73149f8ef071fbae72bd:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f0b3fb2b0d01216e1e87:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  7c3e9307aaaa8ea181b7:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  59c3a57cad4ce97b467a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0507c0e771162d8850e0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6496cded4b8cce62985e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0360883e6f0d7a343aaa:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b23e1f69e307ee489761:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  54635b9fbe8c269458a2:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  638cb78af62b66497d0c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4ef3571cfec89b19ec15:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ffbe604c741a4436cc06:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e9d51e52726e470a696b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  2c586201cdf09675adc0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  55226efa4befd0c4a81a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  165fa596e1a45bb4c1aa:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e392455350137918f968:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  20d241163889a8fa4579:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  6750a19f2730a980112b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3f779d23b1ecb0247d0f:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  712bc4ed4faab3227481:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b16c55a2a2d38264765c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  58738170dd489b9f7a92:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  81f36a7846126ffad1b1:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  dd7f99dcad111aa5ff98:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ec941e28a83f82bf486e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  98da98290ffce090cb2a:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  b3ab2b034c4c4c724b8e:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f696f0fa5e213a72a211:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  53900e9c86b629d42829:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e844e884f5c1d1f2bc29:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  c9cedd56051dade0eb78:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9fcb79809f6e68949b48:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  26a629a749ae77e23a55:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  aac30a15eb05bcddf998:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  ecc6379b214d4b91ee79:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  34ffb197f55e3438e500:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  4215307b7a17b6ba6333:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f392e90958a29c994f52:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  3ecd4480128afd14b1c5:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e67b14516c93d141deab:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  bc4e5bbc2337661d3942:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  0be918080be1eb5aeee3:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  00c6c9133ffdb5bef177:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  9384bf5a81841704a6ef:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  d91c30407004dec2239b:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  a9e21ad935add00fe3ad:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  5305d63a338cdb0bc160:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  f7e59944385d5e2df6cb:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  cb0f11d1ee0254e72f4c:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  8698409fbb0866e9ef13:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.
+  e358b2856d9d705df3a0:
+    status: reject
+    reviewer: Codex-assisted
+    notes: Ambiguous deterministic candidate; retained only in review diagnostics.

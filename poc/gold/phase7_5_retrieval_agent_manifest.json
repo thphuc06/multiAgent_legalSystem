@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "query_set_version": "2026-07-29.1",
+  "gold_path": "poc/gold/phase7_5_retrieval_agent.yaml",
+  "gold_sha256": "c0aeeb15e6359e458f30392f5442943e353381fffd8bd9e7a58d6d46502f0092",
+  "config_sha256": "120989ac040e9c29c9a73c2175558e668139cb50cafd08af244221479112fa1d",
+  "query_count": 36,
+  "dev_query_count": 24,
+  "sealed_query_count": 12,
+  "domains": [
+    "dat_dai",
+    "giao_thong",
+    "lao_dong"
+  ],
+  "queries_per_domain": {
+    "dev": 8,
+    "sealed": 4
+  },
+  "sealed_used_for_tuning": false,
+  "sealed_target_overlap_with_dev": 0,
+  "sealed_target_overlap_with_phase7_seen": 0,
+  "sealed_question_overlap_with_phase7_seen": 0,
+  "independent_legal_signoff": false,
+  "review_method": "Codex-assisted source-text target freeze before retrieval-agent execution",
+  "claim_ceiling": "TECHNICAL_EVALUATION_ONLY"
+}

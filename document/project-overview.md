@@ -4,6 +4,20 @@
 > **Vai trò file này:** điểm vào của toàn bộ dự án — người đọc mới (giám khảo, thành viên mới) đọc file này trước tiên, nắm được vấn đề, giá trị, và hình dạng hệ thống trong ~5 phút. Chi tiết kỹ thuật nằm ở các doc chuyên sâu (xem mục 7).
 >
 > *Tên "Văn phòng luật sư ảo" là working title — thay khi có tên chính thức.*
+>
+> **Trạng thái 02/08/2026:** sơ đồ agent dưới đây vẫn là kiến trúc mục tiêu,
+> chưa phải toàn bộ hệ thống đã chạy. Phase 0–11 đã lần lượt đóng corpus/
+> temporal graph, bounded retrieval-evidence, deterministic verification,
+> một specialist lao động, clarification, classification, fact extraction
+> và question rewriting. Giả thuyết viết lại giúp retrieval ổn định hơn
+> không kết luận được và chủ dự án đã dừng nhánh đó. Phase 12 vừa promote
+> phần Case File thuộc Intake (`parties`, `timeline`, `question_of_user`,
+> `as_of_dates`, readiness): negative `4/4`, dev `3/3`, stability `3/3`,
+> sealed one-shot `3/3`, replay PASS →
+> `GO_NEXT_CASE_FILE_CONTEXT_EXTENSION`. Bước kế tiếp ưu tiên là Intake
+> sufficiency/checklist + bounded initial clarification, rồi mới isolated
+> Triage/Router. Chưa có second domain, Router/Aggregator/Communicator hoàn
+> chỉnh, Q&A production-ready hay legal sign-off độc lập.
 
 ---
 
@@ -48,7 +62,7 @@ Nền tảng nghiên cứu chống lưng cho từng điểm (SAT-Graph RAG, Doma
 
 ## 4. Kiến trúc tổng thể — 1 hình
 
-Ghép tầng agent (chi tiết: `multiagent-legal-vn-architecture-design.md`) với tầng dữ liệu (chi tiết: `blueprint-v2-neo4j-halong-legal-vn.md`) thành một view:
+Ghép tầng agent mục tiêu (chi tiết: `multiagent-legal-vn-architecture-design.md`) với tầng dữ liệu hiện hành (chi tiết: `blueprint-v2-neo4j-bge-m3-legal-vn.md`) thành một view:
 
 ```
                               NGƯỜI DÙNG (dân thường)
@@ -63,6 +77,7 @@ Ghép tầng agent (chi tiết: `multiagent-legal-vn-architecture-design.md`) v�
 │   ③a LAO ĐỘNG   ③b GIAO THÔNG  ③c ĐẤT ĐAI   ③z GENERALIST                    │
 │   graph chain    table lookup   bitemporal    LightRAG-style                 │
 │   + calculator   + normalizer   traversal     (tự khai báo độ tin thấp)      │
+│   shared legal-text subgraph: retrieval_evidence → graph → EvidencePacket    │
 │        └────────────┴─────┬─────┴──────────────┘                             │
 │                           ▼  Legal Opinions (structured)                     │
 │   ④ AGGREGATOR (rule engine thứ bậc văn bản + debate buộc/gỡ khi mâu thuẫn)  │
@@ -71,30 +86,51 @@ Ghép tầng agent (chi tiết: `multiagent-legal-vn-architecture-design.md`) v�
 │                           ▼                                                  │
 │   ⑥ COMMUNICATOR (kết luận → vì sao → nên làm gì → giả định → disclaimer)    │
 └──────────┬──────────────────────────────┬────────────────────────────────────┘
-           │ Cypher (vector+graph+temporal │ tool đọc trực tiếp
-           │  trong 1 câu truy vấn)        │
+           │ local exact → Cypher graph    │ tool đọc trực tiếp
+           │ expansion + temporal resolve  │ (chưa triển khai)
 ┌─ TẦNG DỮ LIỆU ────────────────────────────────────────────────────────────────┐
-│  KHO 1: NEO4J (1 instance)              KHO 2: STRUCTURED TABLES              │
+│  HIỆN HÀNH: NEO4J + LOCAL EXACT         TƯƠNG LAI: STRUCTURED TABLES           │
 │  · Temporal Legal Graph                 · traffic_penalty_table.sqlite        │
 │    6 loại node / 9 loại relation        · labor_formulas.json                 │
 │    (Dieu bất biến, text+embedding       · land_procedure_flows.json           │
-│     nằm trong PhienBan theo thời gian)  → curated tay, người review từng số   │
-│  · 3 vector index HNSW built-in                                               │
-│    (idx_phienban, idx_hanhvi,           Embedding: halong_embedding 768-dim,  │
-│     idx_fallback)                       chạy local, không prefix              │
+│     nằm trong PhienBan theo thời gian)  → chưa build/review ở Phase 0–6       │
+│  · local_exact_vectorized authoritative; một idx_phienban làm shadow          │
+│  · BAAI/bge-m3 pinned, dense 1024-D, effective 512, bare text/no prefix       │
 └───────────────────────────────────────────────────────────────────────────────┘
    Nguồn build (offline): tmquan/vbpl-vn · UTS_VLC · Văn bản hợp nhất vbpl.vn
 ```
 
-**Narrative 30 giây:** Người dùng kể vụ việc → Intake dựng Hồ sơ vụ việc, hỏi lại nếu thiếu fact quyết định → Router gắn nhãn ngành luật → mỗi specialist truy vấn *theo cách phù hợp với ngành mình* (không có pipeline chung), mọi truy vấn bị hook cưỡng bức filter hiệu lực theo mốc thời gian → Aggregator hợp nhất các opinion bằng luật meta hard-code (thứ bậc văn bản, luật riêng thắng luật chung, temporal precedence) → Verifier kiểm tra máy móc từng trích dẫn trên chính graph, sai thì trả về đúng agent gây lỗi kèm defect note → Communicator dịch sang tiếng Việt đời thường kèm kế hoạch hành động và disclaimer.
+**Narrative 30 giây:** Người dùng kể vụ việc → Intake dựng Hồ sơ vụ việc, hỏi lại nếu thiếu fact quyết định → Router gắn nhãn ngành luật → mỗi specialist chọn *cách truy vấn phù hợp với ngành mình*; phần legal-text dùng chung bounded `retrieval_evidence` subgraph, còn bảng/công thức/quy trình vẫn là tool riêng theo domain → mọi truy vấn bị hook cưỡng bức filter hiệu lực theo mốc thời gian → Aggregator hợp nhất các opinion bằng luật meta hard-code (thứ bậc văn bản, luật riêng thắng luật chung, temporal precedence) → Verifier kiểm tra máy móc từng trích dẫn trên chính graph, sai thì trả về đúng agent gây lỗi kèm defect note → Communicator dịch sang tiếng Việt đời thường kèm kế hoạch hành động và disclaimer.
 
 Điểm kiến trúc đáng chú ý: giao tiếp giữa agent chỉ qua Hồ sơ vụ việc (blackboard) — không agent nào gọi trực tiếp agent nào; và các chốt chặn quan trọng nhất (temporal filter, citation resolve) nằm **ngoài LLM**, ở hook và rule engine.
+
+**Trình tự triển khai đã điều chỉnh:** không dựng toàn bộ graph agent ngay.
+Đầu tiên chạy độc lập subgraph `retrieval_evidence`, với domain và mốc thời
+gian do harness cung cấp, vòng lặp retrieval tối đa ba attempt và output duy
+nhất là EvidencePacket/abstention. Khi subagent này qua sealed gate mới ghép
+với deterministic Verification; sau đó mới mount vào một specialist và cuối
+cùng mới thêm Intake/Router/fan-out/Aggregator/Communicator. Chi tiết contract
+và stop rule ở `phase7_5-retrieval-evidence-subagent-plan.md`.
 
 **Chiến lược model v1:** baseline local là **Ollama `qwen3:8b`, không LoRA/adapter**. Model chịu trách nhiệm hiểu câu hỏi, điều phối tool và tổng hợp; nội dung luật hiện hành phải được lấy từ Temporal Legal Graph/tools và nguồn chính thức, không lấy trí nhớ trọng số làm căn cứ. Legal LoRA chỉ là cải tiến tương lai nếu benchmark sau khi tích hợp GraphRAG còn chỉ ra lỗi suy luận/tool-call có hệ thống; adapter phải được đánh giá như một biến độc lập, triển khai bằng alias riêng và không thay/xóa model gốc.
 
 ## 5. Phạm vi
 
-**Trong phạm vi:** 3 domain sâu — **lao động** (tần suất hỏi cao nhất, showcase graph chain + calculator), **giao thông–hành chính** (chứng minh rõ nhất luận điểm "retrieval khác nhau theo ngành" vì gần như không dùng vector search làm chính), **đất đai** (showcase temporal, điểm mới mạnh nhất) — cộng **generalist fallback** phủ phần còn lại của corpus với độ tin cậy thấp hơn và tự khai báo điều đó. Corpus curated ~100–150 văn bản, ~5–10K node, ~15–30K edge.
+**Trong phạm vi Phase 0–6 đã kiểm:** legal-text retrieval và controlled graph
+expansion cho 3 domain — **lao động**, **giao thông–hành chính**, **đất đai** —
+trên corpus curated và temporal coverage đã khóa. Calculator, bảng phạt,
+procedure flow và generalist fallback là kiến trúc mục tiêu, chưa nằm trong
+artefact/gate hiện hành. Con số thực tế đọc từ report/manifests, không lấy
+estimate cũ trong overview.
+
+**Phase 7 đã kiểm nhưng chưa được promote:** bounded single-turn
+EvidencePacket/exact-extract path, không phải agent. **Phase 7.5 R4 đã đạt
+technical component gate:** Retrieval/Evidence Subagent dùng lại contract
+Phase 6/7, không sinh LegalOpinion hay câu trả lời, đã pass negative, expanded
+seen, dev/stability và replacement sealed mới. Bản R4 sửa failure selection
+rank hai của bản trước bằng policy tổng quát, có test chống hardcode target.
+Chỉ được ghép deterministic Verification; Specialist và mọi agent khác vẫn
+bị chặn.
 
 **Ngoài phạm vi:** phủ đầy đủ 158K văn bản với temporal cấp Điều (không khả thi trong khung hackathon — kiến trúc plugin cho phép thêm domain sau); tư vấn pháp lý thay luật sư; hình sự chuyên sâu (chỉ xuất hiện ở mức nhận diện rủi ro và khuyên gặp luật sư); huấn luyện/merge/deploy Legal LoRA trong v1. Chi tiết in/out of scope và acceptance criteria: `requirements.md`.
 
@@ -113,12 +149,16 @@ Tầng retrieval thuần đo tự động trên YuITC/Vietnamese-Legal-Doc-Retri
 | Cần biết gì | Đọc file nào |
 |---|---|
 | Vì sao thiết kế như vậy (rationale, epistemic shape, novelty) | `multiagent-legal-vn-architecture-design.md` |
-| Dữ liệu, schema graph, pipeline build, deploy | `blueprint-v2-neo4j-halong-legal-vn.md` |
+| Dữ liệu, schema graph, pipeline build, deploy | `blueprint-v2-neo4j-bge-m3-legal-vn.md` |
 | Nghiên cứu liên quan (cho paper) | `solution-research-graphrag-vietnamese-law-2026-07.md` |
 | Phạm vi, user story, acceptance criteria | `requirements.md` |
 | Spec code-ready: agent, tool, hook, flow, Case File schema | `agent-orchestration-spec.md` |
 | Logic nghiệp vụ: self-grading, xử xung đột, debate | `retrieval-aggregation-rules.md` |
 | Đo đạc, benchmark, baseline | `eval-benchmark-plan.md` |
+| Phase 7.5 design/result | `phase7_5-retrieval-evidence-subagent-plan.md`, `phase7_5-completion-report.md` |
+| Phase 11 question rewrite design/result và kết luận retrieval | `phase11-question-rewrite-plan.md`, `phase11-completion-report.md` |
+| Phase 12 Case File context design/result, sealed gate và browser evidence | `phase12-case-file-context-extraction-plan.md`, `phase12-completion-report.md` |
+| Phase 13 Intake sufficiency + initial clarification (đã plan, chưa implement) | `phase13-intake-sufficiency-clarification-plan.md` |
 | Rủi ro, đạo đức, license dữ liệu | `risk-compliance.md` |
 | Timeline, demo script, cấu trúc repo | `roadmap.md` |
 | Coding agent bắt đầu từ đâu, quyết định nào cấm đổi | `CLAUDE.md` (root repo) |

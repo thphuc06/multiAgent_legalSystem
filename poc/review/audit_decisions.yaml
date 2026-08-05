@@ -1,0 +1,112 @@
+schema_version: "1.0"
+reviewer: "Codex-assisted"
+reviewed_at: "2026-07-27"
+independent_review: false
+review_scope: >-
+  Metadata/title review for labor and employment, road traffic, and land/housing.
+  The rule set was frozen at 2026-07-27.4 before this sealed audit was opened.
+review_template_sha256: "79a70637de8430435c7235dfe437f1695adb3aff4ef818fcc9a16a8fab8f6106"
+defaults:
+  selected: {label: relevant, domains: predicted}
+  probability: {label: not_relevant, domains: []}
+  excluded: {label: not_relevant, domains: []}
+overrides:
+  # Selected false positives. Waterway, rail, maritime, generic ministry
+  # administration, and incidental keyword hits are outside the locked scope.
+  "26531": {label: not_relevant, domains: [], note: inland-waterway inspection}
+  "26566": {label: not_relevant, domains: [], note: commemorative award procedure}
+  "9132": {label: not_relevant, domains: [], note: inland-waterway transport}
+  "3421": {label: not_relevant, domains: [], note: food-supply contract}
+  "64255": {label: not_relevant, domains: [], note: national food reserve}
+  "606": {label: not_relevant, domains: [], note: elected-office allowance}
+  "33975": {label: not_relevant, domains: [], note: agency organization}
+  "180881": {label: not_relevant, domains: [], note: social-center administration}
+  "8451": {label: not_relevant, domains: [], note: food-security committee}
+  "24874": {label: not_relevant, domains: [], note: generic expired-document catalog}
+  "182007": {label: not_relevant, domains: [], note: generic transport repeal}
+  "25874": {label: not_relevant, domains: [], note: seized-property procedure}
+  "15971": {label: not_relevant, domains: [], note: inland-waterway licensing}
+  "38951": {label: not_relevant, domains: [], note: transport statistics}
+  "27731": {label: not_relevant, domains: [], note: ministry drafting procedure}
+  "183490": {label: not_relevant, domains: [], note: building fire-safety equipment}
+  "14535": {label: not_relevant, domains: [], note: center organization}
+  "139382": {label: not_relevant, domains: [], note: forensic facilities}
+  "605": {label: not_relevant, domains: [], note: political-office allowance}
+  "34146": {label: not_relevant, domains: [], note: geographic place-name map}
+  "7241": {label: not_relevant, domains: [], note: administrative boundary}
+  "10505": {label: not_relevant, domains: [], note: prison living regime}
+  "179904": {label: not_relevant, domains: [], note: heritage construction procedure}
+  "19117": {label: not_relevant, domains: [], note: generic transport construction}
+  "14600": {label: not_relevant, domains: [], note: state-secret administration}
+  "79557": {label: not_relevant, domains: [], note: search-and-rescue entry permit}
+  "14878": {label: not_relevant, domains: [], note: search-and-rescue committee}
+  "85815": {label: not_relevant, domains: [], note: geographic place-name map}
+  "7028": {label: not_relevant, domains: [], note: administrative boundary}
+  "151299": {label: not_relevant, domains: [], note: railway personnel licensing}
+  "157613": {label: not_relevant, domains: [], note: ministry drafting procedure}
+  "117815": {label: not_relevant, domains: [], note: vocational equipment catalog}
+  "131991": {label: not_relevant, domains: [], note: inland-waterway signage}
+  "128731": {label: not_relevant, domains: [], note: transport awards}
+  "14800": {label: not_relevant, domains: [], note: hospital fee}
+  "37839": {label: not_relevant, domains: [], note: ministry legal education}
+  "26530": {label: not_relevant, domains: [], note: offshore petroleum equipment}
+  "182610": {label: not_relevant, domains: [], note: police watercraft}
+  "92577": {label: not_relevant, domains: [], note: ministry environmental budget}
+  "175025": {label: not_relevant, domains: [], note: generic ministry repeal}
+  "124831": {label: not_relevant, domains: [], note: press-review honorarium}
+  "85969": {label: not_relevant, domains: [], note: individual appointment}
+  "33444": {label: not_relevant, domains: [], note: generic construction supervision}
+  "9555": {label: not_relevant, domains: [], note: food-aid financial management}
+  "152666": {label: not_relevant, domains: [], note: vocational accreditation}
+  "16095": {label: not_relevant, domains: [], note: railway rolling stock}
+  "123097": {label: not_relevant, domains: [], note: correction-center administration}
+  "27891": {label: not_relevant, domains: [], note: environmental soil threshold}
+  "6329": {label: not_relevant, domains: [], note: generic transport certificate fee}
+  "27197": {label: not_relevant, domains: [], note: railway safety}
+  "180603": {label: not_relevant, domains: [], note: ministry anti-corruption plan}
+  "122436": {label: not_relevant, domains: [], note: auction-service fee}
+  "14378": {label: not_relevant, domains: [], note: residential gas-system standard}
+  "23477": {label: not_relevant, domains: [], note: food-packaging company creation}
+  "136021": {label: not_relevant, domains: [], note: geographic place-name map}
+  "7323": {label: not_relevant, domains: [], note: school conversion}
+
+  # Selected row is relevant, but its proposed domain was wrong.
+  "9992": {label: relevant, domains: [lao_dong], note: overseas-worker labor rules}
+
+  # Relevant documents found by the probability sample.
+  "14641": {label: relevant, domains: [giao_thong], note: Hồ Chí Minh road master plan}
+  "127852": {label: relevant, domains: [lao_dong], note: vocational qualification recognition}
+  "16502": {label: relevant, domains: [lao_dong], note: hazardous-duty allowance}
+  "184108": {label: relevant, domains: [lao_dong], note: overtime teaching pay}
+  "30441": {label: relevant, domains: [dat_dai], note: state-owned housing}
+  "10550": {label: relevant, domains: [lao_dong], note: social-insurance and union contributions}
+  "75459": {label: relevant, domains: [lao_dong], note: travel allowance}
+  "108440": {label: relevant, domains: [lao_dong], note: overtime remuneration}
+  "15735": {label: relevant, domains: [lao_dong], note: salary progression}
+  "7974": {label: relevant, domains: [dat_dai], note: land and water-surface rent}
+  "24418": {label: relevant, domains: [lao_dong], note: hazardous bomb-disposal work regime}
+  "2346": {label: relevant, domains: [giao_thong], note: road-use fee}
+  "22754": {label: relevant, domains: [lao_dong], note: national employment program}
+  "173738": {label: relevant, domains: [giao_thong], note: driver training and testing}
+  "22057": {label: relevant, domains: [giao_thong], note: road-vehicle conversion}
+  "27061": {label: relevant, domains: [lao_dong], note: job-grade and salary placement}
+  "2548": {label: relevant, domains: [lao_dong], note: labor and wage implementation}
+  "108490": {label: relevant, domains: [lao_dong], note: employment-center finance}
+  "12823": {label: relevant, domains: [lao_dong], note: voluntary social insurance}
+
+  # Relevant misses deliberately retained for audit diagnostics.
+  "17006": {label: relevant, domains: [lao_dong], note: occupational HIV exposure}
+  "11187": {label: relevant, domains: [lao_dong], note: employee income adjustment}
+  "183370": {label: relevant, domains: [lao_dong], note: professional grade and employment standard}
+  "185893": {label: relevant, domains: [lao_dong], note: mining occupational safety}
+  "185674": {label: relevant, domains: [lao_dong], note: lifting and pressure-equipment safety}
+  "18695": {label: relevant, domains: [lao_dong], note: hazardous industrial equipment safety}
+  "24456": {label: relevant, domains: [giao_thong], note: road-vehicle permit}
+  "175620": {label: relevant, domains: [giao_thong], note: road-traffic safety amendment}
+  "156019": {label: relevant, domains: [lao_dong], note: crane occupational-safety standard}
+  "86710": {label: relevant, domains: [dat_dai], note: housing support}
+  "13772": {label: relevant, domains: [dat_dai], note: housing-support amendment}
+  "78638": {label: relevant, domains: [lao_dong], note: employee travel-expense regime}
+  "13946": {label: relevant, domains: [lao_dong], note: athlete employment regime}
+  "177903": {label: relevant, domains: [lao_dong], note: officer service and retirement age}
+  "vbpqta_2731": {label: relevant, domains: [dat_dai], note: Decree 188 land-price method}

@@ -1,0 +1,30 @@
+.venv/
+.venv-embed-baseline/
+.venv-embed-latest/
+.venv-neo4j/
+.venv-phase7/
+.venv-phase7-5/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.codegraph/
+.coverage
+coverage.xml
+htmlcov/
+*.egg-info/
+
+# Local data and generated PoC artefacts
+data/raw/
+data/cache/
+build/
+poc/review/drafts/
+
+# Local secrets and environment overrides
+.env
+.env.*
+!.env.example
+*.pem
+*.key

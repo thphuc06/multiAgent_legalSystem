@@ -1,0 +1,102 @@
+schema_version: "1.0"
+rule_version: "2026-07-27.1"
+seed: 20260727
+expected_document_count: 146
+
+component_heading_patterns:
+  - "\\bQUY CHẾ\\b"
+  - "\\bQUY ĐỊNH\\b"
+  - "\\bĐIỀU LỆ\\b"
+  - "\\bQUY TRÌNH\\b"
+  - "\\bTHỂ LỆ\\b"
+  - "\\bPHỤ LỤC\\b"
+
+amendment_trigger_patterns:
+  - "sửa đổi"
+  - "bổ sung"
+  - "thay thế"
+  - "bãi bỏ"
+  - "như sau"
+
+reference_prefix_patterns:
+  - "\\btheo\\s+$"
+  - "\\btại\\s+$"
+  - "\\bcủa\\s+$"
+  - "\\bquy định\\s+(?:tại\\s+)?$"
+  - "\\bthực hiện\\s+$"
+  - "\\bdẫn chiếu\\s+$"
+
+point_alphabet:
+  - a
+  - b
+  - c
+  - d
+  - đ
+  - e
+  - g
+  - h
+  - i
+  - k
+  - l
+  - m
+  - n
+  - o
+  - p
+  - q
+  - r
+  - s
+  - t
+  - u
+  - v
+  - x
+  - y
+
+thresholds:
+  dieu_precision: 0.995
+  dieu_recall: 0.995
+  dieu_f1: 0.995
+  khoan_precision: 0.98
+  khoan_recall: 0.97
+  khoan_f1: 0.975
+  diem_precision: 0.96
+  diem_recall: 0.95
+  diem_f1: 0.955
+  parent_accuracy: 0.99
+  char_span_exactness: 0.995
+
+gold_documents:
+  # Lao động: stable 60/40 split, seed 20260727.
+  - {doc_name: "139264", domain: lao_dong, split: dev}
+  - {doc_name: "173103", domain: lao_dong, split: dev}
+  - {doc_name: "82244", domain: lao_dong, split: dev}
+  - {doc_name: "153913", domain: lao_dong, split: dev}
+  - {doc_name: "152668", domain: lao_dong, split: dev}
+  - {doc_name: "159190", domain: lao_dong, split: dev}
+  - {doc_name: "173110", domain: lao_dong, split: test}
+  - {doc_name: "168670", domain: lao_dong, split: test}
+  - {doc_name: "10749", domain: lao_dong, split: test}
+  - {doc_name: "175789", domain: lao_dong, split: test}
+
+  # Giao thông.
+  - {doc_name: "153533", domain: giao_thong, split: dev}
+  - {doc_name: "166651", domain: giao_thong, split: dev}
+  - {doc_name: "9725", domain: giao_thong, split: dev}
+  - {doc_name: "170620", domain: giao_thong, split: dev}
+  - {doc_name: "173920", domain: giao_thong, split: dev}
+  - {doc_name: "21834", domain: giao_thong, split: dev}
+  - {doc_name: "140152", domain: giao_thong, split: test}
+  - {doc_name: "21261", domain: giao_thong, split: test}
+  - {doc_name: "6037", domain: giao_thong, split: test}
+  - {doc_name: "77481", domain: giao_thong, split: test}
+
+  # Đất đai.
+  - {doc_name: "177815", domain: dat_dai, split: dev}
+  - {doc_name: "37910", domain: dat_dai, split: dev}
+  - {doc_name: "37899", domain: dat_dai, split: dev}
+  - {doc_name: "32833", domain: dat_dai, split: dev}
+  - {doc_name: "178604", domain: dat_dai, split: dev}
+  - {doc_name: "30834", domain: dat_dai, split: dev}
+  - {doc_name: "24476", domain: dat_dai, split: test}
+  - {doc_name: "181906", domain: dat_dai, split: test}
+  - {doc_name: "169363", domain: dat_dai, split: test}
+  - {doc_name: "187157", domain: dat_dai, split: test}

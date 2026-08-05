@@ -5,6 +5,13 @@
 >
 > **Ranh giới model:** các luật meta, temporal filter, citation checks và nhánh xung đột dưới đây là invariant ngoài LLM. Baseline v1 dùng `qwen3:8b` không adapter; Legal LoRA tương lai cũng không được thay thế hoặc tự sửa các rule deterministic này.
 >
+> **Ranh giới Phase 7.5:** isolated `retrieval_evidence` chỉ thực hiện acquisition
+> grading (`EVIDENCE_READY`, `INSUFFICIENT_EVIDENCE`, `WRONG_LEGAL_UNIT`,
+> `OUT_OF_SCOPE`) và bounded rewrite theo plan Phase 7.5. Nó không chạy
+> specialist self-grading đầy đủ dưới đây, không kết luận `THIEU_FACT`, không
+> APPLY và không tạo confidence/LegalOpinion. Sau này specialist mới dùng
+> EvidencePacket để chạy toàn bộ §1.
+>
 > **Căn cứ pháp lý của rule engine (đã kiểm chứng 07/2026):** các luật meta dưới đây không phải do ta nghĩ ra — chúng được codify trong pháp luật thực định, và rule engine phải trung thành với đúng phạm vi codify đó:
 
 | Nguyên tắc | Căn cứ | Ghi chú quan trọng |
@@ -20,6 +27,10 @@
 ## 1. Self-grading (vòng CRAG nội bộ của specialist)
 
 Chạy sau bước RULE (retrieve), trước APPLY, trong vòng IRAC của mỗi specialist.
+Ở kiến trúc staged, bước RULE gọi subgraph `retrieval_evidence` đã pass trước;
+specialist nhận EvidencePacket rồi mới áp checklist §1.2. Specialist có thể yêu
+cầu một retrieval run mới theo chiến lược §1.3, nhưng không được bypass
+attempt/budget/audit contract của subgraph.
 
 ### 1.1 Verdict — 4 giá trị, mỗi giá trị một action
 

@@ -1,0 +1,46 @@
+schema_version: "1.0"
+rule_version: "2026-07-27.1"
+legacy_audit_expected_count: 314
+
+# Governing targets are scoped to one top-level article. They never leak into
+# a following article and are used only when a mention omits its document.
+contexts:
+  - source_doc_name: "132982"
+    component_key: main
+    article: "6"
+    target_doc_name: "32833"
+    target_document_number: "45/2013/QH13"
+    review_status: approved
+    evidence: "Luật 35/2018 Điều 6 expressly amends the Land Law."
+    require_operative_edges: false
+    forbidden_relations: []
+  - source_doc_name: "153339"
+    component_key: main
+    article: "2"
+    target_doc_name: "140152"
+    target_document_number: "100/2019/NĐ-CP"
+    review_status: approved
+    evidence: "Nghị định 123/2021 Điều 2 expressly amends Nghị định 100/2019."
+    require_operative_edges: false
+    forbidden_relations: []
+  - source_doc_name: "170509"
+    component_key: main
+    article: "1"
+    target_doc_name: "177815"
+    target_document_number: "31/2024/QH15"
+    review_status: approved
+    evidence: "Luật 43/2024 Điều 1 expressly amends the 2024 Land Law."
+    require_operative_edges: false
+    forbidden_relations: []
+  - source_doc_name: "173920"
+    component_key: main
+    article: "52"
+    target_doc_name: "140152"
+    target_document_number: "100/2019/NĐ-CP"
+    review_status: approved
+    evidence: "Nghị định 168/2024 Điều 52 expressly amends Nghị định 100/2019."
+    require_operative_edges: true
+    forbidden_relations: [THAY_THE]
+
+# No implicit self-amendment is approved in the Phase 3 remediation.
+self_modification_allowlist: []

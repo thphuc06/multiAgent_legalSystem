@@ -1,0 +1,90 @@
+schema_version: "1.0"
+documents:
+  - key: bo_luat_lao_dong_2019
+    canonical_number: "45/2019/QH14"
+    aliases: []
+    expected_doc_type: bo_luat
+    expected_scope: trung_uong
+    expected_issue_date: "2019-11-20"
+    domains: [lao_dong]
+    roles: [core]
+    required: true
+    review_status: approved
+    note: "Codex-assisted final corpus review 2026-07-27."
+  - key: nghi_dinh_145_2020
+    canonical_number: "145/2020/NĐ-CP"
+    aliases: ["145/2020/ND-CP"]
+    expected_doc_type: nghi_dinh
+    expected_scope: trung_uong
+    expected_issue_date: "2020-12-14"
+    domains: [lao_dong]
+    roles: [core, huong_dan]
+    required: true
+    review_status: approved
+    note: "Codex-assisted final corpus review 2026-07-27."
+  - key: nghi_dinh_12_2022
+    canonical_number: "12/2022/NĐ-CP"
+    aliases: ["12/2022/ND-CP"]
+    expected_doc_type: nghi_dinh
+    expected_scope: trung_uong
+    expected_issue_date: "2022-01-17"
+    domains: [lao_dong]
+    roles: [core, xu_phat]
+    required: true
+    review_status: approved
+    note: "Codex-assisted final corpus review 2026-07-27."
+  - key: luat_ttatgt_duong_bo_2024
+    canonical_number: "36/2024/QH15"
+    aliases: []
+    expected_doc_type: luat
+    expected_scope: trung_uong
+    expected_issue_date: "2024-06-27"
+    domains: [giao_thong]
+    roles: [core]
+    required: true
+    review_status: approved
+    note: "Codex-assisted final corpus review 2026-07-27."
+  - key: nghi_dinh_100_2019
+    canonical_number: "100/2019/NĐ-CP"
+    aliases: ["100/2019/ND-CP"]
+    expected_doc_type: nghi_dinh
+    expected_scope: trung_uong
+    expected_issue_date: "2019-12-30"
+    domains: [giao_thong]
+    roles: [core, temporal_demo_old]
+    required: true
+    review_status: approved
+    note: "Codex-assisted final corpus review 2026-07-27."
+  - key: nghi_dinh_168_2024
+    canonical_number: "168/2024/NĐ-CP"
+    aliases: ["168/2024/ND-CP"]
+    expected_doc_type: nghi_dinh
+    expected_scope: trung_uong
+    expected_issue_date: "2024-12-26"
+    domains: [giao_thong]
+    roles: [core, temporal_demo_new]
+    required: true
+    review_status: approved
+    note: "Chỉ thay thế/sửa đổi phạm vi đường bộ của NĐ 100; không model là THAY_THE toàn văn bản."
+  - key: luat_dat_dai_2013
+    canonical_number: "45/2013/QH13"
+    aliases: []
+    expected_doc_type: luat
+    expected_scope: trung_uong
+    expected_issue_date: "2013-11-29"
+    domains: [dat_dai]
+    roles: [core, temporal_demo_old]
+    required: true
+    review_status: approved
+    note: "Codex-assisted final corpus review 2026-07-27."
+  - key: luat_dat_dai_2024
+    canonical_number: "31/2024/QH15"
+    aliases: []
+    expected_doc_type: luat
+    expected_scope: trung_uong
+    expected_issue_date: "2024-01-18"
+    domains: [dat_dai]
+    roles: [core, temporal_demo_new]
+    required: true
+    review_status: approved
+    note: "Codex-assisted final corpus review 2026-07-27."

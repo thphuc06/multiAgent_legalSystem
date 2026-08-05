@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "fixture_set_version": "2026-08-04.2",
+  "gold_yaml_file": "phase14_5_llm_emergency.yaml",
+  "gold_yaml_sha256": "a43c7af68eb008c9062b3c687e579cb8ceb87a3083dc0b62d10b3ffd38dbb825",
+  "dev_count": 4,
+  "negative_count": 3,
+  "sealed_count": 2
+}

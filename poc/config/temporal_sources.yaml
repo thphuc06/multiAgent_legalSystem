@@ -1,0 +1,57 @@
+schema_version: "1.0"
+sources:
+  - source_id: land_2013
+    title: "Luật Đất đai 45/2013/QH13"
+    url: "https://congbao.chinhphu.vn/van-ban/luat-so-45-2013-qh13-5391.htm"
+    role: primary_text
+    source_doc_name: "32833"
+    expected_content_type: text/html
+    expected_markers: ["45/2013/QH13", "01/07/2014"]
+  - source_id: law_35_2018
+    title: "Luật 35/2018/QH14"
+    url: "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/35.2018.qh14.pdf"
+    role: amending_text
+    source_doc_name: "132982"
+    expected_content_type: application/pdf
+    expected_markers: []
+  - source_id: land_2024
+    title: "Luật Đất đai 31/2024/QH15"
+    url: "https://vanban.chinhphu.vn/?classid=1&docid=211189&pageid=27160&typegroupid=3"
+    role: primary_text
+    source_doc_name: "177815"
+    expected_content_type: text/html
+    expected_markers: ["31/2024/QH15"]
+  - source_id: law_43_2024
+    title: "Luật 43/2024/QH15"
+    url: "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/9/43-2024-qh15.pdf"
+    role: amending_text
+    source_doc_name: "170509"
+    expected_content_type: application/pdf
+    expected_markers: []
+  - source_id: land_vbhn_133
+    title: "Văn bản hợp nhất 133/VBHN-VPQH"
+    url: "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/133-vbhn-vpqh.pdf"
+    role: consolidated_control
+    expected_content_type: application/pdf
+    expected_markers: []
+  - source_id: nd_100_2019
+    title: "Nghị định 100/2019/NĐ-CP"
+    url: "https://vanban.chinhphu.vn/?docid=198733&pageid=27160"
+    role: primary_text
+    source_doc_name: "140152"
+    expected_content_type: text/html
+    expected_markers: ["100/2019/NĐ-CP"]
+  - source_id: nd_123_2021
+    title: "Nghị định 123/2021/NĐ-CP"
+    url: "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/nd-123_2021-12-28-1-.signed.pdf"
+    role: amending_text
+    source_doc_name: "153339"
+    expected_content_type: application/pdf
+    expected_markers: []
+  - source_id: nd_168_2024
+    title: "Nghị định 168/2024/NĐ-CP"
+    url: "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/168-nd-cp.signed.pdf"
+    role: primary_text
+    source_doc_name: "173920"
+    expected_content_type: application/pdf
+    expected_markers: []

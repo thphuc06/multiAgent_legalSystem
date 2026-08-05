@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "fixture_set_version": "2026-07-31.3",
+  "gold_path": "poc/gold/phase7_8_fact_branch.yaml",
+  "gold_sha256": "d48ab3f30e95b4f2b56e5f9a5dac98e65cc52f2689dec9eaa692592cdd298b54",
+  "fact_catalog_path": "poc/config/phase7_8_fact_branches_lao_dong.yaml",
+  "fact_catalog_sha256": "62a88fd017834e2b3e62a5939088ff21dc9e65cba0cfbd98722d20601a92a3ef",
+  "fixture_count": 24,
+  "dev_fixture_count": 10,
+  "negative_fixture_count": 8,
+  "sealed_fixture_count": 6,
+  "domain": "lao_dong",
+  "sealed_used_for_tuning": false,
+  "sealed_question_overlap_with_dev_or_negative": 0,
+  "independent_legal_signoff": false,
+  "review_method": "v3: replaces the v2 sealed cohort consumed by a failed sealed attempt (5/6, citation-format model slip). ConcludeDecision.citations now carries a pattern=^evidence_[0-9]{2}$ constraint plus a strengthened prompt; the v3 sealed cohort is entirely new questions (never reused per the sealed protocol), live-confirmed after the fix, including two question families that previously failed reproducibly with UNKNOWN_CANDIDATE_ID and now work. dev/negative unchanged from v2. See phase7_8-completion-report.md for the full incident writeup.",
+  "claim_ceiling": "TECHNICAL_EVALUATION_ONLY"
+}

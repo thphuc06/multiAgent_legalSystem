@@ -1,0 +1,157 @@
+schema_version: "1.0"
+minimum_free_disk_bytes: 10737418240
+sources:
+  vbpl:
+    repo_id: "tmquan/vbpl-vn"
+    repo_type: "dataset"
+    revision: "11c902856b7a389788853fdd39b4998a5effa490"
+    declared_license: "cc-by-4.0"
+    local_subdir: "vbpl-vn/11c902856b7a389788853fdd39b4998a5effa490"
+    files:
+      - filename: "documents-00000-of-00032.parquet"
+        size: 68382982
+        sha256: "ff4195e1f9b25ae9c97007686d8ae111109d11a03623d57f3352b38491e13514"
+        blob_id: "d0ccf127d698484e1ba5f5f484dc2cdf4de43940"
+      - filename: "documents-00001-of-00032.parquet"
+        size: 55372356
+        sha256: "b6ba2f5fa59d3640f59f2782fc28256a9e8e352bd1ad25050d46fa1f438d4485"
+        blob_id: "85c64df04dcdf298eb839ae6381c98d1243034b1"
+      - filename: "documents-00002-of-00032.parquet"
+        size: 74819507
+        sha256: "45a4ad9e008a700ce1b2c24e3ffdc962e4636c39884122005df58b1eeeb3c7ed"
+        blob_id: "0f88078712854fde58c156875db138b086f225ea"
+      - filename: "documents-00003-of-00032.parquet"
+        size: 68948401
+        sha256: "dc6957301f495f04c58f8915e123aca16fca579fe0a545be4ac40f7eb3b6623c"
+        blob_id: "cf33cc245afb0458fcaad0bf44bea26cf2c82e63"
+      - filename: "documents-00004-of-00032.parquet"
+        size: 71987943
+        sha256: "1b5ae6225d80cda29f9e911ca30720cbf9db9bf67c422042589a8f514a9286e6"
+        blob_id: "282f3a7e0773c6f7f313229ce98ca86c6aeb4163"
+      - filename: "documents-00005-of-00032.parquet"
+        size: 79631771
+        sha256: "e53c18c7cc9c8cab5b1d8cfc5f8996b9125d51041e8dbb18d99b73e94322b971"
+        blob_id: "f5e2bdcf35d095f80db5b52021ae3e5eb1c78e89"
+      - filename: "documents-00006-of-00032.parquet"
+        size: 72598116
+        sha256: "f8e9c75b190831b9b847c8972646d18a34ada177a0883b81acf3be4da45e1180"
+        blob_id: "295682a0f03a541ed203ea16550603bcf9522c01"
+      - filename: "documents-00007-of-00032.parquet"
+        size: 75568690
+        sha256: "89dff7b16bffad2aec7b423662d85ad09294bcdda0d95ce23ab1d50a029191b9"
+        blob_id: "acd638274ca75e83d19cdc65ab578b3bbc23a8bb"
+      - filename: "documents-00008-of-00032.parquet"
+        size: 82017860
+        sha256: "fda1668557f8080d20a4717c9faf149716e8719babddcc491e7387f8ccac1179"
+        blob_id: "0dbb6311d804592e55b0a6d3ac563451d4800d98"
+      - filename: "documents-00009-of-00032.parquet"
+        size: 85472702
+        sha256: "abdb384b5456c6e1477401801cd0f134076c7ab62597dfa6ab62aa66f9d9722a"
+        blob_id: "b22d5114929e38b342491ddb22eb6cdbd7026c17"
+      - filename: "documents-00010-of-00032.parquet"
+        size: 73440536
+        sha256: "ece38dd804c3a1a4c5ef48fd8c9df894f3e408f08d826d0cc417ed80e65a23ae"
+        blob_id: "a17ed0e21781058611dc38503080e484e0b02c7b"
+      - filename: "documents-00011-of-00032.parquet"
+        size: 74440163
+        sha256: "1193e83a90650c85ce1d7278c9dab53d0b466b80ff8f6119a1e7d91e0fc28211"
+        blob_id: "2c4b73c42b2f52471d7860cd79b2907d5ba9c226"
+      - filename: "documents-00012-of-00032.parquet"
+        size: 85511315
+        sha256: "e97ffdc06cdf2a66b360e4965d89bcbf2e480b7904a5f2e69f644d2458209f0a"
+        blob_id: "aeb8dea79a5f3d1d3e5805f35dd2b62fde914743"
+      - filename: "documents-00013-of-00032.parquet"
+        size: 90288857
+        sha256: "5561ce6d60a8828dff6b95212a4b134b10286fbefc6f0bcee8b11c259bc13090"
+        blob_id: "4546d5b329bbf75a9648658ba417d59c18eb3476"
+      - filename: "documents-00014-of-00032.parquet"
+        size: 100637253
+        sha256: "c1077c96ff59528bb86018792499e99c6ad388d1878fc3cc1b9f421b148b2baf"
+        blob_id: "b41e0f10cae0af90321ce392412cdba7f90b08c2"
+      - filename: "documents-00015-of-00032.parquet"
+        size: 98494312
+        sha256: "93db36cc107c814b3fa93ce0ba274299e9bfcda32f5c0425144d6c3a513c024f"
+        blob_id: "7a5b89ddb44588921f97d90060518303b1048f35"
+      - filename: "documents-00016-of-00032.parquet"
+        size: 102896568
+        sha256: "d9508277cd6c1515acb2158742de95417dabebfa5c94db4a2b53688f4468ff23"
+        blob_id: "a438042ed7b658a6668edb33ba123a070e413ae2"
+      - filename: "documents-00017-of-00032.parquet"
+        size: 89648106
+        sha256: "b83026b6aea002cb0b1837e9d1c46ea3db572bb65eb2e4b5a36306e18e6ade9b"
+        blob_id: "e8f24889195c19b433ce47a111892a623b6297e5"
+      - filename: "documents-00018-of-00032.parquet"
+        size: 76785840
+        sha256: "8d953319383d643817679b5be1c23ce5f1ccbad827563cd60b853065ffeb2baa"
+        blob_id: "962dd1c2c328c5bc8bfc39d5626e69192a32f17f"
+      - filename: "documents-00019-of-00032.parquet"
+        size: 85915713
+        sha256: "6219fb62be8706b88e929260bc2387a4d3a4f18a5fd0db37b89f7f8388993e43"
+        blob_id: "44fcca6d2a3e8de16eb5466f1190e59df7c7355a"
+      - filename: "documents-00020-of-00032.parquet"
+        size: 88554761
+        sha256: "24838db09abd410e4c1c06e29e16274669d84bd6bdcb9ca9ef23cb558155562d"
+        blob_id: "8a57c62e3056f91f8e102050e0e26ee7c6a8d82a"
+      - filename: "documents-00021-of-00032.parquet"
+        size: 74387696
+        sha256: "9622d4ab8f77ff0bbdedf2590f72722b0cbae8c711f720d8b1bc848c2ff84500"
+        blob_id: "ed3ebd1fafcba2fcbbc4ddc2c1555b8b99e62706"
+      - filename: "documents-00022-of-00032.parquet"
+        size: 83182536
+        sha256: "fae05959c3983309ae92fb1c33d266862df87d4cea94dbffaeb0791b5b75b8ce"
+        blob_id: "1ba98774d4f5bf3bbae49e30a8ce0f97e8fe00d1"
+      - filename: "documents-00023-of-00032.parquet"
+        size: 73145582
+        sha256: "2c0bc6ae5ba6f47d3e93ae38d1a5b7d3166175781e7a84bc84096199e6a242f5"
+        blob_id: "e52fc1892b445d24f96026b4c1377989396f85ee"
+      - filename: "documents-00024-of-00032.parquet"
+        size: 64922919
+        sha256: "0235b2d355df0e67d7260b78cded4f83320dbb590617339a7a26419307f6b52c"
+        blob_id: "de23cd82ae47b89de68e53448ebe8b0b12762bc2"
+      - filename: "documents-00025-of-00032.parquet"
+        size: 74647010
+        sha256: "867683dc7e9a720a20c2b50ba4f13369101819c1dfdab26f6b8cd7186d47ad62"
+        blob_id: "121e407f52f66344ab7e2e7b5cf6f3e914f68f5b"
+      - filename: "documents-00026-of-00032.parquet"
+        size: 67310757
+        sha256: "98e9e260501ea03cfef2e9466e87838269e22cf0fa505b72dfe3619258b2c2c3"
+        blob_id: "bba92d6fc506a0baa28727be595bbdaec94c1398"
+      - filename: "documents-00027-of-00032.parquet"
+        size: 81426503
+        sha256: "f35112277c4a03788e87f55f381fff520b6f7c7f8d6ba9f3bd0f92b1ac943b68"
+        blob_id: "c5e75894316bcdaf58dbac5635413377c5910f0f"
+      - filename: "documents-00028-of-00032.parquet"
+        size: 83261954
+        sha256: "85132dbcfab6e3d548f227518c79fb6cd4f3e090065b2b5fb3cb12ac332943c6"
+        blob_id: "2e18030144065114c1c8a49c11cdb71c2c9fa9c5"
+      - filename: "documents-00029-of-00032.parquet"
+        size: 78826098
+        sha256: "e04301fd51bb754f314eca3050a9022185e3cbc520519fdba904995d45d3f9b6"
+        blob_id: "6d7be7c8ae131321067e14661d92cc2c1f64ea8f"
+      - filename: "documents-00030-of-00032.parquet"
+        size: 50946278
+        sha256: "d9b2539322ef0b8392a25887e8111e4b0564049d0d30bac507d0584ea5bb8db9"
+        blob_id: "6353e28bb7e064ade2610ffd77c16d8d81f88357"
+      - filename: "documents-00031-of-00032.parquet"
+        size: 45174763
+        sha256: "be301f60f5c1fe798c5e417b820fb5496bdfcf39e6da176e2abaad404faf30dd"
+        blob_id: "708ddab78853fa5b4cbeffdfcc633e481be9886c"
+  uts_vlc:
+    repo_id: "undertheseanlp/UTS_VLC"
+    repo_type: "dataset"
+    revision: "decbf8d7c0e1f18bdf1d4dcb429ff0fc322d4231"
+    declared_license: "mit"
+    local_subdir: "UTS_VLC/decbf8d7c0e1f18bdf1d4dcb429ff0fc322d4231"
+    files:
+      - filename: "data/2026-00000-of-00001.parquet"
+        size: 9770956
+        sha256: "ec61beff6e457f97eb16ab0248c7936c8d21322de479ab5afad0f9488ca72b7a"
+        blob_id: "9298feae740a2d01bde8f1d92a0db45f840bf230"
+      - filename: "metadata/2026_sources.json"
+        size: 322099
+        git_blob_id: "b755c70c2f581e1597b5aa69c598d517faccf242"
+        blob_id: "b755c70c2f581e1597b5aa69c598d517faccf242"
+      - filename: "README.md"
+        size: 8762
+        git_blob_id: "7443c8079386f19bcf67b70cb5fd17d522e23018"
+        blob_id: "7443c8079386f19bcf67b70cb5fd17d522e23018"

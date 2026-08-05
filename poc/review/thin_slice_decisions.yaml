@@ -1,0 +1,50 @@
+schema_version: "1.0"
+reviewer: "Codex-assisted"
+reviewed_at: "2026-07-27"
+review_scope: "Thin-slice relevance and domain-membership review; not independent legal sign-off."
+decisions:
+  "140152": {status: approved, domains: [giao_thong], note: "Core road-traffic sanctions."}
+  "153913": {status: approved, domains: [lao_dong], note: "Core labour sanctions."}
+  "139264": {status: approved, domains: [lao_dong], note: "Core Labour Code 2019."}
+  "177815": {status: approved, domains: [dat_dai], note: "Core Land Law 2024."}
+  "152668": {status: approved, domains: [lao_dong], note: "Core Labour Code implementing decree."}
+  "32833": {status: approved, domains: [dat_dai], note: "Core Land Law 2013 temporal pair."}
+  "173920": {status: approved, domains: [giao_thong], note: "Core road-traffic sanctions temporal pair."}
+  "170620": {status: approved, domains: [giao_thong], note: "Core Road Traffic Order and Safety Law 2024."}
+  "179198": {status: approved, domains: [giao_thong], note: "Substantive road load and permit rules."}
+  "173067": {status: approved, domains: [giao_thong], note: "Driver training, testing and licensing rules."}
+  "161094": {status: approved, domains: [giao_thong], note: "Amends road transport and driver regulations."}
+  "153533": {status: approved, domains: [giao_thong], note: "Road infrastructure operation and maintenance rules."}
+  "17405": {status: approved, domains: [giao_thong], note: "Vehicle inspection-centre operating conditions."}
+  "112966": {status: approved, domains: [dat_dai], note: "Military housing and residential-land policy; secondary land-domain document."}
+  "76700": {status: approved, domains: [dat_dai], note: "National land-database project and land-administration obligations."}
+  "140409": {status: approved, domains: [giao_thong], note: "Road-sector repeal instrument; useful temporal evidence."}
+  "37902": {status: approved, domains: [dat_dai], note: "Substantive land investigation and assessment rules."}
+  "13421": {status: approved, domains: [giao_thong], note: "Historical road-traffic sanctions; temporal relevance."}
+  "16860": {status: approved, domains: [giao_thong], note: "Roadwork traffic-safety rules."}
+  "32551": {status: approved, domains: [giao_thong], note: "Rules for foreign tourist motor vehicles."}
+  "12332": {status: rejected, domains: [], note: "Promulgation wrapper only; no substantive road-law provisions."}
+  "173119": {status: approved, domains: [giao_thong], note: "Technical regulation for driving-test centres."}
+  "185600": {status: rejected, domains: [], note: "Vaccination and infectious-disease regulation; labour label is erroneous."}
+  "112488": {status: approved, domains: [giao_thong], note: "Road maintenance fund amendments."}
+  "25354": {status: approved, domains: [lao_dong], note: "Minimum-wage implementation for state enterprises."}
+  "9023": {status: rejected, domains: [], note: "Provincial administrative-boundary resolution, not land-law corpus membership."}
+  "52553": {status: rejected, domains: [], note: "General certification/authentication procedure, not labour law."}
+  "170839": {status: rejected, domains: [], note: "Household and medical disinfectant regulation, not labour law."}
+  "14227": {status: approved, domains: [dat_dai], note: "Land-use planning decision; land-domain and temporal relevance."}
+  "168670": {status: approved, domains: [lao_dong], note: "Current minimum wage for contract employees."}
+  "186771": {status: approved, domains: [lao_dong], note: "Social- and unemployment-insurance operating expenditure."}
+  "175789": {status: approved, domains: [lao_dong], note: "Labour, salary and bonus management in state enterprises."}
+  "185584": {status: rejected, domains: [], note: "Medical equipment delegation, not labour law."}
+  "186174": {status: rejected, domains: [], note: "Data-message trust-service technical regulation, not labour law."}
+  "169624": {status: approved, domains: [lao_dong], note: "Labour, salary and bonus-management pilot amendments."}
+  "82244": {status: approved, domains: [lao_dong], note: "Historical wage-fund, pension and social-benefit administration."}
+  "149982": {status: rejected, domains: [], note: "Health-sector statistical reporting, not labour law."}
+  "13739": {status: approved, domains: [dat_dai], note: "Land-use planning adjustment; land-domain temporal relevance."}
+  "76290": {status: approved, domains: [dat_dai], note: "Land-use planning decision; land-domain temporal relevance."}
+  "169363": {status: approved, domains: [dat_dai], note: "Core implementing decree for Land Law 2024."}
+  "38591": {status: approved, domains: [dat_dai], note: "Rice-land boundary, area and database rules."}
+  "27978": {status: approved, domains: [dat_dai], note: "Technical rules for land-degradation investigation."}
+  "37913": {status: approved, domains: [dat_dai], note: "Land statistics, inventory and land-use mapping norms."}
+  "9613": {status: approved, domains: [dat_dai], note: "Historical land-rental price framework."}
+  "60881": {status: approved, domains: [dat_dai], note: "Detailed implementation of land decrees."}

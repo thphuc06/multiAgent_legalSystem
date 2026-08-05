@@ -1,0 +1,204 @@
+schema_version: "1.0"
+query_set_version: "2026-07-28.1"
+seed: 20260728
+review_method: "Codex-assisted retrieval-target freeze, blind to embedding scores"
+independent_legal_signoff: false
+sealed_test_used_for_tuning: false
+queries:
+  - query_id: labor_dev_probation_pay
+    split: dev
+    domain: lao_dong
+    text: "Tiền lương trong thời gian thử việc tối thiểu bằng bao nhiêu phần trăm mức lương của công việc?"
+    as_of_date: null
+    expected_owner_id: "dieu:139264:main:26"
+    expected_dieu_id: "dieu:139264:main:26"
+    expected_version_id: "phien_ban:dieu:139264:main:26:139264:a5417118bc17"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "a5417118bc17fe7acf5ef1bb24665164d67c688a9fb0a4991e2523698ef99d85"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Technical semantic-retrieval target; not an independent current-law opinion."
+  - query_id: labor_dev_overtime_pay
+    split: dev
+    domain: lao_dong
+    text: "Người lao động làm thêm giờ vào ngày thường được trả lương tối thiểu theo tỷ lệ nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:139264:main:98:1"
+    expected_dieu_id: "dieu:139264:main:98"
+    expected_version_id: "phien_ban:khoan:dieu:139264:main:98:1:139264:7b4f5d71c537"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "7b4f5d71c5374d44958391a68cc5ac6866c0561a3dd702207b917f9c11497163"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Technical semantic-retrieval target; not an independent current-law opinion."
+  - query_id: labor_dev_annual_leave
+    split: dev
+    domain: lao_dong
+    text: "Người lao động làm đủ mười hai tháng được nghỉ hằng năm và hưởng nguyên lương như thế nào?"
+    as_of_date: null
+    expected_owner_id: "dieu:139264:main:113"
+    expected_dieu_id: "dieu:139264:main:113"
+    expected_version_id: "phien_ban:dieu:139264:main:113:139264:ccf3c9678e30"
+    expected_source_doc_name: "139264"
+    evidence_text_sha256: "ccf3c9678e300faacbab5bd9131bda43d64a0a315f2911642dd72485fec2e46d"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Technical semantic-retrieval target; not an independent current-law opinion."
+  - query_id: labor_test_overtime_formula
+    split: test
+    domain: lao_dong
+    text: "Công thức tính tiền lương làm thêm giờ cho người lao động hưởng lương theo thời gian là gì?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:152668:main:55:1"
+    expected_dieu_id: "dieu:152668:main:55"
+    expected_version_id: "phien_ban:khoan:dieu:152668:main:55:1:152668:bbe01b345b63"
+    expected_source_doc_name: "152668"
+    evidence_text_sha256: "bbe01b345b6332f2c88c18e1e540993c89c0c7ee3a2a23169ce7d00eb6a2a3f3"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed technical retrieval fixture; not used for chunk or ranking tuning."
+  - query_id: labor_test_probation_violation
+    split: test
+    domain: lao_dong
+    text: "Hành vi trả lương thử việc thấp hơn tám mươi lăm phần trăm bị xử phạt theo quy định nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:153913:main:10:2"
+    expected_dieu_id: "dieu:153913:main:10"
+    expected_version_id: "phien_ban:khoan:dieu:153913:main:10:2:153913:8b3b8450e3c7"
+    expected_source_doc_name: "153913"
+    evidence_text_sha256: "8b3b8450e3c7dab7d09086ce0736505b4cfbbc25ed1885029b8dc66b7cbf1608"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed technical retrieval fixture; not used for chunk or ranking tuning."
+
+  - query_id: traffic_dev_driver_documents
+    split: dev
+    domain: giao_thong
+    text: "Người lái xe tham gia giao thông đường bộ phải mang theo những giấy tờ nào?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:170620:main:56:1"
+    expected_dieu_id: "dieu:170620:main:56"
+    expected_version_id: "phien_ban:khoan:dieu:170620:main:56:1:170620:441154a07615"
+    expected_source_doc_name: "170620"
+    evidence_text_sha256: "441154a07615a6b656f86ff0fc3e8a4683a0222b606100d9c969f9f00a304431"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Undated legal-text retrieval only; no current-law claim."
+  - query_id: traffic_dev_speeding_old_version
+    split: dev
+    domain: giao_thong
+    text: "Quy định xử phạt người điều khiển ô tô chạy quá tốc độ từ năm đến dưới mười ki-lô-mét mỗi giờ?"
+    as_of_date: "2021-12-31"
+    expected_owner_id: "khoan:dieu:140152:main:5:3"
+    expected_dieu_id: "dieu:140152:main:5"
+    expected_version_id: "phien_ban:khoan:dieu:140152:main:5:3:140152:410b402f9609"
+    expected_source_doc_name: "140152"
+    evidence_text_sha256: "410b402f960990cfd2f819ee3948336b39004716f010c033143d1b0607384259"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Date is inside locked Phase 3 coverage."
+  - query_id: traffic_dev_prohibited_turn_patch
+    split: dev
+    domain: giao_thong
+    text: "Quy định về điều khiển ô tô rẽ trái tại nơi có biển cấm rẽ trái sau khi được sửa đổi?"
+    as_of_date: "2022-01-01"
+    expected_owner_id: "khoan:dieu:140152:main:5:3"
+    expected_dieu_id: "dieu:140152:main:5"
+    expected_version_id: "phien_ban:khoan:dieu:140152:main:5:3:153339:78f413bed561"
+    expected_source_doc_name: "153339"
+    evidence_text_sha256: "78f413bed56110969024771a6c0aba79033bbb39a307e5fe3ac5341a16291f07"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Date is inside locked Phase 3 coverage."
+  - query_id: traffic_test_speeding_new_version
+    split: test
+    domain: giao_thong
+    text: "Từ đầu năm 2025, hành vi lái ô tô vượt tốc độ từ năm đến dưới mười ki-lô-mét mỗi giờ nằm ở điều nào?"
+    as_of_date: "2025-01-01"
+    expected_owner_id: "khoan:dieu:173920:main:6:3"
+    expected_dieu_id: "dieu:173920:main:6"
+    expected_version_id: "phien_ban:khoan:dieu:173920:main:6:3:173920:ba25c56b9532"
+    expected_source_doc_name: "173920"
+    evidence_text_sha256: "ba25c56b95322c4615c249fffc290df64aee504810424c386005e940c6c38d97"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed date-aware retrieval fixture in locked Phase 3 coverage."
+  - query_id: traffic_test_vehicle_paint
+    split: test
+    domain: giao_thong
+    text: "Chủ xe mô tô tự ý thay đổi nhãn hiệu hoặc màu sơn của xe bị quy định tại đâu?"
+    as_of_date: "2025-01-01"
+    expected_owner_id: "khoan:dieu:173920:main:32:1"
+    expected_dieu_id: "dieu:173920:main:32"
+    expected_version_id: "phien_ban:khoan:dieu:173920:main:32:1:173920:bc73756004ae"
+    expected_source_doc_name: "173920"
+    evidence_text_sha256: "bc73756004aec8bece0d254af6039996e40468cc27d02aaf9b9ff9ddbbe5b6b0"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Uses point a, not the external emissions-trigger exception at point b."
+
+  - query_id: land_dev_old_scope
+    split: dev
+    domain: dat_dai
+    text: "Trước tháng tám năm 2024, luật đất đai quy định phạm vi điều chỉnh về quản lý và sử dụng đất như thế nào?"
+    as_of_date: "2024-07-31"
+    expected_owner_id: "dieu:32833:main:1"
+    expected_dieu_id: "dieu:32833:main:1"
+    expected_version_id: "phien_ban:dieu:32833:main:1:32833:6d1bdb1c234e"
+    expected_source_doc_name: "32833"
+    evidence_text_sha256: "6d1bdb1c234eaee844356e03d1fbb7e2a9b3f9da024e7c06fc9cf45eeb408588"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Date is inside locked Phase 3 coverage."
+  - query_id: land_dev_new_scope
+    split: dev
+    domain: dat_dai
+    text: "Từ ngày luật đất đai mới có hiệu lực tháng tám năm 2024, phạm vi điều chỉnh được quy định tại đâu?"
+    as_of_date: "2024-08-01"
+    expected_owner_id: "dieu:177815:main:1"
+    expected_dieu_id: "dieu:177815:main:1"
+    expected_version_id: "phien_ban:dieu:177815:main:1:177815:58e7bde27ffb"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "58e7bde27ffbcd4f0a0354a6138b5f5f209d525e3b27f5c750e122b58a100c21"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Date is inside locked Phase 3 coverage."
+  - query_id: land_dev_sea_reclamation
+    split: dev
+    domain: dat_dai
+    text: "Chính sách khuyến khích tổ chức, cá nhân sử dụng vốn và công nghệ để thực hiện hoạt động lấn biển nằm ở đâu?"
+    as_of_date: "2024-04-01"
+    expected_owner_id: "khoan:dieu:177815:main:190:1"
+    expected_dieu_id: "dieu:177815:main:190"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:190:1:177815:c6119586d8ac"
+    expected_source_doc_name: "177815"
+    evidence_text_sha256: "c6119586d8acac67a289f8520f2d47d8fd02aac432d798eeec197b639c34fd09"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Early-effective exception in locked Phase 3 coverage."
+  - query_id: land_test_effective_date_patch
+    split: test
+    domain: dat_dai
+    text: "Quy định đã sửa đổi về ngày Luật Đất đai năm 2024 có hiệu lực từ ngày nào?"
+    as_of_date: "2024-08-01"
+    expected_owner_id: "khoan:dieu:177815:main:252:1"
+    expected_dieu_id: "dieu:177815:main:252"
+    expected_version_id: "phien_ban:khoan:dieu:177815:main:252:1:170509:7bb6182a4b60"
+    expected_source_doc_name: "170509"
+    evidence_text_sha256: "7bb6182a4b60e4a9b4384abebbafb8cd98dfcd8aaec238cd3ffd07db0c132b12"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed date-aware retrieval fixture in locked Phase 3 coverage."
+  - query_id: land_test_recovery_compensation_violation
+    split: test
+    domain: dat_dai
+    text: "Những hành vi vi phạm quy định về thu hồi đất, bồi thường, hỗ trợ và tái định cư được liệt kê tại đâu?"
+    as_of_date: null
+    expected_owner_id: "khoan:dieu:169363:main:109:3"
+    expected_dieu_id: "dieu:169363:main:109"
+    expected_version_id: "phien_ban:khoan:dieu:169363:main:109:3:169363:b1d02ffd386d"
+    expected_source_doc_name: "169363"
+    evidence_text_sha256: "b1d02ffd386dd99e61e16c507b88ed4c493285060ef17958edc7c9b2056e67f8"
+    review_status: approved
+    reviewer: "Codex-assisted"
+    notes: "Sealed undated technical retrieval fixture."

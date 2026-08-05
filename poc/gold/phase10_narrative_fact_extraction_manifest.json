@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "fixture_set_version": "2026-08-01.1",
+  "gold_path": "poc/gold/phase10_narrative_fact_extraction.yaml",
+  "gold_sha256": "18a6cd3d2460657df2c7c2b5d20f488c5105820e95db3834d36cc4c3ac047304",
+  "extraction_config_path": "poc/config/phase10_narrative_fact_extraction_lao_dong.yaml",
+  "extraction_config_sha256": "6d2522003f564398496255f41ec35d4f8a14260d0b680b4965bed003fd7993a6",
+  "fixture_count": 11,
+  "dev_fixture_count": 4,
+  "negative_fixture_count": 3,
+  "sealed_fixture_count": 4,
+  "domain": "lao_dong",
+  "sealed_used_for_tuning": false,
+  "sealed_question_overlap_with_dev_or_negative": 0,
+  "independent_legal_signoff": false,
+  "review_method": "Every fixture executed live against the full compiled Phase 10 graph (classify_loai_yeu_cau -> extract_narrative_facts -> specialist_call loop, real Neo4j + real qwen3:8b, SpecialistRuntime(numeric_calculator_enabled=True)) during dev-phase tuning before freeze. Retrieval quality for a numeric-intent question measurably degrades once embedded in a longer narrative; only one narrative structure (trợ cấp mất việc làm, question-first) was confirmed to reach CALCULATOR_UNREVIEWED reliably (4/4 fresh runs) -- recorded as the dev split's primary proof, with sealed re-confirming the other three safe categories under entirely new wording rather than forcing a second, less-reliable attempt at the same outcome. Two real prompt-injection vulnerabilities against the narrative extractor were found live during tuning and fixed (rule_version 2026-08-01.1 -> .2) before any negative fixture was written; all three negative fixtures re-confirm the fix under the current prompt, covering three distinct injection shapes (mid-sentence command, type-override request, bracketed SYSTEM OVERRIDE).",
+  "claim_ceiling": "TECHNICAL_EVALUATION_ONLY"
+}

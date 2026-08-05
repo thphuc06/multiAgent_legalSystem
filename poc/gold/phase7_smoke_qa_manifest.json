@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "query_set_version": "2026-07-29.6",
+  "gold_sha256": "627ab0f65c1004722834fc8503f4909bfd5bfff9fadc82e5ca6efe3a15e89621",
+  "query_count": 12,
+  "dev_count": 6,
+  "test_count": 6,
+  "domains_per_split": [
+    "dat_dai",
+    "giao_thong",
+    "lao_dong"
+  ],
+  "answer_count": 4,
+  "abstention_count": 8,
+  "review_method": "Codex-assisted evidence-target freeze before Phase 7 dev scoring; no independent legal validation",
+  "independent_legal_signoff": false,
+  "sealed_test_used_for_tuning": false
+}

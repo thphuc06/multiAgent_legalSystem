@@ -1,0 +1,78 @@
+schema_version: "1.0"
+rule_version: "2026-07-27.2"
+seed: 20260727
+expected_document_count: 146
+
+relation_types:
+  - SUA_DOI
+  - BAI_BO
+  - THAY_THE
+  - HUONG_DAN
+  - DAN_CHIEU
+  - DINH_NGHIA
+
+precedence:
+  - THAY_THE
+  - BAI_BO
+  - SUA_DOI
+  - HUONG_DAN
+  - DAN_CHIEU
+
+endpoint_matrix:
+  SUA_DOI:
+    from_types: [VanBan]
+    to_types: [Dieu, Khoan, Diem]
+  BAI_BO:
+    from_types: [VanBan]
+    to_types: [VanBan, Dieu, Khoan, Diem]
+  THAY_THE:
+    from_types: [VanBan]
+    to_types: [VanBan]
+  HUONG_DAN:
+    from_types: [VanBan]
+    to_types: [VanBan, Dieu, Khoan]
+  DAN_CHIEU:
+    from_types: [Dieu, Khoan, Diem]
+    to_types: [VanBan, Dieu, Khoan, Diem]
+  DINH_NGHIA:
+    from_types: [Dieu, Khoan]
+    to_types: [KhaiNiem]
+
+patterns:
+  sua_doi:
+    - "\\bsửa đổi\\b"
+    - "\\bbổ sung\\b"
+  bai_bo:
+    - "\\bbãi bỏ\\b"
+    - "\\bhết hiệu lực\\b"
+    - "\\bngưng hiệu lực\\b"
+  thay_the:
+    - "\\bthay thế\\b"
+  thay_the_partial:
+    - "\\bthay thế\\s+(?:cụm từ|từ|ngữ|khoản|khỏan|điểm|điều|phụ lục|mẫu)\\b"
+  huong_dan:
+    - "\\bhướng dẫn thi hành\\b"
+    - "\\bquy định chi tiết\\b"
+  dinh_nghia:
+    - "\\bgiải thích từ ngữ\\b"
+    - "\\bđược hiểu là\\b"
+    - "\\bđược hiểu như sau\\b"
+  chuyen_tiep:
+    - "\\bđiều khoản chuyển tiếp\\b"
+    - "\\bquy định chuyển tiếp\\b"
+
+sampling:
+  gold_documents_per_domain: 15
+  dev_fraction: 0.6
+  dan_chieu_mentions: 200
+  dan_chieu_probability_sentences: 100
+  positives_per_relation: 30
+  negatives_per_relation: 30
+
+thresholds:
+  keyword_precision: 0.95
+  keyword_recall: 0.90
+  dan_chieu_precision: 0.95
+  dan_chieu_recall: 0.80
+  minimum_positive_power: 20
+  minimum_functional_positive: 3

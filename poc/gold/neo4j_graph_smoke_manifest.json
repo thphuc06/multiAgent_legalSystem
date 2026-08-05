@@ -1,0 +1,9 @@
+{
+  "schema_version": "1.0",
+  "fixture_set_version": "2026-07-28.2",
+  "fixture_count": 7,
+  "gold_sha256": "7f3546d96dc9926bf36f1feaf9aa836fe3cc64179957e8b9ee43c0ab416134a8",
+  "phase3_hash": "db6194a4212bd8d00b29877bf10592a8a129fcdddaca408a78ef30ba9814e097",
+  "temporal_edges_sha256": "299dd1acf95b12f33f26194fc41115557007ce157be127f2b4ff55e578de1acf",
+  "independent_legal_signoff": false
+}
