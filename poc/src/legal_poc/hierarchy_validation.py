@@ -591,15 +591,24 @@ def _core_document_errors(nodes: list[dict[str, Any]]) -> list[str]:
     documents = report.get("core_resolution", {}).get("documents", [])
     required_documents = [document for document in documents if document.get("required")]
     core_ids = {str(document.get("resolved_doc_name")) for document in required_documents}
-    parsed_core = {
-        str(node["doc_name"]) for node in nodes if node["node_type"] == "Dieu"
-    } & core_ids
     if len(core_ids) != len(required_documents):
         return [
             f"Phase 0 core manifest resolves {len(core_ids)} documents "
             f"instead of {len(required_documents)} required core_documents.yaml entries"
         ]
-    missing = sorted(core_ids - parsed_core)
+    # Bulk anti-eviction locks (role legacy_frozen_2026_08_06) are not
+    # curated anchor documents and are not expected to have an Article
+    # structure (many are unstructured circulars/decisions); only the
+    # deliberately-designated core anchors must have one.
+    anchor_ids = {
+        str(document.get("resolved_doc_name"))
+        for document in required_documents
+        if "legacy_frozen_2026_08_06" not in (document.get("roles") or [])
+    }
+    parsed_core = {
+        str(node["doc_name"]) for node in nodes if node["node_type"] == "Dieu"
+    } & anchor_ids
+    missing = sorted(anchor_ids - parsed_core)
     return [f"core documents without parsed Articles: {missing}"] if missing else []
 
 
