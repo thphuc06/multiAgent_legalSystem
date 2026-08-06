@@ -104,3 +104,63 @@ fixtures:
     split: test
     query: {kind: transition, rule_id: nd_168_article_54_ongoing_conduct, facts: {conduct_completed: false, detection_date: "2025-01-02"}}
     expected: {status: RESOLVED, effect: use_law_at_detection_time}
+  - fixture_id: labor_01_clause_34_1_before
+    pair: lao_dong
+    split: dev
+    query: {kind: version_at, owner_id: "khoan:dieu:139264:main:34:1", date: "2020-12-31"}
+    expected: {status: NOT_YET_EFFECTIVE}
+  - fixture_id: labor_02_clause_34_1_exact
+    pair: lao_dong
+    split: test
+    query: {kind: version_at, owner_id: "khoan:dieu:139264:main:34:1", date: "2021-01-01"}
+    expected: {status: ACTIVE, source_doc_name: "139264"}
+  - fixture_id: labor_03_clause_46_1_before
+    pair: lao_dong
+    split: dev
+    query: {kind: version_at, owner_id: "khoan:dieu:139264:main:46:1", date: "2020-12-31"}
+    expected: {status: NOT_YET_EFFECTIVE}
+  - fixture_id: labor_04_clause_46_1_current
+    pair: lao_dong
+    split: test
+    query: {kind: version_at, owner_id: "khoan:dieu:139264:main:46:1", date: "2026-08-06"}
+    expected: {status: ACTIVE, source_doc_name: "139264"}
+  - fixture_id: labor_05_clause_125_1_current
+    pair: lao_dong
+    split: dev
+    query: {kind: version_at, owner_id: "khoan:dieu:139264:main:125:1", date: "2026-08-06"}
+    expected: {status: ACTIVE, source_doc_name: "139264"}
+  - fixture_id: labor_06_clause_34_7_before
+    pair: lao_dong
+    split: dev
+    query: {kind: version_at, owner_id: "khoan:dieu:139264:main:34:7", date: "2020-06-01"}
+    expected: {status: NOT_YET_EFFECTIVE}
+  - fixture_id: labor_07_clause_63_1_current
+    pair: lao_dong
+    split: test
+    query: {kind: version_at, owner_id: "khoan:dieu:139264:main:63:1", date: "2026-08-06"}
+    expected: {status: ACTIVE, source_doc_name: "139264"}
+  - fixture_id: labor_08_clause_63_2_current
+    pair: lao_dong
+    split: dev
+    query: {kind: version_at, owner_id: "khoan:dieu:139264:main:63:2", date: "2026-08-06"}
+    expected: {status: ACTIVE, source_doc_name: "139264"}
+  - fixture_id: labor_09_clause_51_1_current
+    pair: lao_dong
+    split: dev
+    query: {kind: version_at, owner_id: "khoan:dieu:139264:main:51:1", date: "2026-08-06"}
+    expected: {status: ACTIVE, source_doc_name: "139264"}
+  - fixture_id: labor_10_clause_9_1_current
+    pair: lao_dong
+    split: test
+    query: {kind: version_at, owner_id: "khoan:dieu:139264:main:9:1", date: "2026-08-06"}
+    expected: {status: ACTIVE, source_doc_name: "139264"}
+  - fixture_id: labor_11_clause_125_2_current
+    pair: lao_dong
+    split: dev
+    query: {kind: version_at, owner_id: "khoan:dieu:139264:main:125:2", date: "2026-08-06"}
+    expected: {status: ACTIVE, source_doc_name: "139264"}
+  - fixture_id: labor_12_clause_56_3_current
+    pair: lao_dong
+    split: test
+    query: {kind: version_at, owner_id: "khoan:dieu:139264:main:56:3", date: "2026-08-06"}
+    expected: {status: ACTIVE, source_doc_name: "139264"}

@@ -2,11 +2,11 @@
 
 - Status: `TECHNICAL_PASS`
 - Claim ceiling: `TECHNICAL_PASS`
-- Temporal graph hash: `db6194a4212bd8d00b29877bf10592a8a129fcdddaca408a78ef30ba9814e097`
-- VanBan: `149`
-- PhienBan: `10350`
+- Temporal graph hash: `df9accd9fa22dc2b8b72e70897c37a5bab47125baf7406931fce34c15c832136`
+- VanBan: `155`
+- PhienBan: `11400`
 - CHUYEN_TIEP: `7`
-- Fixtures: `20/20` on `all`
+- Fixtures: `32/32` on `all`
 - Offline deterministic rerun: `True`
 
 Exact temporal answers are deny-by-default outside the locked coverage.

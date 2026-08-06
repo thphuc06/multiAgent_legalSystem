@@ -52,10 +52,10 @@ def test_temporal_configs_lock_three_overlays_and_twenty_fixtures() -> None:
     expected = load_temporal_expected()
     sources = load_temporal_sources()
 
-    assert rules.expected_total_documents == 149
+    assert rules.expected_total_documents == 155
     assert [len(row.article_numbers) for row in rules.support_documents] == [31, 6, 5]
-    assert len(expected.fixtures) == 20
-    assert sum(row.split == "test" for row in expected.fixtures) == 8
+    assert len(expected.fixtures) == 32
+    assert sum(row.split == "test" for row in expected.fixtures) == 13
     assert all("uts" not in source.source_id.casefold() for source in sources.sources)
 
 

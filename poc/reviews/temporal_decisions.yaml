@@ -1,5 +1,5 @@
 schema_version: '1.0'
-template_sha256: 805f58dd7c1e5eadefed20810ff0badbaccaf1fe33e73db65b672c1ee3264040
+template_sha256: da285aada79b2d3a76315bb01f0df3836ee9983f4be90e8ce874ce113fe9d5b0
 review_method: Codex-assisted bounded temporal audit
 independent_legal_signoff: false
 decisions:
@@ -34,6 +34,391 @@ decisions:
     notes: Approved against locked official-source hierarchy; exact legal accuracy
       still requires independent reviewer sign-off.
   coverage:land_2024_article_252_clause_1_original:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_dieu_139264_main_103:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_dieu_139264_main_106:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_dieu_139264_main_110:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_dieu_139264_main_113:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_dieu_139264_main_114:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_dieu_139264_main_117:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_dieu_139264_main_140:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_dieu_139264_main_155:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_dieu_139264_main_158:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_dieu_139264_main_198:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_dieu_139264_main_26:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_105_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_107_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_10_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_111_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_112_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_115_3:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_118_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_118_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_125_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_125_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_125_4:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_128_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_128_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_136_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_137_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_137_3:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_137_4:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_138_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_13_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_13_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_147_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_148_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_14_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_151_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_169_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_185_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_185_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_18_3:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_18_4:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_20_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_219_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_21_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_24_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_25_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_29_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_30_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_10:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_11:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_12:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_13:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_3:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_4:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_5:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_6:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_7:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_8:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_34_9:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_35_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_36_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_36_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_3_3:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_40_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_42_5:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_46_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_49_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_51_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_54_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_56_3:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_63_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_63_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_8_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_90_2:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_98_1:
+    action: approve
+    reviewer: Codex-assisted
+    notes: Approved against locked official-source hierarchy; exact legal accuracy
+      still requires independent reviewer sign-off.
+  coverage:lao_dong_khoan_dieu_139264_main_9_1:
     action: approve
     reviewer: Codex-assisted
     notes: Approved against locked official-source hierarchy; exact legal accuracy

@@ -132,7 +132,7 @@ def validate_temporal(
                         for row in fixture_rows
                     ),
                 }
-                for pair in ("dat_dai", "giao_thong")
+                for pair in ("dat_dai", "giao_thong", "lao_dong")
             },
             "rows": fixture_rows,
         },

@@ -55,3 +55,10 @@ sources:
     source_doc_name: "173920"
     expected_content_type: application/pdf
     expected_markers: []
+  - source_id: bo_luat_lao_dong_2019
+    title: "Bộ luật Lao động 45/2019/QH14"
+    url: "https://vanban.chinhphu.vn/?pageid=27160&docid=198540"
+    role: primary_text
+    source_doc_name: "139264"
+    expected_content_type: text/html
+    expected_markers: ["45/2019/QH14"]

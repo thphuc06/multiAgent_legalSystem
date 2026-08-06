@@ -1,289 +1,1726 @@
-schema_version: "2.0"
-rule_version: "2026-07-27.1"
-expected_base_documents: 146
-expected_total_documents: 149
-
+schema_version: '2.0'
+rule_version: 2026-07-27.1
+expected_base_documents: 152
+expected_total_documents: 155
 support_documents:
-  - doc_name: "132982"
-    document_number: "35/2018/QH14"
-    domain: dat_dai
-    raw_sha256: "454d21de48b40a03453fc97e1c9aa7614eea48c205cbd49c2b40fdf7a195c685"
-    article_numbers: ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23", "24", "25", "26", "27", "28", "29", "30", "31"]
-    article_marker_starts: [2637, 7217, 16517, 19160, 23316, 39806, 66536, 73591, 80217, 83443, 85908, 91311, 91784, 102267, 110090, 114563, 115862, 117185, 118171, 119641, 121603, 121929, 123211, 124761, 125636, 126154, 126632, 126866, 141065, 150759, 151321]
-  - doc_name: "153339"
-    document_number: "123/2021/NĐ-CP"
-    domain: giao_thong
-    raw_sha256: "96d5252f6329838763bbb81fd11eca75d9820512d58d357435a7269a77bccbed"
-    article_numbers: ["1", "2", "3", "4", "5", "6"]
-    article_marker_starts: [1260, 89937, 168489, 193528, 193619, 193937]
-  - doc_name: "170509"
-    document_number: "43/2024/QH15"
-    domain: dat_dai
-    raw_sha256: "5eeeba2e35fb78ea4f192c0279cdaa8dd439e918cabc5995b5ffdd91c1ace21b"
-    article_numbers: ["1", "2", "3", "4", "5"]
-    article_marker_starts: [574, 2745, 2926, 3123, 3361]
-
+- doc_name: '132982'
+  document_number: 35/2018/QH14
+  domain: dat_dai
+  raw_sha256: 454d21de48b40a03453fc97e1c9aa7614eea48c205cbd49c2b40fdf7a195c685
+  article_numbers:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '10'
+  - '11'
+  - '12'
+  - '13'
+  - '14'
+  - '15'
+  - '16'
+  - '17'
+  - '18'
+  - '19'
+  - '20'
+  - '21'
+  - '22'
+  - '23'
+  - '24'
+  - '25'
+  - '26'
+  - '27'
+  - '28'
+  - '29'
+  - '30'
+  - '31'
+  article_marker_starts:
+  - 2637
+  - 7217
+  - 16517
+  - 19160
+  - 23316
+  - 39806
+  - 66536
+  - 73591
+  - 80217
+  - 83443
+  - 85908
+  - 91311
+  - 91784
+  - 102267
+  - 110090
+  - 114563
+  - 115862
+  - 117185
+  - 118171
+  - 119641
+  - 121603
+  - 121929
+  - 123211
+  - 124761
+  - 125636
+  - 126154
+  - 126632
+  - 126866
+  - 141065
+  - 150759
+  - 151321
+- doc_name: '153339'
+  document_number: 123/2021/NĐ-CP
+  domain: giao_thong
+  raw_sha256: 96d5252f6329838763bbb81fd11eca75d9820512d58d357435a7269a77bccbed
+  article_numbers:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  article_marker_starts:
+  - 1260
+  - 89937
+  - 168489
+  - 193528
+  - 193619
+  - 193937
+- doc_name: '170509'
+  document_number: 43/2024/QH15
+  domain: dat_dai
+  raw_sha256: 5eeeba2e35fb78ea4f192c0279cdaa8dd439e918cabc5995b5ffdd91c1ace21b
+  article_numbers:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  article_marker_starts:
+  - 574
+  - 2745
+  - 2926
+  - 3123
+  - 3361
 coverage:
-  - coverage_id: land_2013_article_1
-    owner_id: "dieu:32833:main:1"
-    source_doc_name: "32833"
-    hieu_luc_tu: "2014-07-01"
-    hieu_luc_den: "2024-08-01"
-    temporal_status: verified
-    source_ids: [land_2013, law_43_2024, land_vbhn_133]
-    note: "Old Land Law is valid until the amended effective date of the 2024 Land Law."
-  - coverage_id: land_2024_article_1
-    owner_id: "dieu:177815:main:1"
-    source_doc_name: "177815"
-    hieu_luc_tu: "2024-08-01"
-    hieu_luc_den: null
-    temporal_status: verified
-    source_ids: [land_2024, law_43_2024, land_vbhn_133]
-    note: "Representative new-law article for the bounded demo."
-  - coverage_id: land_2024_article_190_clause_1
-    owner_id: "khoan:dieu:177815:main:190:1"
-    source_doc_name: "177815"
-    hieu_luc_tu: "2024-04-01"
-    hieu_luc_den: null
-    temporal_status: verified
-    source_ids: [land_2024, law_43_2024, land_vbhn_133]
-    note: "Article 190 is an express early-effective exception."
-  - coverage_id: land_2024_article_252_clause_1_original
-    owner_id: "khoan:dieu:177815:main:252:1"
-    source_doc_name: "177815"
-    hieu_luc_tu: null
-    hieu_luc_den: null
-    temporal_status: never_effective
-    source_ids: [land_2024, law_43_2024]
-    note: "The original 01-01-2025 wording was replaced before becoming effective."
-  - coverage_id: land_2024_article_252_clause_1_law_43
-    owner_id: "khoan:dieu:177815:main:252:1"
-    source_doc_name: "170509"
-    hieu_luc_tu: "2024-08-01"
-    hieu_luc_den: null
-    temporal_status: verified
-    source_ids: [law_43_2024, land_vbhn_133]
-    note: "Law 43 replaces the effective-date wording."
-    patch_id: law_43_article_252_clause_1
-  - coverage_id: nd_100_article_5_clause_3_original
-    owner_id: "khoan:dieu:140152:main:5:3"
-    source_doc_name: "140152"
-    hieu_luc_tu: "2020-01-01"
-    hieu_luc_den: "2022-01-01"
-    temporal_status: verified
-    source_ids: [nd_100_2019, nd_123_2021]
-    note: "Original NĐ 100 text before the NĐ 123 patch."
-  - coverage_id: nd_100_article_5_clause_3_nd_123
-    owner_id: "khoan:dieu:140152:main:5:3"
-    source_doc_name: "153339"
-    hieu_luc_tu: "2022-01-01"
-    hieu_luc_den: "2025-01-01"
-    temporal_status: verified
-    source_ids: [nd_123_2021, nd_168_2024]
-    note: "NĐ 100 state after NĐ 123 and before NĐ 168."
-    patch_id: nd_123_article_5_clause_3_point_k
-  - coverage_id: nd_168_article_6_clause_3
-    owner_id: "khoan:dieu:173920:main:6:3"
-    source_doc_name: "173920"
-    hieu_luc_tu: "2025-01-01"
-    hieu_luc_den: null
-    temporal_status: verified
-    source_ids: [nd_168_2024]
-    note: "Point m is an owner-level exception effective 01-01-2026."
-  - coverage_id: nd_168_article_32_clause_1
-    owner_id: "khoan:dieu:173920:main:32:1"
-    source_doc_name: "173920"
-    hieu_luc_tu: "2025-01-01"
-    hieu_luc_den: null
-    temporal_status: verified
-    source_ids: [nd_168_2024]
-    note: "Point b depends on the external emissions-regulation trigger."
+- coverage_id: land_2013_article_1
+  owner_id: dieu:32833:main:1
+  source_doc_name: '32833'
+  hieu_luc_tu: '2014-07-01'
+  hieu_luc_den: '2024-08-01'
+  temporal_status: verified
+  source_ids:
+  - land_2013
+  - law_43_2024
+  - land_vbhn_133
+  note: Old Land Law is valid until the amended effective date of the 2024 Land Law.
+- coverage_id: land_2024_article_1
+  owner_id: dieu:177815:main:1
+  source_doc_name: '177815'
+  hieu_luc_tu: '2024-08-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - land_2024
+  - law_43_2024
+  - land_vbhn_133
+  note: Representative new-law article for the bounded demo.
+- coverage_id: land_2024_article_190_clause_1
+  owner_id: khoan:dieu:177815:main:190:1
+  source_doc_name: '177815'
+  hieu_luc_tu: '2024-04-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - land_2024
+  - law_43_2024
+  - land_vbhn_133
+  note: Article 190 is an express early-effective exception.
+- coverage_id: land_2024_article_252_clause_1_original
+  owner_id: khoan:dieu:177815:main:252:1
+  source_doc_name: '177815'
+  hieu_luc_tu: null
+  hieu_luc_den: null
+  temporal_status: never_effective
+  source_ids:
+  - land_2024
+  - law_43_2024
+  note: The original 01-01-2025 wording was replaced before becoming effective.
+- coverage_id: land_2024_article_252_clause_1_law_43
+  owner_id: khoan:dieu:177815:main:252:1
+  source_doc_name: '170509'
+  hieu_luc_tu: '2024-08-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - law_43_2024
+  - land_vbhn_133
+  note: Law 43 replaces the effective-date wording.
+  patch_id: law_43_article_252_clause_1
+- coverage_id: nd_100_article_5_clause_3_original
+  owner_id: khoan:dieu:140152:main:5:3
+  source_doc_name: '140152'
+  hieu_luc_tu: '2020-01-01'
+  hieu_luc_den: '2022-01-01'
+  temporal_status: verified
+  source_ids:
+  - nd_100_2019
+  - nd_123_2021
+  note: Original NĐ 100 text before the NĐ 123 patch.
+- coverage_id: nd_100_article_5_clause_3_nd_123
+  owner_id: khoan:dieu:140152:main:5:3
+  source_doc_name: '153339'
+  hieu_luc_tu: '2022-01-01'
+  hieu_luc_den: '2025-01-01'
+  temporal_status: verified
+  source_ids:
+  - nd_123_2021
+  - nd_168_2024
+  note: NĐ 100 state after NĐ 123 and before NĐ 168.
+  patch_id: nd_123_article_5_clause_3_point_k
+- coverage_id: nd_168_article_6_clause_3
+  owner_id: khoan:dieu:173920:main:6:3
+  source_doc_name: '173920'
+  hieu_luc_tu: '2025-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - nd_168_2024
+  note: Point m is an owner-level exception effective 01-01-2026.
+- coverage_id: nd_168_article_32_clause_1
+  owner_id: khoan:dieu:173920:main:32:1
+  source_doc_name: '173920'
+  hieu_luc_tu: '2025-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - nd_168_2024
+  note: Point b depends on the external emissions-regulation trigger.
+- coverage_id: lao_dong_dieu_139264_main_103
+  owner_id: dieu:139264:main:103
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
 
+    '
+- coverage_id: lao_dong_dieu_139264_main_106
+  owner_id: dieu:139264:main:106
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_dieu_139264_main_110
+  owner_id: dieu:139264:main:110
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_dieu_139264_main_113
+  owner_id: dieu:139264:main:113
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_dieu_139264_main_114
+  owner_id: dieu:139264:main:114
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_dieu_139264_main_117
+  owner_id: dieu:139264:main:117
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_dieu_139264_main_140
+  owner_id: dieu:139264:main:140
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_dieu_139264_main_155
+  owner_id: dieu:139264:main:155
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_dieu_139264_main_158
+  owner_id: dieu:139264:main:158
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_dieu_139264_main_198
+  owner_id: dieu:139264:main:198
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_dieu_139264_main_26
+  owner_id: dieu:139264:main:26
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_10_1
+  owner_id: khoan:dieu:139264:main:10:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_105_1
+  owner_id: khoan:dieu:139264:main:105:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_107_2
+  owner_id: khoan:dieu:139264:main:107:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_111_1
+  owner_id: khoan:dieu:139264:main:111:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_112_2
+  owner_id: khoan:dieu:139264:main:112:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_115_3
+  owner_id: khoan:dieu:139264:main:115:3
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_118_1
+  owner_id: khoan:dieu:139264:main:118:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_118_2
+  owner_id: khoan:dieu:139264:main:118:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_125_1
+  owner_id: khoan:dieu:139264:main:125:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_125_2
+  owner_id: khoan:dieu:139264:main:125:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_125_4
+  owner_id: khoan:dieu:139264:main:125:4
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_128_1
+  owner_id: khoan:dieu:139264:main:128:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_128_2
+  owner_id: khoan:dieu:139264:main:128:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_13_1
+  owner_id: khoan:dieu:139264:main:13:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_13_2
+  owner_id: khoan:dieu:139264:main:13:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_136_2
+  owner_id: khoan:dieu:139264:main:136:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_137_1
+  owner_id: khoan:dieu:139264:main:137:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_137_3
+  owner_id: khoan:dieu:139264:main:137:3
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_137_4
+  owner_id: khoan:dieu:139264:main:137:4
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_138_1
+  owner_id: khoan:dieu:139264:main:138:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_14_2
+  owner_id: khoan:dieu:139264:main:14:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_147_1
+  owner_id: khoan:dieu:139264:main:147:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_148_2
+  owner_id: khoan:dieu:139264:main:148:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_151_1
+  owner_id: khoan:dieu:139264:main:151:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_169_2
+  owner_id: khoan:dieu:139264:main:169:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_18_3
+  owner_id: khoan:dieu:139264:main:18:3
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_18_4
+  owner_id: khoan:dieu:139264:main:18:4
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_185_1
+  owner_id: khoan:dieu:139264:main:185:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_20_1
+  owner_id: khoan:dieu:139264:main:20:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_21_1
+  owner_id: khoan:dieu:139264:main:21:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_24_1
+  owner_id: khoan:dieu:139264:main:24:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_25_1
+  owner_id: khoan:dieu:139264:main:25:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_29_1
+  owner_id: khoan:dieu:139264:main:29:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_3_3
+  owner_id: khoan:dieu:139264:main:3:3
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_30_1
+  owner_id: khoan:dieu:139264:main:30:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_1
+  owner_id: khoan:dieu:139264:main:34:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_10
+  owner_id: khoan:dieu:139264:main:34:10
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_11
+  owner_id: khoan:dieu:139264:main:34:11
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_12
+  owner_id: khoan:dieu:139264:main:34:12
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_13
+  owner_id: khoan:dieu:139264:main:34:13
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_2
+  owner_id: khoan:dieu:139264:main:34:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_3
+  owner_id: khoan:dieu:139264:main:34:3
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_4
+  owner_id: khoan:dieu:139264:main:34:4
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_5
+  owner_id: khoan:dieu:139264:main:34:5
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_6
+  owner_id: khoan:dieu:139264:main:34:6
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_7
+  owner_id: khoan:dieu:139264:main:34:7
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_8
+  owner_id: khoan:dieu:139264:main:34:8
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_34_9
+  owner_id: khoan:dieu:139264:main:34:9
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_35_1
+  owner_id: khoan:dieu:139264:main:35:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_36_1
+  owner_id: khoan:dieu:139264:main:36:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_36_2
+  owner_id: khoan:dieu:139264:main:36:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_40_1
+  owner_id: khoan:dieu:139264:main:40:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_42_5
+  owner_id: khoan:dieu:139264:main:42:5
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_46_1
+  owner_id: khoan:dieu:139264:main:46:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_49_1
+  owner_id: khoan:dieu:139264:main:49:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_51_1
+  owner_id: khoan:dieu:139264:main:51:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_54_1
+  owner_id: khoan:dieu:139264:main:54:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_56_3
+  owner_id: khoan:dieu:139264:main:56:3
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_63_1
+  owner_id: khoan:dieu:139264:main:63:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_63_2
+  owner_id: khoan:dieu:139264:main:63:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_8_1
+  owner_id: khoan:dieu:139264:main:8:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_9_1
+  owner_id: khoan:dieu:139264:main:9:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_90_2
+  owner_id: khoan:dieu:139264:main:90:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_98_1
+  owner_id: khoan:dieu:139264:main:98:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-06. Bo luat Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn
+    docid=198540). Sau khi tim va loai bo 32 canh SUA_DOI/BAI_BO sai tu Nghi dinh/Thong tu/Luat trong
+    corpus (deu la trich dan lich su bi resolver Phase 2 nham thanh target sua doi that, xac minh tung
+    cai bang raw_text), khong con bang chung nao trong corpus cho thay owner_id nay bi sua/bai bo mot
+    phan. UTS_VLC status_code=HHL1P van chua xac dinh duoc dieu khoan cu the nao bi anh huong; van bo
+    qua duoc cong nhan la unverified cho phan do, KHONG danh cho owner_id nay vi khong co canh amend/repeal
+    thuc te nao tro vao no.
+
+    '
+- coverage_id: lao_dong_khoan_dieu_139264_main_185_2
+  owner_id: khoan:dieu:139264:main:185:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: Claude-session-2026-08-06. Owner khoan cha cho cac diem con da co gold reference (a/b/c hoac a).
+    Diem ke thua khoang hieu luc tu owner khoan nay theo dung co che point-level exception (khong co exception
+    rieng nao duoc khai bao vi khong co bang chung diem nao bi tach hieu luc khac voi khoan cha). Bo luat
+    Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn docid=198540); khong con bang chung
+    sua/bai bo tu bat ky van ban nao trong corpus (xem cac coverage entry khac cua 139264 cho chi tiet
+    dieu tra).
+- coverage_id: lao_dong_khoan_dieu_139264_main_219_1
+  owner_id: khoan:dieu:139264:main:219:1
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: Claude-session-2026-08-06. Owner khoan cha cho cac diem con da co gold reference (a/b/c hoac a).
+    Diem ke thua khoang hieu luc tu owner khoan nay theo dung co che point-level exception (khong co exception
+    rieng nao duoc khai bao vi khong co bang chung diem nao bi tach hieu luc khac voi khoan cha). Bo luat
+    Lao dong 45/2019/QH14 hieu luc tu 01/01/2021 (vanban.chinhphu.vn docid=198540); khong con bang chung
+    sua/bai bo tu bat ky van ban nao trong corpus (xem cac coverage entry khac cua 139264 cho chi tiet
+    dieu tra).
 patches:
-  - patch_id: law_43_article_252_clause_1
-    owner_id: "khoan:dieu:177815:main:252:1"
-    source_doc_name: "170509"
-    source_provision_id: "dieu:170509:main:1"
-    mode: replace_owner
-    target_provision_id: null
-    extract_pattern: 'Sửa đổi,\s*bổ sung khỏan 1 Điều 252 như sau:\s*["“](?P<body>1\..*?)["”]\.'
-    extract_group: body
-    expected_output_markers: ["01 tháng 8 năm 2024"]
-  - patch_id: nd_123_article_5_clause_3_point_k
-    owner_id: "khoan:dieu:140152:main:5:3"
-    source_doc_name: "153339"
-    source_provision_id: "dieu:153339:main:2"
-    mode: replace_subprovision
-    target_provision_id: "diem:khoan:dieu:140152:main:5:3:k"
-    extract_pattern: 'Sửa đổi điểm k khỏan 3 Điều 5 như sau:\s*["“](?P<body>k\).*?)["”];'
-    extract_group: body
-    expected_output_markers: ["cấm rẽ trái"]
-
+- patch_id: law_43_article_252_clause_1
+  owner_id: khoan:dieu:177815:main:252:1
+  source_doc_name: '170509'
+  source_provision_id: dieu:170509:main:1
+  mode: replace_owner
+  target_provision_id: null
+  extract_pattern: Sửa đổi,\s*bổ sung khỏan 1 Điều 252 như sau:\s*["“](?P<body>1\..*?)["”]\.
+  extract_group: body
+  expected_output_markers:
+  - 01 tháng 8 năm 2024
+- patch_id: nd_123_article_5_clause_3_point_k
+  owner_id: khoan:dieu:140152:main:5:3
+  source_doc_name: '153339'
+  source_provision_id: dieu:153339:main:2
+  mode: replace_subprovision
+  target_provision_id: diem:khoan:dieu:140152:main:5:3:k
+  extract_pattern: Sửa đổi điểm k khỏan 3 Điều 5 như sau:\s*["“](?P<body>k\).*?)["”];
+  extract_group: body
+  expected_output_markers:
+  - cấm rẽ trái
 effective_exceptions:
-  - exception_id: nd_168_point_m_delayed
-    coverage_id: nd_168_article_6_clause_3
-    point_id: "diem:khoan:dieu:173920:main:6:3:m"
-    hieu_luc_tu: "2026-01-01"
-    hieu_luc_den: null
-    temporal_status: verified
-    trigger_code: null
-    source_ids: [nd_168_2024]
-    precedence: point_over_owner
-  - exception_id: nd_168_point_b_external
-    coverage_id: nd_168_article_32_clause_1
-    point_id: "diem:khoan:dieu:173920:main:32:1:b"
-    hieu_luc_tu: null
-    hieu_luc_den: null
-    temporal_status: external_dependency
-    trigger_code: motorcycle_emissions_regulation_effective
-    source_ids: [nd_168_2024]
-    precedence: point_over_owner
-
+- exception_id: nd_168_point_m_delayed
+  coverage_id: nd_168_article_6_clause_3
+  point_id: diem:khoan:dieu:173920:main:6:3:m
+  hieu_luc_tu: '2026-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  trigger_code: null
+  source_ids:
+  - nd_168_2024
+  precedence: point_over_owner
+- exception_id: nd_168_point_b_external
+  coverage_id: nd_168_article_32_clause_1
+  point_id: diem:khoan:dieu:173920:main:32:1:b
+  hieu_luc_tu: null
+  hieu_luc_den: null
+  temporal_status: external_dependency
+  trigger_code: motorcycle_emissions_regulation_effective
+  source_ids:
+  - nd_168_2024
+  precedence: point_over_owner
 transitions:
-  - rule_id: land_254_clause_1_new_law
-    source_provision_id: "khoan:dieu:177815:main:254:1"
-    target_id: "dieu:177815:main:1"
-    boundary_from_owner_id: "dieu:32833:main:1"
-    boundary_to_owner_id: "dieu:177815:main:1"
-    condition_code: decision_before_no_approved_plan
-    required_facts: [decision_before_2024_08_01, approved_plan_before_2024_08_01]
-    effect: apply_new_law
-    effective_boundary: "2024-08-01"
-    source_ids: [land_2024, law_43_2024, land_vbhn_133]
-    condition:
-      kind: predicate
-      fact: approved_plan_before_2024_08_01
-      operator: bool_eq
-      value: false
-    selected_side: after
-    result_status: RESOLVED
-  - rule_id: land_254_clause_2_continue_old_plan
-    source_provision_id: "khoan:dieu:177815:main:254:2"
-    target_id: "dieu:32833:main:1"
-    boundary_from_owner_id: "dieu:32833:main:1"
-    boundary_to_owner_id: "dieu:177815:main:1"
-    condition_code: approved_plan_before_boundary
-    required_facts: [approved_plan_before_2024_08_01]
-    effect: continue_old_approved_plan
-    effective_boundary: "2024-08-01"
-    source_ids: [land_2024, law_43_2024, land_vbhn_133]
-    condition:
-      kind: predicate
-      fact: approved_plan_before_2024_08_01
+- rule_id: land_254_clause_1_new_law
+  source_provision_id: khoan:dieu:177815:main:254:1
+  target_id: dieu:177815:main:1
+  boundary_from_owner_id: dieu:32833:main:1
+  boundary_to_owner_id: dieu:177815:main:1
+  condition_code: decision_before_no_approved_plan
+  required_facts:
+  - decision_before_2024_08_01
+  - approved_plan_before_2024_08_01
+  effect: apply_new_law
+  effective_boundary: '2024-08-01'
+  source_ids:
+  - land_2024
+  - law_43_2024
+  - land_vbhn_133
+  condition:
+    kind: predicate
+    fact: approved_plan_before_2024_08_01
+    operator: bool_eq
+    value: false
+  selected_side: after
+  result_status: RESOLVED
+- rule_id: land_254_clause_2_continue_old_plan
+  source_provision_id: khoan:dieu:177815:main:254:2
+  target_id: dieu:32833:main:1
+  boundary_from_owner_id: dieu:32833:main:1
+  boundary_to_owner_id: dieu:177815:main:1
+  condition_code: approved_plan_before_boundary
+  required_facts:
+  - approved_plan_before_2024_08_01
+  effect: continue_old_approved_plan
+  effective_boundary: '2024-08-01'
+  source_ids:
+  - land_2024
+  - law_43_2024
+  - land_vbhn_133
+  condition:
+    kind: predicate
+    fact: approved_plan_before_2024_08_01
+    operator: bool_eq
+    value: true
+  selected_side: before
+  result_status: RESOLVED
+- rule_id: land_256_clause_2_default_old
+  source_provision_id: khoan:dieu:177815:main:256:2
+  target_id: dieu:32833:main:1
+  boundary_from_owner_id: dieu:32833:main:1
+  boundary_to_owner_id: dieu:177815:main:1
+  condition_code: pending_file_no_opt_in
+  required_facts:
+  - file_received_before_2024_08_01
+  - requests_new_law
+  effect: apply_old_law
+  effective_boundary: '2024-08-01'
+  source_ids:
+  - land_2024
+  - law_43_2024
+  - land_vbhn_133
+  condition:
+    kind: predicate
+    fact: requests_new_law
+    operator: bool_eq
+    value: false
+  selected_side: before
+  result_status: RESOLVED
+- rule_id: land_256_clause_2_opt_in_new
+  source_provision_id: khoan:dieu:177815:main:256:2
+  target_id: dieu:177815:main:1
+  boundary_from_owner_id: dieu:32833:main:1
+  boundary_to_owner_id: dieu:177815:main:1
+  condition_code: pending_file_with_opt_in
+  required_facts:
+  - file_received_before_2024_08_01
+  - requests_new_law
+  effect: apply_new_law
+  effective_boundary: '2024-08-01'
+  source_ids:
+  - land_2024
+  - law_43_2024
+  - land_vbhn_133
+  condition:
+    kind: predicate
+    fact: requests_new_law
+    operator: bool_eq
+    value: true
+  selected_side: after
+  result_status: RESOLVED
+- rule_id: nd_168_article_54_completed_conduct
+  source_provision_id: khoan:dieu:173920:main:54:1
+  target_id: khoan:dieu:140152:main:5:3
+  boundary_from_owner_id: khoan:dieu:140152:main:5:3
+  boundary_to_owner_id: khoan:dieu:173920:main:6:3
+  condition_code: completed_before_boundary
+  required_facts:
+  - conduct_completed
+  - conduct_end_date
+  - detection_date
+  effect: use_law_at_conduct_time
+  effective_boundary: '2025-01-01'
+  source_ids:
+  - nd_168_2024
+  condition:
+    kind: all
+    clauses:
+    - kind: predicate
+      fact: conduct_completed
       operator: bool_eq
       value: true
-    selected_side: before
-    result_status: RESOLVED
-  - rule_id: land_256_clause_2_default_old
-    source_provision_id: "khoan:dieu:177815:main:256:2"
-    target_id: "dieu:32833:main:1"
-    boundary_from_owner_id: "dieu:32833:main:1"
-    boundary_to_owner_id: "dieu:177815:main:1"
-    condition_code: pending_file_no_opt_in
-    required_facts: [file_received_before_2024_08_01, requests_new_law]
-    effect: apply_old_law
-    effective_boundary: "2024-08-01"
-    source_ids: [land_2024, law_43_2024, land_vbhn_133]
-    condition:
-      kind: predicate
-      fact: requests_new_law
+    - kind: predicate
+      fact: conduct_end_date
+      operator: date_lt_boundary
+  selected_side: before
+  result_status: RESOLVED
+- rule_id: nd_168_article_54_ongoing_conduct
+  source_provision_id: khoan:dieu:173920:main:54:2
+  target_id: khoan:dieu:173920:main:6:3
+  boundary_from_owner_id: khoan:dieu:140152:main:5:3
+  boundary_to_owner_id: khoan:dieu:173920:main:6:3
+  condition_code: ongoing_at_detection
+  required_facts:
+  - conduct_completed
+  - detection_date
+  effect: use_law_at_detection_time
+  effective_boundary: '2025-01-01'
+  source_ids:
+  - nd_168_2024
+  condition:
+    kind: all
+    clauses:
+    - kind: predicate
+      fact: conduct_completed
       operator: bool_eq
       value: false
-    selected_side: before
-    result_status: RESOLVED
-  - rule_id: land_256_clause_2_opt_in_new
-    source_provision_id: "khoan:dieu:177815:main:256:2"
-    target_id: "dieu:177815:main:1"
-    boundary_from_owner_id: "dieu:32833:main:1"
-    boundary_to_owner_id: "dieu:177815:main:1"
-    condition_code: pending_file_with_opt_in
-    required_facts: [file_received_before_2024_08_01, requests_new_law]
-    effect: apply_new_law
-    effective_boundary: "2024-08-01"
-    source_ids: [land_2024, law_43_2024, land_vbhn_133]
-    condition:
-      kind: predicate
-      fact: requests_new_law
-      operator: bool_eq
-      value: true
-    selected_side: after
-    result_status: RESOLVED
-  - rule_id: nd_168_article_54_completed_conduct
-    source_provision_id: "khoan:dieu:173920:main:54:1"
-    target_id: "khoan:dieu:140152:main:5:3"
-    boundary_from_owner_id: "khoan:dieu:140152:main:5:3"
-    boundary_to_owner_id: "khoan:dieu:173920:main:6:3"
-    condition_code: completed_before_boundary
-    required_facts: [conduct_completed, conduct_end_date, detection_date]
-    effect: use_law_at_conduct_time
-    effective_boundary: "2025-01-01"
-    source_ids: [nd_168_2024]
-    condition:
-      kind: all
-      clauses:
-        - kind: predicate
-          fact: conduct_completed
-          operator: bool_eq
-          value: true
-        - kind: predicate
-          fact: conduct_end_date
-          operator: date_lt_boundary
-    selected_side: before
-    result_status: RESOLVED
-  - rule_id: nd_168_article_54_ongoing_conduct
-    source_provision_id: "khoan:dieu:173920:main:54:2"
-    target_id: "khoan:dieu:173920:main:6:3"
-    boundary_from_owner_id: "khoan:dieu:140152:main:5:3"
-    boundary_to_owner_id: "khoan:dieu:173920:main:6:3"
-    condition_code: ongoing_at_detection
-    required_facts: [conduct_completed, detection_date]
-    effect: use_law_at_detection_time
-    effective_boundary: "2025-01-01"
-    source_ids: [nd_168_2024]
-    condition:
-      kind: all
-      clauses:
-        - kind: predicate
-          fact: conduct_completed
-          operator: bool_eq
-          value: false
-        - kind: predicate
-          fact: detection_date
-          operator: date_gte_boundary
-    selected_side: after
-    result_status: RESOLVED
-  - rule_id: nd_123_article_5_benefit_comparison
-    source_provision_id: "dieu:153339:main:5"
-    target_id: "khoan:dieu:140152:main:5:3"
-    boundary_from_owner_id: "khoan:dieu:140152:main:5:3"
-    boundary_to_owner_id: "khoan:dieu:140152:main:5:3"
-    condition_code: requires_benefit_comparison
-    required_facts: [conduct_date, benefit_comparison]
-    effect: requires_benefit_comparison
-    effective_boundary: "2022-01-01"
-    source_ids: [nd_123_2021]
-    condition:
-      kind: all
-      clauses:
-        - kind: predicate
-          fact: conduct_date
-          operator: exists
-        - kind: predicate
-          fact: benefit_comparison
-          operator: exists
-    selected_side: none
-    result_status: ABSTAIN_REQUIRES_BENEFIT_COMPARISON
-
+    - kind: predicate
+      fact: detection_date
+      operator: date_gte_boundary
+  selected_side: after
+  result_status: RESOLVED
+- rule_id: nd_123_article_5_benefit_comparison
+  source_provision_id: dieu:153339:main:5
+  target_id: khoan:dieu:140152:main:5:3
+  boundary_from_owner_id: khoan:dieu:140152:main:5:3
+  boundary_to_owner_id: khoan:dieu:140152:main:5:3
+  condition_code: requires_benefit_comparison
+  required_facts:
+  - conduct_date
+  - benefit_comparison
+  effect: requires_benefit_comparison
+  effective_boundary: '2022-01-01'
+  source_ids:
+  - nd_123_2021
+  condition:
+    kind: all
+    clauses:
+    - kind: predicate
+      fact: conduct_date
+      operator: exists
+    - kind: predicate
+      fact: benefit_comparison
+      operator: exists
+  selected_side: none
+  result_status: ABSTAIN_REQUIRES_BENEFIT_COMPARISON
 conflicts:
-  - conflict_id: land_2013_metadata_expiry
-    topic: "Land Law 2013 end date"
-    lower_authority_signal: "historical metadata may display 2025-01-01"
-    resolution: "2024-08-01"
-    resolution_basis: [law_43_2024, land_vbhn_133]
-    status: resolved_primary_over_metadata
-  - conflict_id: nd_100_history_incomplete
-    topic: "NĐ 100 amendment history"
-    lower_authority_signal: "metadata history does not fully expose NĐ 168 Article 52"
-    resolution: "apply NĐ 123 state before NĐ 168 boundary"
-    resolution_basis: [nd_123_2021, nd_168_2024]
-    status: resolved_primary_over_metadata
+- conflict_id: land_2013_metadata_expiry
+  topic: Land Law 2013 end date
+  lower_authority_signal: historical metadata may display 2025-01-01
+  resolution: '2024-08-01'
+  resolution_basis:
+  - law_43_2024
+  - land_vbhn_133
+  status: resolved_primary_over_metadata
+- conflict_id: nd_100_history_incomplete
+  topic: NĐ 100 amendment history
+  lower_authority_signal: metadata history does not fully expose NĐ 168 Article 52
+  resolution: apply NĐ 123 state before NĐ 168 boundary
+  resolution_basis:
+  - nd_123_2021
+  - nd_168_2024
+  status: resolved_primary_over_metadata
