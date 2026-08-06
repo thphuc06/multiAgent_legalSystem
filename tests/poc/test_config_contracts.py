@@ -32,8 +32,8 @@ def test_committed_configs_validate_and_lock_expected_sources() -> None:
         "dat_dai",
     }
     assert filters.rule_version == "2026-07-27.4"
-    assert len(core.documents) == 150
-    assert hierarchy.expected_document_count == 151
+    assert len(core.documents) == 14
+    assert hierarchy.expected_document_count == 152
     assert hierarchy.rule_version == "2026-07-27.1"
     assert set(relations.relation_types) == {
         "SUA_DOI",
@@ -43,7 +43,7 @@ def test_committed_configs_validate_and_lock_expected_sources() -> None:
         "DAN_CHIEU",
         "DINH_NGHIA",
     }
-    assert relations.expected_document_count == 151
+    assert relations.expected_document_count == 152
     assert aliases.aliases["Luật Đất đai"] == ["32833", "177815"]
     assert Path(source.sources["vbpl"].local_subdir).parts[0] == "vbpl-vn"
 

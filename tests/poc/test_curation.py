@@ -233,6 +233,38 @@ def test_balanced_selection_is_stable_and_keeps_core() -> None:
     )
 
 
+def test_balanced_selection_must_keep_survives_low_rank_and_new_core() -> None:
+    candidates = []
+    for domain in ("lao_dong", "giao_thong", "dat_dai"):
+        for index in range(5):
+            row = _record(f"{domain}-{index}", title=domain)
+            row["domain_labels"] = [domain]
+            row["selection_layers"] = ["layer1"]
+            row["selection_rules"] = [f"layer1:{domain}"]
+            row["is_core"] = False
+            candidates.append(row)
+    # A low-ranked, non-core document that a prior run approved.
+    kept = _record("lao_dong-low-rank", title="lao_dong")
+    kept["domain_labels"] = ["lao_dong"]
+    kept["selection_layers"] = ["layer1"]
+    kept["selection_rules"] = ["layer1:lao_dong"]
+    kept["is_core"] = False
+    candidates.append(kept)
+
+    without_keep = select_balanced(candidates, per_domain=1, seed=7, minimum=3, maximum=3)
+    assert "lao_dong-low-rank" not in {row["doc_name"] for row in without_keep}
+
+    with_keep = select_balanced(
+        candidates,
+        per_domain=1,
+        seed=7,
+        minimum=3,
+        maximum=3,
+        must_keep=frozenset({"lao_dong-low-rank"}),
+    )
+    assert "lao_dong-low-rank" in {row["doc_name"] for row in with_keep}
+
+
 def test_audit_sample_is_stable_and_has_review_contract() -> None:
     config = load_filter_config()
     config.review.audit_probability = 3

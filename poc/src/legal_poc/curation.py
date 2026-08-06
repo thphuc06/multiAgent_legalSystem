@@ -115,12 +115,21 @@ def curate_corpus(
         minimum=30,
         maximum=45,
     )
+    previously_approved_path = REPORT_DIR / "final_corpus_review.csv"
+    previously_approved: frozenset[str] = frozenset()
+    if previously_approved_path.exists():
+        previously_approved = frozenset(
+            row["doc_name"]
+            for row in read_csv(previously_approved_path)
+            if row.get("review_status") == "approved"
+        )
     final_proposal = select_balanced(
         candidates,
         per_domain=filter_config.review.final_per_domain,
         seed=filter_config.seed,
         minimum=filter_config.review.final_min_documents,
         maximum=filter_config.review.final_max_documents,
+        must_keep=previously_approved,
     )
     thin_ids = {row["doc_name"] for row in thin}
     final_ids = {row["doc_name"] for row in final_proposal}
@@ -592,9 +601,21 @@ def select_balanced(
     seed: int,
     minimum: int,
     maximum: int,
+    must_keep: frozenset[str] = frozenset(),
 ) -> list[dict[str, Any]]:
+    """Rank-select candidates, always including core docs plus `must_keep`.
+
+    `must_keep` guarantees a previously-approved document stays proposed
+    even if newly-added core documents would otherwise push it past the
+    per-domain ranking cutoff. Unlike `is_core`, membership here does not
+    change what counts as a curated core anchor for downstream checks
+    (core-document-count validation, gold-manifest core resolution, etc.).
+    """
+
     selected: dict[str, dict[str, Any]] = {
-        row["doc_name"]: row for row in candidates if row["is_core"]
+        row["doc_name"]: row
+        for row in candidates
+        if row["is_core"] or row["doc_name"] in must_keep
     }
     domains = _domain_ids()
     cursors = {domain: 0 for domain in domains}

@@ -116,7 +116,7 @@ global_exclusion_title_patterns:
   - "\\bquản lý gỗ quý\\b"
 review:
   thin_per_domain: 15
-  final_per_domain: 60
+  final_per_domain: 50
   final_min_documents: 100
   final_max_documents: 160
   audit_selected: 300
