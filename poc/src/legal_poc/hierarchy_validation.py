@@ -586,17 +586,19 @@ def _threshold_errors(
 def _core_document_errors(nodes: list[dict[str, Any]]) -> list[str]:
     report_path = REPORT_DIR / "curation_report.json"
     if not report_path.exists():
-        return ["Phase 0 curation_report.json is missing; cannot verify 8 core documents"]
+        return ["Phase 0 curation_report.json is missing; cannot verify core documents"]
     report = load_json(report_path)
     documents = report.get("core_resolution", {}).get("documents", [])
-    core_ids = {
-        str(document.get("resolved_doc_name")) for document in documents if document.get("required")
-    }
+    required_documents = [document for document in documents if document.get("required")]
+    core_ids = {str(document.get("resolved_doc_name")) for document in required_documents}
     parsed_core = {
         str(node["doc_name"]) for node in nodes if node["node_type"] == "Dieu"
     } & core_ids
-    if len(core_ids) != 8:
-        return [f"Phase 0 core manifest resolves {len(core_ids)} documents instead of 8"]
+    if len(core_ids) != len(required_documents):
+        return [
+            f"Phase 0 core manifest resolves {len(core_ids)} documents "
+            f"instead of {len(required_documents)} required core_documents.yaml entries"
+        ]
     missing = sorted(core_ids - parsed_core)
     return [f"core documents without parsed Articles: {missing}"] if missing else []
 

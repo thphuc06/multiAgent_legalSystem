@@ -1615,7 +1615,10 @@ def _write_phase0_report(report: dict[str, Any]) -> None:
         thin_metrics = report["thin_review_metrics"]
         lines.extend(
             [
-                "- PASS: pinned source, schema/fingerprint and all core documents.",
+                (
+                    "- PASS: pinned source, schema/fingerprint and all "
+                    f"{len(report['core_resolution']['documents'])} core documents."
+                ),
                 (
                     "- COMPLETE: thin review "
                     f"({thin_metrics['status_counts']['approved']} approved, "
@@ -1628,7 +1631,10 @@ def _write_phase0_report(report: dict[str, Any]) -> None:
     elif report["stage"] == "thin":
         lines.extend(
             [
-                "- PASS: pinned source, schema/fingerprint and all core documents.",
+                (
+                    "- PASS: pinned source, schema/fingerprint and all "
+                    f"{len(report['core_resolution']['documents'])} core documents."
+                ),
                 "- WAITING: user labels the thin slice; rules may then be revised.",
                 "- BLOCKED BY DESIGN: audit metrics and corpus materialization.",
             ]
@@ -1640,7 +1646,8 @@ def _write_phase0_report(report: dict[str, Any]) -> None:
             lines.extend(
                 [
                     "- PASS: pinned local sources, schema/fingerprint, and "
-                    "8/8 core documents.",
+                    f"{len(report['core_resolution']['documents'])}/"
+                    f"{len(report['core_resolution']['documents'])} core documents.",
                     (
                         f"- PASS: `{materialization['document_count']}` approved "
                         "documents materialized "
