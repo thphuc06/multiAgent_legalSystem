@@ -157,27 +157,12 @@
       "split": "dev"
     },
     {
-      "doc_name": "37502",
-      "domain": "lao_dong",
-      "split": "dev"
-    },
-    {
-      "doc_name": "43808",
-      "domain": "lao_dong",
-      "split": "dev"
-    },
-    {
-      "doc_name": "75517",
-      "domain": "lao_dong",
-      "split": "dev"
-    },
-    {
       "doc_name": "78039",
       "domain": "lao_dong",
       "split": "dev"
     },
     {
-      "doc_name": "94000",
+      "doc_name": "141147",
       "domain": "lao_dong",
       "split": "dev"
     },
@@ -187,17 +172,37 @@
       "split": "dev"
     },
     {
+      "doc_name": "152734",
+      "domain": "lao_dong",
+      "split": "dev"
+    },
+    {
       "doc_name": "153913",
       "domain": "lao_dong",
       "split": "dev"
     },
     {
-      "doc_name": "173103",
+      "doc_name": "154245",
+      "domain": "lao_dong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "175027",
+      "domain": "lao_dong",
+      "split": "dev"
+    },
+    {
+      "doc_name": "179273",
       "domain": "lao_dong",
       "split": "dev"
     },
     {
       "doc_name": "82244",
+      "domain": "lao_dong",
+      "split": "test"
+    },
+    {
+      "doc_name": "139094",
       "domain": "lao_dong",
       "split": "test"
     },
@@ -212,32 +217,27 @@
       "split": "test"
     },
     {
+      "doc_name": "173103",
+      "domain": "lao_dong",
+      "split": "test"
+    },
+    {
       "doc_name": "173110",
-      "domain": "lao_dong",
-      "split": "test"
-    },
-    {
-      "doc_name": "173642",
-      "domain": "lao_dong",
-      "split": "test"
-    },
-    {
-      "doc_name": "173647",
       "domain": "lao_dong",
       "split": "test"
     }
   ],
   "documents_per_domain": 15,
-  "documents_sha256": "3f9ea9c78cff629aec70f74396865f5f74e2d069f841a1fb8468bc0eff46a6e9",
+  "documents_sha256": "95aabf6448b0e8445292d12e5efb12ea9bfd49e6681db853c67ab369fc5f53ef",
   "evaluation_scope": "Codex-assisted regression/integrity; not independent legal accuracy",
-  "gold_frozen_at": "2026-08-06T13:35:50+00:00",
-  "gold_record_count": 3036,
-  "gold_sha256": "f23c82046569f11739a87bd81bef2e6cf9c5c0b1ff5c45c437961c7820750b0f",
+  "gold_frozen_at": "2026-08-06T16:27:34+00:00",
+  "gold_record_count": 3398,
+  "gold_sha256": "651b15f44faf071e684497c50bc8671c5a69413c9713b446ba7d6d1f7290415f",
   "independent_accuracy_evaluation": false,
   "independent_legal_signoff": false,
   "maximum_claim": "TECHNICAL_PASS",
-  "relation_run_hash": "377a6f9ddaa2baa792a006aea3b1491d8e72215b840d366f7810cebc4ecd75a8",
-  "rule_version_at_freeze": "2026-07-27.1",
+  "relation_run_hash": "7598b24d0e7d6d0c2d4a0f84944a0cea165108cb0e1d5e8bc5ca0d346402dd61",
+  "rule_version_at_freeze": "2026-07-27.2",
   "schema_version": "1.0",
   "sealed_test_independence": false,
   "seed": 20260727,

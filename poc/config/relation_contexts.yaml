@@ -586,3 +586,90 @@ exclusions:
       het hieu luc tu ngu canh khong lien quan gan do (vd thay the
       trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
       thoi hieu ky luat...).
+# 5 more edges found after adding 6 documents to the corpus (session
+# 2026-08-06 corpus expansion). Same two false-positive classes as
+# above: BAI_BO from 175027 misresolves a parenthetical description
+# ("Bo luat 45/2019/QH14" named as one of several laws that had
+# PREVIOUSLY amended the OLD 58/2014/QH13 BHXH law) as a toan_van
+# repeal target of 139264 itself - the real repeal target is
+# 58/2014/QH13 (outside corpus), not 139264. SUA_DOI x4 from 152734
+# (Nghi dinh 135/2020, retirement age) cite a historical fact ("Dieu 54
+# cua Luat BHXH duoc sua doi tai Dieu 219 khoan 1 diem a cua Bo luat Lao
+# dong") to compute an age threshold - a citation, not 152734 amending
+# the Labor Code; also legally impossible per the doc_type=nghi_dinh
+# hierarchy argument used for the first 27 exclusions.
+  - type: BAI_BO
+    from_id: "van_ban:175027"
+    to_id: "van_ban:139264"
+    source_doc_id: "van_ban:175027"
+    pham_vi: toan_van
+    source_provision_ids: ["khoan:dieu:175027:main:140:2"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Da doc raw_text khoan:dieu:175027:main:140:2 (Luat Bao hiem xa hoi
+      2024, dieu khoan bai bo). Cau that: "Luat Bao hiem xa hoi so
+      58/2014/QH13 da duoc sua doi, bo sung mot so dieu theo Luat so
+      84/2015/QH13, Luat so 35/2018/QH14, Bo luat so 45/2019/QH14 (sau
+      day goi chung la Luat so 58/2014/QH13)... het hieu luc thi hanh ke
+      tu ngay Luat nay co hieu luc thi hanh." Target that su bai bo la
+      Luat BHXH 2014 (58/2014/QH13, ngoai corpus), khong phai 139264;
+      "Bo luat so 45/2019/QH14" chi la 1 trong nhieu luat duoc liet ke
+      trong ngoac mo ta lich su sua doi cua 58/2014/QH13, khong phai doi
+      tuong bi bai bo. Cung loai loi voi 27 exclusion truoc: mention
+      trong ngoac mo ta bi resolver nham thanh target.
+  - type: SUA_DOI
+    from_id: "van_ban:152734"
+    to_id: "diem:khoan:dieu:139264:main:219:1:a"
+    source_doc_id: "van_ban:152734"
+    pham_vi: diem
+    source_provision_ids: ["diem:khoan:dieu:152734:main:7:3:a"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      152734 la doc_type=nghi_dinh (NĐ 135/2020, tuoi nghi huu); 139264
+      la doc_type=bo_luat - nghi dinh khong the sua bo luat. Da doc
+      raw_text: "...lay moc tuoi theo diem a khoan 1 Dieu 54 cua Luat
+      Bao hiem xa hoi duoc sua doi, bo sung tai diem a khoan 1 Dieu 219
+      cua Bo luat Lao dong va Dieu 4 cua Nghi dinh nay." Day la trich
+      dan 1 su that lich su (Dieu 219 BLLD 2019 tung sua Dieu 54 Luat
+      BHXH khi ban hanh), khong phai 152734 dang tu sua BLLD.
+  - type: SUA_DOI
+    from_id: "van_ban:152734"
+    to_id: "dieu:139264:main:4"
+    source_doc_id: "van_ban:152734"
+    pham_vi: dieu
+    source_provision_ids: ["diem:khoan:dieu:152734:main:7:3:a"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Cung cum context voi diem:khoan:dieu:139264:main:219:1:a o tren
+      (cung source_provision, cung doan van "duoc sua doi, bo sung tai
+      diem a khoan 1 Dieu 219 cua Bo luat Lao dong va Dieu 4 cua Nghi
+      dinh nay") - "Dieu 4" o day la tu-tham-chieu Dieu 4 CUA CHINH
+      152734 ("Nghi dinh nay"), khong phai Dieu 4 Bo luat Lao dong; loi
+      resolver gan nham vao 139264. Nghi dinh khong sua duoc bo luat.
+  - type: SUA_DOI
+    from_id: "van_ban:152734"
+    to_id: "dieu:139264:main:5"
+    source_doc_id: "van_ban:152734"
+    pham_vi: dieu
+    source_provision_ids: ["diem:khoan:dieu:152734:main:7:3:b"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Cung loai loi voi dieu:139264:main:4 o tren - "Dieu 5" trong
+      diem:khoan:dieu:152734:main:7:3:b la tu-tham-chieu Dieu 5 cua
+      chinh 152734 ("Nghi dinh nay"), bi resolver gan nham vao 139264.
+      Nghi dinh khong sua duoc bo luat.
+  - type: SUA_DOI
+    from_id: "van_ban:152734"
+    to_id: "khoan:dieu:139264:main:56:3"
+    source_doc_id: "van_ban:152734"
+    pham_vi: khoan
+    source_provision_ids: ["khoan:dieu:152734:main:7:3"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Da doc raw_text khoan:dieu:152734:main:7:3: "Moc tuoi de tinh so
+      nam nghi huu truoc tuoi lam co so tinh giam ty le huong luong huu
+      quy dinh tai khoan 3 Dieu 56 cua Luat Bao hiem xa hoi duoc xac
+      dinh nhu sau..." - day la trich dan Dieu 56 CUA LUAT BAO HIEM XA
+      HOI (khong phai Bo luat Lao dong), resolver nham thanh
+      khoan:dieu:139264:main:56:3. Nghi dinh khong sua duoc bo luat du
+      target dung hay sai.
