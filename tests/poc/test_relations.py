@@ -490,7 +490,7 @@ def test_relation_exclusion_drops_edge_and_marks_candidate() -> None:
         reviewer="test",
         evidence="unit test fixture",
     )
-    kept = _apply_relation_exclusions([edge, other_edge], [exclusion], [candidate])
+    kept = _apply_relation_exclusions([edge, other_edge], [exclusion], [candidate], {"1"})
     assert kept == [other_edge]
     assert candidate["review_status"] == "rejected"
     assert candidate["promotion_status"] == "context_excluded"
@@ -507,7 +507,21 @@ def test_stale_relation_exclusion_hard_fails() -> None:
         evidence="unit test fixture",
     )
     with pytest.raises(RelationBuildError, match="stale"):
-        _apply_relation_exclusions([], [stale], [])
+        _apply_relation_exclusions([], [stale], [], {"1"})
+
+
+def test_relation_exclusion_outside_corpus_is_skipped_not_stale() -> None:
+    exclusion = RelationExclusion(
+        type="BAI_BO",
+        from_id="van_ban:1",
+        to_id="van_ban:2",
+        source_doc_id="van_ban:1",
+        pham_vi="toan_van",
+        reviewer="test",
+        evidence="unit test fixture",
+    )
+    kept = _apply_relation_exclusions([], [exclusion], [], set())
+    assert kept == []
 
 
 def test_endpoint_matrix_rejects_partial_replacement_target() -> None:

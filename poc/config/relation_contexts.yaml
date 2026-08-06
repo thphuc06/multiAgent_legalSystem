@@ -86,3 +86,503 @@ exclusions:
       dùng cơ chế exclusion cấp edge-key này thay vì sửa classify_relation
       (đổi context/sentence-splitting sẽ có blast radius rất rộng trên toàn
       corpus, cần re-verify lại toàn bộ gold Phase 2).
+
+# 27 more edges: every SUA_DOI/BAI_BO/THAY_THE candidate from a
+# nghi_dinh/thong_tu source (152668, 153913, 169619, 19840, 9604) into
+# van_ban:139264 (doc_type=bo_luat, Phase 0 metadata.jsonl). Legally a
+# subordinate instrument cannot amend/repeal a Bo luat (only a Luat or
+# a Quoc hoi Nghi quyet can) — a structural check confirmed via
+# data/raw/poc/metadata.jsonl doc_type, corroborated by reading every
+# candidate's raw context in build/poc/relations/relation_candidates.jsonl
+# (amendment_keyword/repeal_keyword matched an unrelated nearby phrase,
+# e.g. thay the trong tai vien / xu phat hanh chinh section headers, not
+# a real self-amendment of the cited BLLD article). Scoped to 139264
+# only for now — the same doc_type-hierarchy issue exists corpus-wide
+# (29 edges total, also touching 32833/177815) but a general endpoint
+# rule change is deferred pending full Phase 2 gold re-validation.
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "diem:khoan:dieu:139264:main:185:2:a"
+    source_doc_id: "van_ban:152668"
+    pham_vi: diem
+    source_provision_ids: ["khoan:dieu:152668:main:99:4"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "diem:khoan:dieu:139264:main:185:2:b"
+    source_doc_id: "van_ban:152668"
+    pham_vi: diem
+    source_provision_ids: ["khoan:dieu:152668:main:99:4"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "diem:khoan:dieu:139264:main:185:2:c"
+    source_doc_id: "van_ban:152668"
+    pham_vi: diem
+    source_provision_ids: ["khoan:dieu:152668:main:99:4"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "dieu:139264:main:46"
+    source_doc_id: "van_ban:152668"
+    pham_vi: dieu
+    source_provision_ids: ["diem:khoan:dieu:152668:main:89:1:e"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "dieu:139264:main:85"
+    source_doc_id: "van_ban:152668"
+    pham_vi: dieu
+    source_provision_ids: ["diem:khoan:dieu:152668:main:69:2:d"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "dieu:139264:main:93"
+    source_doc_id: "van_ban:152668"
+    pham_vi: dieu
+    source_provision_ids: ["khoan:dieu:152668:main:89:2"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "dieu:139264:main:98"
+    source_doc_id: "van_ban:152668"
+    pham_vi: dieu
+    source_provision_ids: ["khoan:dieu:152668:main:99:4"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "khoan:dieu:139264:main:136:2"
+    source_doc_id: "van_ban:152668"
+    pham_vi: khoan
+    source_provision_ids: ["khoan:dieu:152668:main:38:4"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "khoan:dieu:139264:main:18:3"
+    source_doc_id: "van_ban:152668"
+    pham_vi: khoan
+    source_provision_ids: ["diem:khoan:dieu:152668:main:69:2:i"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "khoan:dieu:139264:main:29:1"
+    source_doc_id: "van_ban:152668"
+    pham_vi: khoan
+    source_provision_ids: ["diem:khoan:dieu:152668:main:69:2:e"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "khoan:dieu:139264:main:34:7"
+    source_doc_id: "van_ban:152668"
+    pham_vi: khoan
+    source_provision_ids: ["diem:khoan:dieu:152668:main:89:1:e"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "khoan:dieu:139264:main:51:1"
+    source_doc_id: "van_ban:152668"
+    pham_vi: khoan
+    source_provision_ids: ["dieu:152668:main:9"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "khoan:dieu:139264:main:63:2"
+    source_doc_id: "van_ban:152668"
+    pham_vi: khoan
+    source_provision_ids: ["khoan:dieu:152668:main:38:4"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:152668"
+    to_id: "khoan:dieu:139264:main:90:2"
+    source_doc_id: "van_ban:152668"
+    pham_vi: khoan
+    source_provision_ids: ["khoan:dieu:152668:main:89:2"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      152668 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: BAI_BO
+    from_id: "van_ban:153913"
+    to_id: "khoan:dieu:139264:main:125:2"
+    source_doc_id: "van_ban:153913"
+    pham_vi: khoan
+    source_provision_ids: ["diem:khoan:dieu:153913:main:19:3:đ"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      153913 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:153913"
+    to_id: "khoan:dieu:139264:main:34:4"
+    source_doc_id: "van_ban:153913"
+    pham_vi: khoan
+    source_provision_ids: ["khoan:dieu:153913:main:12:1"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      153913 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:153913"
+    to_id: "khoan:dieu:139264:main:34:5"
+    source_doc_id: "van_ban:153913"
+    pham_vi: khoan
+    source_provision_ids: ["khoan:dieu:153913:main:12:1"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      153913 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:153913"
+    to_id: "khoan:dieu:139264:main:34:6"
+    source_doc_id: "van_ban:153913"
+    pham_vi: khoan
+    source_provision_ids: ["khoan:dieu:153913:main:12:1"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      153913 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:153913"
+    to_id: "khoan:dieu:139264:main:34:7"
+    source_doc_id: "van_ban:153913"
+    pham_vi: khoan
+    source_provision_ids: ["khoan:dieu:153913:main:12:1"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      153913 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:153913"
+    to_id: "khoan:dieu:139264:main:34:8"
+    source_doc_id: "van_ban:153913"
+    pham_vi: khoan
+    source_provision_ids: ["khoan:dieu:153913:main:12:1"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      153913 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:169619"
+    to_id: "dieu:139264:main:21"
+    source_doc_id: "van_ban:169619"
+    pham_vi: dieu
+    source_provision_ids: ["khoan:dieu:169619:main:7:3"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      169619 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:169619"
+    to_id: "dieu:139264:main:4"
+    source_doc_id: "van_ban:169619"
+    pham_vi: dieu
+    source_provision_ids: ["khoan:dieu:169619:main:7:3"]
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      169619 la doc_type=nghi_dinh (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:19840"
+    to_id: "dieu:139264:main:115"
+    source_doc_id: "van_ban:19840"
+    pham_vi: dieu
+    source_provision_ids: []
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      19840 la doc_type=thong_tu (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:19840"
+    to_id: "dieu:139264:main:122"
+    source_doc_id: "van_ban:19840"
+    pham_vi: dieu
+    source_provision_ids: []
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      19840 la doc_type=thong_tu (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:19840"
+    to_id: "dieu:139264:main:127"
+    source_doc_id: "van_ban:19840"
+    pham_vi: dieu
+    source_provision_ids: []
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      19840 la doc_type=thong_tu (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:9604"
+    to_id: "dieu:139264:main:74"
+    source_doc_id: "van_ban:9604"
+    pham_vi: dieu
+    source_provision_ids: []
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      9604 la doc_type=thong_tu (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).
+  - type: SUA_DOI
+    from_id: "van_ban:9604"
+    to_id: "khoan:dieu:139264:main:9:1"
+    source_doc_id: "van_ban:9604"
+    pham_vi: khoan
+    source_provision_ids: []
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Nghi dinh/Thong tu khong the sua doi/bai bo Bo luat Lao dong ve mat
+      phap ly (chi Luat/Nghi quyet Quoc hoi moi sua duoc Luat/Bo luat).
+      9604 la doc_type=thong_tu (Phase 0 metadata.jsonl); 139264 la
+      doc_type=bo_luat. Da doc raw_text/context that cua candidate lien
+      quan (xem WP0 research 2026-08-06) va xac nhan day la trich dan/
+      tham chieu Dieu luat, khong phai tuyen bo sua doi chu dong;
+      amendment_keyword/repeal_keyword khop nham cum bo sung/sua doi/
+      het hieu luc tu ngu canh khong lien quan gan do (vd thay the
+      trong tai vien, tieu de muc xu phat hanh chinh, dieu kien ngoai le
+      thoi hieu ky luat...).

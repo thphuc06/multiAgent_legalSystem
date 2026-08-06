@@ -260,7 +260,9 @@ def build_relations(
         indexes,
     )
     merged_edges = _merge_semantic_edges(baseline.edges)
-    merged_edges = _apply_relation_exclusions(merged_edges, contexts.exclusions, baseline.candidates)
+    merged_edges = _apply_relation_exclusions(
+        merged_edges, contexts.exclusions, baseline.candidates, selected_ids
+    )
     concepts = _prune_and_merge_concepts(baseline.concepts, merged_edges)
     review_rows = _decorate_review_rows(review_rows, decisions)
     outputs = _write_relation_outputs(
@@ -2042,19 +2044,28 @@ def _apply_relation_exclusions(
     edges: list[dict[str, Any]],
     exclusions: Sequence[RelationExclusion],
     candidates: list[dict[str, Any]],
+    selected_doc_names: set[str],
 ) -> list[dict[str, Any]]:
     """Drop merged edges that a reviewed RelationExclusion identifies as wrong.
 
     Each exclusion targets exactly one merged-edge key (see
     RelationExclusion in models.py). A key that matches zero edges means the
     exclusion is stale (the underlying candidates no longer produce that
-    edge) and the build fails loudly instead of silently no-op'ing.
+    edge) and the build fails loudly instead of silently no-op'ing — unless
+    the exclusion's source document is outside this build's corpus (e.g. the
+    smaller audit-stage gold sample), in which case it cannot possibly match
+    and is skipped rather than treated as stale.
     """
 
     if not exclusions:
         return edges
+    applicable = [
+        row
+        for row in exclusions
+        if row.source_doc_id.removeprefix("van_ban:") in selected_doc_names
+    ]
     excluded_keys = {
-        (row.type, row.from_id, row.to_id, row.source_doc_id, row.pham_vi) for row in exclusions
+        (row.type, row.from_id, row.to_id, row.source_doc_id, row.pham_vi) for row in applicable
     }
     matched_keys: set[tuple[str, str, str, str, str]] = set()
     kept: list[dict[str, Any]] = []
