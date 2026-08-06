@@ -8,10 +8,11 @@ import yaml
 from legal_poc.environment import load_relation_config
 from legal_poc.errors import RelationBuildError
 from legal_poc.hierarchy import SentenceSpan
-from legal_poc.models import RelationAliases, RelationContexts
+from legal_poc.models import RelationAliases, RelationContexts, RelationExclusion
 from legal_poc.relation_validation import _evidence_errors, _expected_edge_id
 from legal_poc.relations import (
     ReferenceMention,
+    _apply_relation_exclusions,
     _candidate_endpoint_error,
     _edge_from_candidate,
     _load_review_decisions,
@@ -457,6 +458,56 @@ def test_edge_identity_ignores_temporal_fields_and_deduplicates_evidence() -> No
     assert len(merged) == 1
     assert len(merged[0]["evidence_spans"]) == 1
     assert _expected_edge_id(first) == first["id"]
+
+
+def test_relation_exclusion_drops_edge_and_marks_candidate() -> None:
+    edge = {
+        "id": "relation:bai_bo:fake",
+        "type": "BAI_BO",
+        "from_id": "van_ban:1",
+        "to_id": "van_ban:2",
+        "source_doc_id": "van_ban:1",
+        "pham_vi": "toan_van",
+        "evidence_spans": [],
+    }
+    other_edge = {**edge, "id": "relation:bai_bo:other", "to_id": "van_ban:3"}
+    candidate = {
+        "candidate_id": "candidate:fake",
+        "proposed_type": "BAI_BO",
+        "from_id": "van_ban:1",
+        "to_id": "van_ban:2",
+        "source_doc_id": "van_ban:1",
+        "pham_vi": "toan_van",
+        "review_status": "auto_accepted",
+        "promotion_status": "auto_accepted",
+    }
+    exclusion = RelationExclusion(
+        type="BAI_BO",
+        from_id="van_ban:1",
+        to_id="van_ban:2",
+        source_doc_id="van_ban:1",
+        pham_vi="toan_van",
+        reviewer="test",
+        evidence="unit test fixture",
+    )
+    kept = _apply_relation_exclusions([edge, other_edge], [exclusion], [candidate])
+    assert kept == [other_edge]
+    assert candidate["review_status"] == "rejected"
+    assert candidate["promotion_status"] == "context_excluded"
+
+
+def test_stale_relation_exclusion_hard_fails() -> None:
+    stale = RelationExclusion(
+        type="BAI_BO",
+        from_id="van_ban:1",
+        to_id="van_ban:2",
+        source_doc_id="van_ban:1",
+        pham_vi="toan_van",
+        reviewer="test",
+        evidence="unit test fixture",
+    )
+    with pytest.raises(RelationBuildError, match="stale"):
+        _apply_relation_exclusions([], [stale], [])
 
 
 def test_endpoint_matrix_rejects_partial_replacement_target() -> None:

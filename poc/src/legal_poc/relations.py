@@ -6,7 +6,7 @@ import hashlib
 import json
 import re
 from collections import defaultdict
-from collections.abc import Iterable
+from collections.abc import Iterable, Sequence
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Literal
@@ -42,6 +42,7 @@ from legal_poc.models import (
     RelationAliases,
     RelationConfig,
     RelationContexts,
+    RelationExclusion,
     RelationType,
     SourceConfig,
 )
@@ -259,6 +260,7 @@ def build_relations(
         indexes,
     )
     merged_edges = _merge_semantic_edges(baseline.edges)
+    merged_edges = _apply_relation_exclusions(merged_edges, contexts.exclusions, baseline.candidates)
     concepts = _prune_and_merge_concepts(baseline.concepts, merged_edges)
     review_rows = _decorate_review_rows(review_rows, decisions)
     outputs = _write_relation_outputs(
@@ -2014,6 +2016,66 @@ def _merge_semantic_edges(edges: list[dict[str, Any]]) -> list[dict[str, Any]]:
             key=lambda row: (row["source_doc_id"], row["start"], row["end"]),
         )
     return sorted(merged.values(), key=_edge_sort_key)
+
+
+def _edge_exclusion_key(edge: dict[str, Any]) -> tuple[str, str, str, str, str]:
+    return (
+        str(edge["type"]),
+        str(edge["from_id"]),
+        str(edge["to_id"]),
+        str(edge["source_doc_id"]),
+        str(edge["pham_vi"]),
+    )
+
+
+def _candidate_exclusion_key(candidate: dict[str, Any]) -> tuple[str, str, str, str, str]:
+    return (
+        str(candidate["proposed_type"]),
+        str(candidate["from_id"]),
+        str(candidate["to_id"]),
+        str(candidate["source_doc_id"]),
+        str(candidate["pham_vi"]),
+    )
+
+
+def _apply_relation_exclusions(
+    edges: list[dict[str, Any]],
+    exclusions: Sequence[RelationExclusion],
+    candidates: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Drop merged edges that a reviewed RelationExclusion identifies as wrong.
+
+    Each exclusion targets exactly one merged-edge key (see
+    RelationExclusion in models.py). A key that matches zero edges means the
+    exclusion is stale (the underlying candidates no longer produce that
+    edge) and the build fails loudly instead of silently no-op'ing.
+    """
+
+    if not exclusions:
+        return edges
+    excluded_keys = {
+        (row.type, row.from_id, row.to_id, row.source_doc_id, row.pham_vi) for row in exclusions
+    }
+    matched_keys: set[tuple[str, str, str, str, str]] = set()
+    kept: list[dict[str, Any]] = []
+    for edge in edges:
+        key = _edge_exclusion_key(edge)
+        if key in excluded_keys:
+            matched_keys.add(key)
+            continue
+        kept.append(edge)
+    stale = excluded_keys - matched_keys
+    if stale:
+        raise RelationBuildError(
+            f"Relation exclusion(s) no longer match any merged edge (stale): {sorted(stale)}"
+        )
+    for candidate in candidates:
+        if candidate["proposed_type"] not in LOCKED_RELATIONS:
+            continue
+        if _candidate_exclusion_key(candidate) in matched_keys:
+            candidate["review_status"] = "rejected"
+            candidate["promotion_status"] = "context_excluded"
+    return kept
 
 
 def _prune_and_merge_concepts(

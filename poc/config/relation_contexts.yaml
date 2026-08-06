@@ -1,5 +1,5 @@
 schema_version: "1.0"
-rule_version: "2026-07-27.1"
+rule_version: "2026-08-06.1"
 legacy_audit_expected_count: 314
 
 # Governing targets are scoped to one top-level article. They never leak into
@@ -44,3 +44,45 @@ contexts:
 
 # No implicit self-amendment is approved in the Phase 3 remediation.
 self_modification_allowlist: []
+
+# Verified-wrong merged edges removed after the review pipeline. Each entry
+# targets exactly one merged-edge key; the build fails if the key stops
+# matching (stale exclusion), so this cannot silently drift or widen.
+exclusions:
+  - type: BAI_BO
+    from_id: "van_ban:152668"
+    to_id: "van_ban:139264"
+    source_doc_id: "van_ban:152668"
+    pham_vi: toan_van
+    source_provision_ids:
+      - "diem:khoan:dieu:152668:main:114:2:a"
+      - "diem:khoan:dieu:152668:main:114:2:b"
+      - "diem:khoan:dieu:152668:main:114:2:đ"
+      - "diem:khoan:dieu:152668:main:114:2:e"
+      - "diem:khoan:dieu:152668:main:114:2:g"
+      - "diem:khoan:dieu:152668:main:114:2:h"
+    reviewer: "Claude-session-2026-08-06"
+    evidence: >
+      Khoản 2 Điều 114 Nghị định 145/2020/NĐ-CP (doc 152668) là một câu liệt
+      kê 13 Nghị định/Thông tư cụ thể hết hiệu lực (03/2014, 44/2013,
+      05/2015, 148/2018, 29/2019, 149/2018, 49/2013, 121/2018, 45/2013,
+      85/2015, 27/2014, 46/2013, 41/2013/NĐ-CP), nối bằng dấu ";" không có
+      dấu chấm giữa các điểm — resolve:allowlisted_alias đã nhầm 8 lần nhắc
+      "Bộ luật Lao động" trong tiêu đề mô tả của các Nghị định này ("...quy
+      định chi tiết thi hành một số điều của Bộ luật Lao động về...") thành
+      target BAI_BO toàn văn (van_ban:139264). Về mặt pháp lý một Nghị định
+      không thể bãi bỏ toàn văn một Bộ luật. Đã xác minh trực tiếp raw_text
+      của build/poc/hierarchy/nodes.base.jsonl cho từng
+      diem:khoan:dieu:152668:main:114:2:{a,b,đ,e,g,h} — mỗi điểm đều nêu
+      đúng một Nghị định bằng số hiệu cụ thể là target thật (đã tự resolve
+      đúng qua resolve:document_number ở các candidate khác, không cần sửa).
+      13 nghị định thật (03/2014, 44/2013, 05/2015, 148/2018, 29/2019,
+      149/2018, 49/2013, 121/2018, 45/2013, 85/2015, 27/2014, 46/2013,
+      41/2013/NĐ-CP) đều ngoài corpus 45 văn bản hiện tại nên các mention
+      document_number tương ứng tự abstain (unresolved_external), không tạo
+      edge sai nào khác. Review-file override (poc/reviews/
+      relation_review_codex_assisted.yaml) không đủ vì 5/8 candidate liên
+      quan chưa từng lọt mẫu review ngẫu nhiên (_sample_review_rows), nên
+      dùng cơ chế exclusion cấp edge-key này thay vì sửa classify_relation
+      (đổi context/sentence-splitting sẽ có blast radius rất rộng trên toàn
+      corpus, cần re-verify lại toàn bộ gold Phase 2).

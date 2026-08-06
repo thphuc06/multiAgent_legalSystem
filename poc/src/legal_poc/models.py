@@ -254,18 +254,43 @@ class GoverningRelationContext(StrictModel):
     forbidden_relations: list[RelationType] = Field(default_factory=list)
 
 
+class RelationExclusion(StrictModel):
+    """Post-merge removal of a specific, verified-wrong relation edge.
+
+    Scoped to one merged edge key (type/from_id/to_id/source_doc_id/pham_vi) so
+    the fix cannot silently widen beyond the exact edge that was investigated.
+    Build fails loudly if the key no longer matches any edge (stale exclusion).
+    """
+
+    type: RelationType
+    from_id: str
+    to_id: str
+    source_doc_id: str
+    pham_vi: str
+    source_provision_ids: list[str] = Field(default_factory=list)
+    reviewer: str
+    evidence: str
+
+
 class RelationContexts(StrictModel):
     schema_version: Literal["1.0"]
     rule_version: str
     contexts: list[GoverningRelationContext]
     self_modification_allowlist: list[str] = Field(default_factory=list)
     legacy_audit_expected_count: int = Field(default=0, ge=0)
+    exclusions: list[RelationExclusion] = Field(default_factory=list)
 
     @model_validator(mode="after")
     def unique_context_scopes(self) -> RelationContexts:
         scopes = [(row.source_doc_name, row.component_key, row.article) for row in self.contexts]
         if len(scopes) != len(set(scopes)):
             raise ValueError("relation context scopes must be unique")
+        exclusion_keys = [
+            (row.type, row.from_id, row.to_id, row.source_doc_id, row.pham_vi)
+            for row in self.exclusions
+        ]
+        if len(exclusion_keys) != len(set(exclusion_keys)):
+            raise ValueError("relation exclusion edge keys must be unique")
         return self
 
 
