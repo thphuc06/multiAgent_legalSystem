@@ -57,9 +57,9 @@ promotion:
   tie_decision: "KEEP_BASELINE"
 
 input_contract:
-  phase3_hash: "db6194a4212bd8d00b29877bf10592a8a129fcdddaca408a78ef30ba9814e097"
-  baseline_embedding_config_sha256: "7e56a94120c6f703fb1bebb1eabe10381f99125721166b323f2f2772de359406"
+  phase3_hash: "df9accd9fa22dc2b8b72e70897c37a5bab47125baf7406931fce34c15c832136"
+  baseline_embedding_config_sha256: "c7c564fd817fc1d272356986e18f843c317c05910af88470675e707d193b2730"
   baseline_retrieval_gold_sha256: "d615f03994202807d45bb9467b4910744ff80dab640ea86bc389a1f67c745a57"
-  baseline_nodes_embedded_sha256: "fcbb28549093e53c3ea116113018c6f1729bdddc551f6266f205e815e5b3874f"
-  baseline_phase5_run_sha256: "1fd704800c40f0e2e3fb7e344cb23b39dcc5fb09e6781b0483f9726a1e79d1e0"
+  baseline_nodes_embedded_sha256: "51b93e8893209c7b005d9a2593b93fce9c2c27eef9a54b1141d94381e8f11cb1"
+  baseline_phase5_run_sha256: "dc7aa6f76ac96afa63d4fcd6a9ca62f12df72389d249efe11aa8b97f6b880ee8"
   domain_taxonomy_sha256: "b73a5b83c93f036645b93839e8456f9867a342484ad57610503c29d2b4006d0f"

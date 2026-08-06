@@ -108,7 +108,7 @@ gates:
   sealed_execution_limit: 1
 
 input_contract:
-  phase3_hash: "db6194a4212bd8d00b29877bf10592a8a129fcdddaca408a78ef30ba9814e097"
+  phase3_hash: "df9accd9fa22dc2b8b72e70897c37a5bab47125baf7406931fce34c15c832136"
   phase6_input_manifest_hash: "d49d165c4760731708503eced1ba9f6aec984ee3f172d3d1aad8977b055d2b5c"
   phase6_local_manifest_hash: "be04288d8e5a0a89c5fe9fd7960f3a8dc9404663872b61ded2667baa4bc7ae64"
   database_content_hash: "3cb41472151cd8e375f035e500a65e8b32cb30775edc78ccba75915e4a13670e"

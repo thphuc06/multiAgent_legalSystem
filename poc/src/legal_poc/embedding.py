@@ -1447,6 +1447,111 @@ def promote_latest_from_model_comparison(
     return report
 
 
+def promote_latest_same_model_refresh(
+    config: EmbeddingConfig,
+    taxonomy: DomainTaxonomy,
+    gold: RetrievalQuerySet,
+) -> dict[str, Any]:
+    """Refresh the canonical embedding for a corpus change, same model unchanged.
+
+    `promote_latest_from_model_comparison` requires a frozen candidate
+    decision, which `16_compare_embeddings.py --action decide` refuses to
+    produce once the candidate and the already-canonical model are
+    identical (by design: that ceremony is for deciding whether to SWITCH
+    models, not for re-running Phase 5 when the corpus grows under an
+    unchanged, already-promoted model). This path re-validates the same
+    latest/baseline determinism and functional gates without a candidate
+    comparison, since there is no alternative model being evaluated.
+    """
+
+    phase = load_phase5_inputs(config, taxonomy, gold)
+    runs = {
+        slot: _read_object(EMBEDDING_DIR / "runs" / "latest" / slot / "run.json")
+        for slot in ("primary", "repeat")
+    }
+    if any(
+        run.get("status") != "BUILD_COMPLETE"
+        or run.get("runtime") != "latest"
+        or run.get("model_revision") != config.model.revision
+        or run.get("input_manifest_hash") != phase["input_manifest"]["manifest_hash"]
+        for run in runs.values()
+    ):
+        raise EmbeddingValidationError("Canonical latest builds are stale or incomplete")
+    deterministic = (
+        runs["primary"].get("deterministic_output_hash")
+        == runs["repeat"].get("deterministic_output_hash")
+    )
+    if not deterministic:
+        raise EmbeddingValidationError("Canonical latest rebuild is not deterministic")
+
+    smoke = {
+        runtime: _read_object(REPORT_DIR / f"embedding_smoke_{runtime}.json")
+        for runtime in ("baseline", "latest")
+    }
+    for runtime, smoke_report in smoke.items():
+        model_contract = smoke_report.get("model_contract")
+        if (
+            smoke_report.get("status") != "PASS"
+            or smoke_report.get("phase3_hash") != config.input_contract.phase3_hash
+            or not isinstance(model_contract, dict)
+            or model_contract.get("dimension") != config.model.expected_dimension
+            or model_contract.get("native_max_seq_length")
+            != config.model.native_max_seq_length
+            or model_contract.get("max_seq_length") != config.model.max_seq_length
+        ):
+            raise EmbeddingValidationError(
+                f"{runtime} runtime smoke does not match the canonical model"
+            )
+
+    metrics = evaluate_runtime_retrieval(
+        config,
+        taxonomy,
+        gold,
+        runtime="latest",
+        slot="primary",
+        split="all",
+    )
+    if metrics.get("status") != "TECHNICAL_PASS":
+        raise EmbeddingValidationError("Selected latest runtime failed exact retrieval gates")
+
+    report = {
+        "schema_version": "1.0",
+        "generated_at": utc_now_iso(),
+        "status": "SAME_MODEL_REFRESH_RUNTIME_PARITY_BLOCKED_ENVIRONMENT",
+        "promoted_runtime": "latest",
+        "promoted_model_id": config.model.canonical_id,
+        "promoted_model_revision": config.model.revision,
+        "deterministic": {"baseline": None, "latest": True},
+        "full_corpus_runtime_parity": {
+            "status": "BLOCKED_ENVIRONMENT",
+            "reason": (
+                "The pinned baseline Torch runtime cannot execute CUDA on the "
+                "reference RTX architecture; CPU full-corpus projection exceeds "
+                "the accepted practical comparison budget."
+            ),
+            "baseline_offline_smoke": "PASS",
+            "latest_offline_smoke": "PASS",
+        },
+        "model_selection_evidence": {
+            "decision": "NOT_APPLICABLE_SAME_MODEL",
+            "reason": (
+                "No model switch is proposed; the canonical model and "
+                "revision are unchanged from the prior sealed promotion. "
+                "Only the input corpus grew, so no candidate-vs-baseline "
+                "decision ceremony applies."
+            ),
+        },
+        "threshold_errors": [],
+        "latest_semantic_equivalent": None,
+        "independent_legal_signoff": False,
+        "claim_ceiling": "TECHNICAL_PASS",
+    }
+    write_strict_json(REPORT_DIR / "embedding_parity.json", report)
+    _promote_runtime(config, "latest")
+    write_strict_json(REPORT_DIR / "retrieval_smoke_metrics.json", metrics)
+    return report
+
+
 def _runtime_top5_overlap(
     config: EmbeddingConfig,
     taxonomy: DomainTaxonomy,

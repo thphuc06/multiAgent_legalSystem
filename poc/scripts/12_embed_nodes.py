@@ -19,6 +19,7 @@ from legal_poc.embedding import (  # noqa: E402
     compare_and_promote,
     evaluate_runtime_retrieval,
     promote_latest_from_model_comparison,
+    promote_latest_same_model_refresh,
     validate_promoted_artifacts,
     write_performance_report,
 )
@@ -41,6 +42,7 @@ def main() -> int:
             "evaluate",
             "compare-promote",
             "promote-selected-model",
+            "promote-same-model",
             "validate",
             "performance",
             "query-performance",
@@ -95,6 +97,8 @@ def main() -> int:
                 gold,
                 load_embedding_candidate_config(),
             )
+        elif args.action == "promote-same-model":
+            result = promote_latest_same_model_refresh(config, taxonomy, gold)
         elif args.action == "validate":
             result = validate_promoted_artifacts(config, taxonomy, gold)
         elif args.action == "performance":

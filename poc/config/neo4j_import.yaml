@@ -128,7 +128,7 @@ performance:
   warm_end_to_end_max_hours: 4
 
 input_contract:
-  phase3_hash: "db6194a4212bd8d00b29877bf10592a8a129fcdddaca408a78ef30ba9814e097"
+  phase3_hash: "df9accd9fa22dc2b8b72e70897c37a5bab47125baf7406931fce34c15c832136"
   required_phase5_status: "TECHNICAL_PASS"
   required_phase5_performance_status: "PASS"
   artifacts:
