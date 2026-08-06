@@ -2107,3 +2107,19 @@ documents:
   review_status: approved
   note: Claude-session-2026-08-06. Auto-locked as core to guarantee no eviction from select_balanced ranking
     when lao_dong corpus was expanded (see nodes.base.jsonl original 146-doc snapshot).
+- key: legacy_30834
+  canonical_number: 346-TTg
+  aliases: []
+  expected_doc_type: chi_thi
+  expected_scope: trung_uong
+  expected_issue_date: '1994-07-05'
+  expected_doc_name: '30834'
+  domains: []
+  roles:
+  - core
+  - legacy_frozen_2026_08_06
+  required: true
+  review_status: approved
+  note: Claude-session-2026-08-06. 346-TTg is ambiguous with doc_name 10315 (same title/type/scope/date,
+    different text_hash/char_len - two separate vbpl.vn scrapes). expected_doc_name disambiguates to the
+    exact doc_name referenced by hierarchy_rules.yaml gold_documents + hierarchy_gold.jsonl.

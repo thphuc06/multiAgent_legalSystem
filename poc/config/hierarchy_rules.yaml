@@ -1,7 +1,7 @@
 schema_version: "1.0"
 rule_version: "2026-07-27.1"
 seed: 20260727
-expected_document_count: 150
+expected_document_count: 151
 
 component_heading_patterns:
   - "\\bQUY CHẾ\\b"

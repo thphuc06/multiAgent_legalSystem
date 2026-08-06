@@ -409,6 +409,10 @@ def resolve_core_documents(
                 document.expected_issue_date is None
                 or row["issue_date"] == document.expected_issue_date
             )
+            and (
+                document.expected_doc_name is None
+                or row["doc_name"] == document.expected_doc_name
+            )
         ]
         with_body = [row for row in qualified if row["has_markdown"]]
         if len(with_body) == 1:

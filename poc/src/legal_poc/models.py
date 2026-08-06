@@ -83,6 +83,7 @@ class CoreDocument(StrictModel):
     expected_doc_type: str | None = None
     expected_scope: str | None = None
     expected_issue_date: str | None = None
+    expected_doc_name: str | None = None
     domains: list[Domain]
     roles: list[str]
     required: bool = True
