@@ -2,9 +2,9 @@
 
 - Status: `TECHNICAL_PASS`
 - Claim ceiling: `TECHNICAL_PASS`
-- PhienBan tagged: `10350`
+- PhienBan tagged: `11400`
 - Macro-F1: `1.0000`
-- Repeatability: `0.9944`
+- Repeatability: `0.9861`
 - Live/replay deterministic: `True`
 - Cross-domain power: `INCONCLUSIVE`
 

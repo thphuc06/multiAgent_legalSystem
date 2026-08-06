@@ -1,9 +1,9 @@
 {
   "config_sha256": "cd0308ed1ccb85ccb9b2cdf9924616d6b8bc38c19e5a54bfe4cd183fbbb038a3",
-  "cross_domain_candidate_count": 77,
+  "cross_domain_candidate_count": 80,
   "document_group_split": true,
   "fixture_count": 180,
-  "gold_sha256": "9ed280e6e09cce6530057b86a8dd4f343ecf3c4e680c1466a0e4eba9e3c859ca",
+  "gold_sha256": "390703f1765fa2f4906379bc6ae61ec7a37f42af547d96967bdef714cd90d348",
   "label_exposure": {
     "dat_dai": 60,
     "giao_thong": 60,
