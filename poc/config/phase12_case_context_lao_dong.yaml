@@ -67,5 +67,5 @@ gates:
   sealed_execution_limit: 1
 
 input_contract:
-  phase11_run_sha256: "9dfd505ddee5f7bd4a1003c0775cce1a96e2ddb1f24c14da48734eff98766ab0"
-  phase11_dev_freeze_sha256: "d506024209956326f3b8c766de6e13c25b1019c4ef94c76f04e87f6c59c7e522"
+  phase11_run_sha256: "0f9d1f81eb136cc4f07411c0e17df94594af25ba9569dd0c10112b511fbc5037"
+  phase11_dev_freeze_sha256: "6d22df2dd094562b9683caf46b6261c6f65ac9fdfc68c0c994a3da847a4d5182"

@@ -4,7 +4,7 @@
   "gold_path": "poc/gold/phase12_case_context.yaml",
   "gold_sha256": "482c414f8a331b4cfe155bce9ad13bc46fc45e8d029ef5476b207b13eeb558e4",
   "context_config_path": "poc/config/phase12_case_context_lao_dong.yaml",
-  "context_config_sha256": "e56ff4e7d3812428c29cf2d95950ab95cfe4750455294a9ce552a8dc67d9c111",
+  "context_config_sha256": "ca8085299987836a574b46cd398b9567c4bd5cfde4774b0076024f3b73389aea",
   "fixture_count": 10,
   "dev_fixture_count": 3,
   "negative_fixture_count": 4,
