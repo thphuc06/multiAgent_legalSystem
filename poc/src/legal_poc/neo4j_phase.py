@@ -1974,8 +1974,11 @@ class Neo4jRetriever:
             " AND NOT pb[$temporal_status_property] IN $undated_excluded_statuses) "
             "OR "
             "($as_of_date IS NOT NULL "
-            " AND NOT pb[$temporal_status_property] IN $undated_excluded_statuses "
-            " AND (pb[$effective_from_property] IS NULL OR pb[$effective_from_property] <= $as_of_date))"
+            " AND pb[$temporal_status_property] = $dated_required_status "
+            " AND pb[$effective_from_property] IS NOT NULL "
+            " AND pb[$effective_from_property] <= $as_of_date "
+            " AND (pb[$effective_to_property] IS NULL "
+            "      OR $as_of_date < pb[$effective_to_property]))"
             ") "
             "RETURN owner[$id_property] AS owner_id, "
             "pb[$id_property] AS version_id, "
@@ -2010,6 +2013,8 @@ class Neo4jRetriever:
             hit.dieu_id if hasattr(hit, "dieu_id") and hit.dieu_id else hit.owner_id
             for hit in seed_hits
         }
+        for path in paths:
+            seed_provision_prefixes.update(path["node_ids"])
         for owner_id in sorted(owner_ids):
             matches = versions_by_owner.get(owner_id, [])
             if as_of_date is not None and len(matches) != 1:

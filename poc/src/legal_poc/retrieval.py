@@ -399,12 +399,12 @@ class LocalExactRetriever:
         status = metadata["temporal_status"]
         if as_of_date is None:
             return status not in set(self.config.retrieval.undated_excluded_statuses)
-        if status in set(self.config.retrieval.undated_excluded_statuses):
+        if status != self.config.retrieval.dated_required_status:
             return False
         start = _parsed_optional_date(metadata.get("hieu_luc_tu"))
-        end = _parsed_optional_date(metadata.get("hieu_luc_den"))
-        if start is not None and as_of_date < start:
+        if start is None or as_of_date < start:
             return False
+        end = _parsed_optional_date(metadata.get("hieu_luc_den"))
         if end is not None and as_of_date >= end:
             return False
         return True

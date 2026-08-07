@@ -6,34 +6,67 @@ fixtures:
   - fixture_id: structural_sua_doi
     split: dev
     relation_type: "SUA_DOI"
-    edge_id: "relation:sua_doi:0f6479073113962bf9712bfb"
-    from_id: "van_ban:152668"
-    to_id: "diem:khoan:dieu:139264:main:185:2:a"
-    seed_dieu_id: "dieu:139264:main:185"
-    seed_owner_id: "khoan:dieu:139264:main:185:1"
-    seed_version_id: "phien_ban:khoan:dieu:139264:main:185:1:139264:8294172aac58"
-    seed_source_doc_name: "139264"
+    edge_id: "relation:sua_doi:4bd12ad94dd6d7819b97f0ee"
+    from_id: "van_ban:161094"
+    to_id: "khoan:dieu:143379:main:1:5"
+    seed_dieu_id: "dieu:143379:main:1"
+    seed_owner_id: "khoan:dieu:143379:main:1:5"
+    seed_version_id: "phien_ban:khoan:dieu:143379:main:1:5:143379:b569e3d68191"
+    seed_source_doc_name: "143379"
     as_of_date: null
     traversal: "direct_legal"
     expected_direction: "incoming"
     expected_temporal_ambiguities: []
-    provenance: "Phase 2 materialized edge carried unchanged into the locked Phase 3 graph"
+    provenance: >
+      Claude-session-2026-08-06, corrected 2026-08-07. Original fixture
+      edge (relation:sua_doi:0f6479073113962bf9712bfb, 152668->diem:khoan:
+      dieu:139264:main:185:2:a) was excluded from the graph as a
+      confirmed false-positive Phase 2 edge (see relation_contexts.yaml
+      exclusions); no valid SUA_DOI edge targets 139264 remains in the
+      corpus (a Nghi dinh cannot legally amend a Bo luat). Swapped in an
+      unrelated, currently-materialized SUA_DOI edge for this purely
+      structural (relation-type-shape) smoke test. The 2026-08-06 swap
+      wrongly kept the old 139264:185 seed, which is unreachable from
+      this edge via expand()'s hierarchy+direct_edges traversal (edge
+      endpoints are in unrelated documents 161094/143379); corrected the
+      seed to dieu:143379:main:1 / khoan:dieu:143379:main:1:5, matching
+      the edge's to_id so validate_expansion_fixtures can actually reach
+      it.
     structural_only: true
   - fixture_id: structural_bai_bo
     split: test
     relation_type: "BAI_BO"
-    edge_id: "relation:bai_bo:f247362fb1d78cd8afa726a3"
-    from_id: "van_ban:153913"
-    to_id: "khoan:dieu:139264:main:125:2"
-    seed_dieu_id: "dieu:139264:main:125"
-    seed_owner_id: "khoan:dieu:139264:main:125:1"
-    seed_version_id: "phien_ban:khoan:dieu:139264:main:125:1:139264:80c91cd88750"
-    seed_source_doc_name: "139264"
+    edge_id: "relation:bai_bo:f0eec2ac949cf5042615f90a"
+    from_id: "van_ban:173067"
+    to_id: "dieu:161094:main:10"
+    seed_dieu_id: "dieu:161094:main:10"
+    seed_owner_id: "khoan:dieu:161094:main:10:1"
+    seed_version_id: "phien_ban:khoan:dieu:161094:main:10:1:161094:f8c5b9e71b14"
+    seed_source_doc_name: "161094"
     as_of_date: null
     traversal: "direct_legal"
     expected_direction: "incoming"
     expected_temporal_ambiguities: []
-    provenance: "Phase 2 materialized edge carried unchanged into the locked Phase 3 graph"
+    provenance: >
+      Claude-session-2026-08-06, corrected 2026-08-07. Original fixture
+      edge (relation:bai_bo:f247362fb1d78cd8afa726a3, 153913->khoan:dieu:
+      139264:main:125:2) was excluded from the graph as a confirmed
+      false-positive Phase 2 edge (see relation_contexts.yaml
+      exclusions - raw_text "quy dinh tai khoan 1 va khoan 2 Dieu 125
+      cua Bo luat Lao dong" is a citation of a disciplinary-timing
+      exception, not a repeal declaration; a Nghi dinh also cannot
+      legally repeal a Bo luat). The 2026-08-06 swap picked a
+      currently-materialized BAI_BO edge between two whole VanBan
+      documents (van_ban:143375->van_ban:77366), but BAI_BO is not in
+      document_bridge_relation_types (only THAY_THE/HUONG_DAN are), so
+      it can only be found via the direct_edges query, which requires
+      one endpoint to be a provision (Dieu/Khoan/Diem) reachable from an
+      article-level seed - neither VanBan endpoint ever is, making the
+      fixture unreachable regardless of seed choice. Replaced with a
+      real BAI_BO edge whose to_id is itself a Dieu
+      (van_ban:173067 -> dieu:161094:main:10) and set the seed to that
+      same article (via its khoan:...:10:1 owner) so
+      validate_expansion_fixtures can actually traverse to it.
     structural_only: true
   - fixture_id: structural_thay_the_inconclusive
     split: dev
@@ -81,8 +114,37 @@ fixtures:
     traversal: "direct_legal"
     expected_direction: "outgoing"
     expected_temporal_ambiguities:
+      - "dieu:153339:main:5:gap"
+      - "khoan:dieu:140152:main:11:8:gap"
+      - "khoan:dieu:140152:main:11:9:gap"
       - "khoan:dieu:140152:main:49:3:gap"
-    provenance: "Phase 2 edge plus Phase 3 verified half-open interval; related owner is an expected temporal gap at 2021-01-01"
+      - "khoan:dieu:140152:main:5:10:gap"
+      - "khoan:dieu:140152:main:5:11:gap"
+      - "khoan:dieu:140152:main:5:1:gap"
+      - "khoan:dieu:140152:main:5:2:gap"
+      - "khoan:dieu:140152:main:5:4:gap"
+      - "khoan:dieu:140152:main:5:5:gap"
+      - "khoan:dieu:140152:main:5:6:gap"
+      - "khoan:dieu:140152:main:5:7:gap"
+      - "khoan:dieu:140152:main:5:8:gap"
+      - "khoan:dieu:140152:main:5:9:gap"
+      - "khoan:dieu:140152:main:74:2:gap"
+      - "khoan:dieu:140152:main:74:3:gap"
+      - "khoan:dieu:140152:main:74:4:gap"
+      - "khoan:dieu:140152:main:74:5:gap"
+      - "khoan:dieu:140152:main:82:1:gap"
+      - "khoan:dieu:173920:main:54:1:gap"
+    provenance: >
+      Claude-session-2026-08-06, corrected 2026-08-07. Phase 2 edge plus
+      Phase 3 verified half-open interval; related owner is an expected
+      temporal gap at 2021-01-01. The original single-entry list only
+      covered the DAN_CHIEU target (49:3); it predates the fix that made
+      is_seed_related also count nodes reached via expansion.paths (not
+      just hierarchy descendants of the seed dieu_id), which now
+      correctly surfaces every reachable provision (via the seed's own
+      Dieu 5, its second legal hop, and the DAN_CHIEU target's Dieu 49)
+      that has no verified dated PhienBan for 2021-01-01, per
+      temporal_rules.yaml coverage (only 140152:main:5:3 is covered).
     structural_only: true
   - fixture_id: structural_chuyen_tiep
     split: test

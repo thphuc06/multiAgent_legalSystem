@@ -1,124 +1,151 @@
-schema_version: "1.0"
-rule_version: "2026-07-29.1"
+schema_version: '1.0'
+rule_version: 2026-07-29.1
 batch_size: 750
-
 docker:
-  compose_project: "legal-poc-neo4j"
-  service: "neo4j"
-  container_name: "legal-poc-neo4j"
-  volume_name: "legal_poc_neo4j_data"
+  compose_project: legal-poc-neo4j
+  service: neo4j
+  container_name: legal-poc-neo4j
+  volume_name: legal_poc_neo4j_data
   image:
-    repository: "neo4j"
-    version: "5.26.28-community"
-    platform: "linux/amd64"
-    digest: "sha256:3f1a32ec8f02dfc2376cf90b8c966d996236e796cd4bacc56a148d78fa161121"
-  heap_initial: "1G"
-  heap_max: "2G"
-  page_cache: "1G"
-
+    repository: neo4j
+    version: 5.26.28-community
+    platform: linux/amd64
+    digest: sha256:3f1a32ec8f02dfc2376cf90b8c966d996236e796cd4bacc56a148d78fa161121
+  heap_initial: 1G
+  heap_max: 2G
+  page_cache: 1G
 connection:
-  driver_version: "6.2.0"
-  uri_environment: "NEO4J_URI"
-  user_environment: "NEO4J_USER"
-  password_environment: "NEO4J_PASSWORD"
-  database_environment: "NEO4J_DATABASE"
+  driver_version: 6.2.0
+  uri_environment: NEO4J_URI
+  user_environment: NEO4J_USER
+  password_environment: NEO4J_PASSWORD
+  database_environment: NEO4J_DATABASE
   minimum_password_length: 8
   connection_timeout_seconds: 15
   transaction_timeout_seconds: 120
-
 graph:
-  node_types: [VanBan, Dieu, Khoan, Diem, PhienBan, KhaiNiem]
+  node_types:
+  - VanBan
+  - Dieu
+  - Khoan
+  - Diem
+  - PhienBan
+  - KhaiNiem
   relation_types:
-    [THUOC, CO_PHIEN_BAN, SUA_DOI, BAI_BO, THAY_THE, HUONG_DAN, DAN_CHIEU,
-     CHUYEN_TIEP, DINH_NGHIA]
-  id_property: "id"
-  node_type_property: "node_type"
-  relation_type_property: "type"
-  version_node_type: "PhienBan"
-  article_node_type: "Dieu"
-  clause_node_type: "Khoan"
-  point_node_type: "Diem"
-  document_node_type: "VanBan"
-  concept_node_type: "KhaiNiem"
-  hierarchy_relation: "THUOC"
-  version_relation: "CO_PHIEN_BAN"
-  transition_relation: "CHUYEN_TIEP"
-
+  - THUOC
+  - CO_PHIEN_BAN
+  - SUA_DOI
+  - BAI_BO
+  - THAY_THE
+  - HUONG_DAN
+  - DAN_CHIEU
+  - CHUYEN_TIEP
+  - DINH_NGHIA
+  id_property: id
+  node_type_property: node_type
+  relation_type_property: type
+  version_node_type: PhienBan
+  article_node_type: Dieu
+  clause_node_type: Khoan
+  point_node_type: Diem
+  document_node_type: VanBan
+  concept_node_type: KhaiNiem
+  hierarchy_relation: THUOC
+  version_relation: CO_PHIEN_BAN
+  transition_relation: CHUYEN_TIEP
 properties:
   date_properties:
-    node: [hieu_luc_tu, hieu_luc_den]
-    relationship: [hieu_luc_tu, hieu_luc_den]
-  structured_suffix: "_json"
+    node:
+    - hieu_luc_tu
+    - hieu_luc_den
+    relationship:
+    - hieu_luc_tu
+    - hieu_luc_den
+  structured_suffix: _json
   omit_null: true
   reject_non_finite: true
-  structured_detection: "nested_or_mixed_json_v1"
-
+  structured_detection: nested_or_mixed_json_v1
 property_roles:
-  node_id: "id"
-  node_type: "node_type"
-  relationship_id: "id"
-  relationship_type: "type"
-  relationship_from_id: "from_id"
-  relationship_to_id: "to_id"
-  domain_labels: "domain_labels"
-  temporal_status: "temporal_status"
-  effective_from: "hieu_luc_tu"
-  effective_to: "hieu_luc_den"
-  source_document: "source_doc_name"
-
+  node_id: id
+  node_type: node_type
+  relationship_id: id
+  relationship_type: type
+  relationship_from_id: from_id
+  relationship_to_id: to_id
+  domain_labels: domain_labels
+  temporal_status: temporal_status
+  effective_from: hieu_luc_tu
+  effective_to: hieu_luc_den
+  source_document: source_doc_name
 vector_index:
-  name: "idx_phienban"
-  label: "PhienBan"
-  property: "embedding"
-  similarity: "cosine"
+  name: idx_phienban
+  label: PhienBan
+  property: embedding
+  similarity: cosine
   quantization_enabled: false
   hnsw_m: 16
   hnsw_ef_construction: 100
   online_timeout_seconds: 600
   poll_interval_seconds: 1
-
 retrieval:
-  authoritative_backend: "local_exact_vectorized"
-  conformance_oracle: "neo4j_exact"
-  shadow_backend: "neo4j_ann"
+  authoritative_backend: local_exact_vectorized
+  conformance_oracle: neo4j_exact
+  shadow_backend: neo4j_ann
   local_exact:
-    matrix_path: "build/poc/retrieval/vectors.f32.npy"
-    row_index_path: "build/poc/retrieval/row_index.jsonl"
-    metadata_path: "build/poc/retrieval/metadata.jsonl"
-    manifest_path: "build/poc/retrieval/retrieval_manifest.json"
+    matrix_path: build/poc/retrieval/vectors.f32.npy
+    row_index_path: build/poc/retrieval/row_index.jsonl
+    metadata_path: build/poc/retrieval/metadata.jsonl
+    manifest_path: build/poc/retrieval/retrieval_manifest.json
     source_artifacts:
-      [nodes_embedded, temporal_edges, domain_tags, phase5_run,
-       embedding_input_manifest, model_manifest, embedding_config,
-       domain_taxonomy, retrieval_gold, retrieval_gold_manifest]
-    dtype: "<f4"
-    memory_order: "C"
-    load_mode: "mmap"
+    - nodes_embedded
+    - temporal_edges
+    - domain_tags
+    - phase5_run
+    - embedding_input_manifest
+    - model_manifest
+    - embedding_config
+    - domain_taxonomy
+    - retrieval_gold
+    - retrieval_gold_manifest
+    dtype: <f4
+    memory_order: C
+    load_mode: mmap
     maximum_rows: 20000
     maximum_matrix_bytes: 67108864
     maximum_load_seconds: 30
     retrieval_p95_max_seconds: 0.25
-  candidate_k: [20, 50, 100]
+  candidate_k:
+  - 20
+  - 50
+  - 100
   top_k: 5
-  dated_required_status: "verified"
-  undated_excluded_statuses: [never_effective]
+  dated_required_status: verified
+  undated_excluded_statuses:
+  - never_effective
   minimum_phase5_exact_recall_at_5: 1.0
   minimum_neo4j_exact_recall_at_5: 1.0
   minimum_ann_exact_recall_at_5: 0.95
   minimum_hits: 12
   minimum_hits_per_domain: 4
   sealed_execution_limit: 1
-
 expansion:
   legal_relation_types:
-    [SUA_DOI, BAI_BO, THAY_THE, HUONG_DAN, DAN_CHIEU, CHUYEN_TIEP, DINH_NGHIA]
-  document_bridge_relation_types: [THAY_THE, HUONG_DAN]
+  - SUA_DOI
+  - BAI_BO
+  - THAY_THE
+  - HUONG_DAN
+  - DAN_CHIEU
+  - CHUYEN_TIEP
+  - DINH_NGHIA
+  document_bridge_relation_types:
+  - THAY_THE
+  - HUONG_DAN
   hierarchy_depth: 2
   legal_hops: 1
   max_hierarchy_nodes: 300
   max_direct_legal_edges: 50
   max_document_bridge_edges: 20
   max_expanded_nodes: 300
-
 performance:
   import_index_max_minutes: 30
   measured_query_runs: 300
@@ -126,54 +153,53 @@ performance:
   concurrency: 1
   cypher_p95_max_seconds: 2
   warm_end_to_end_max_hours: 4
-
 input_contract:
-  phase3_hash: "df9accd9fa22dc2b8b72e70897c37a5bab47125baf7406931fce34c15c832136"
-  required_phase5_status: "TECHNICAL_PASS"
-  required_phase5_performance_status: "PASS"
+  phase3_hash: df9accd9fa22dc2b8b72e70897c37a5bab47125baf7406931fce34c15c832136
+  required_phase5_status: TECHNICAL_PASS
+  required_phase5_performance_status: PASS
   artifacts:
     nodes_embedded:
-      path: "build/poc/nodes.embedded.jsonl"
-      sha256: "51b93e8893209c7b005d9a2593b93fce9c2c27eef9a54b1141d94381e8f11cb1"
+      path: build/poc/nodes.embedded.jsonl
+      sha256: bf5526605d000440df2dbaff0f7c6bbec7978a2d2048ecf2136a05f0ead7f3ff
     temporal_edges:
-      path: "build/poc/temporal/edges.temporal.jsonl"
-      sha256: "299dd1acf95b12f33f26194fc41115557007ce157be127f2b4ff55e578de1acf"
+      path: build/poc/temporal/edges.temporal.jsonl
+      sha256: e93d5732923f9ad068086e1a7b8986328a66c952b9a0d71475e86879863cc965
     domain_tags:
-      path: "build/poc/tagging/domain_tags.jsonl"
-      sha256: "0e81ee17ae58010a39784f2acef1f7b67c2fb5333b422db51d7ab8e97a1d4f52"
+      path: build/poc/tagging/domain_tags.jsonl
+      sha256: 5bb7fbac71272f60f031eaf76074910491533b0163f75ff64dd71bc6977252ac
     phase5_run:
-      path: "build/poc/embedding/embedding_run.json"
-      sha256: "dc7aa6f76ac96afa63d4fcd6a9ca62f12df72389d249efe11aa8b97f6b880ee8"
+      path: build/poc/embedding/embedding_run.json
+      sha256: eef57f7fea9f3c9fb29338f68985c69c7325717a0e4f3488dcbb212721fdb3c4
     embedding_input_manifest:
-      path: "build/poc/manifests/embedding_input_manifest.json"
-      sha256: "943d1470d9a5861ca48164a6e38bf5bd3721cd47c5f1ecb8fed270c8a112fb55"
+      path: build/poc/manifests/embedding_input_manifest.json
+      sha256: 1c67757123299f489a05f11e2f6ed6fd578f4751ffcbd625cbafca8d865075bd
     model_manifest:
-      path: "build/poc/manifests/model_manifest.json"
-      sha256: "6736fb62dbc2f916f7ae95890689d349fc579c025720bb19eeb48d42abf48997"
+      path: build/poc/manifests/model_manifest.json
+      sha256: 6736fb62dbc2f916f7ae95890689d349fc579c025720bb19eeb48d42abf48997
     query_vectors:
-      path: "build/poc/embedding/runs/latest/primary/query_vectors.jsonl"
-      sha256: "9674b8a1f44fabb84374e00ad3be237f6a3137cab9cc526df46907b72b088cfa"
+      path: build/poc/embedding/runs/latest/primary/query_vectors.jsonl
+      sha256: 9674b8a1f44fabb84374e00ad3be237f6a3137cab9cc526df46907b72b088cfa
     exact_retrieval:
-      path: "build/poc/reports/retrieval_smoke_metrics.json"
-      sha256: "1814c620fd3da79036ea96b6bfa1349dd7e17eb8333dd4bbbc72208b04cd4fb9"
+      path: build/poc/reports/retrieval_smoke_metrics.json
+      sha256: 392d3a06b0b08a8b2c34529be200b66a5626ca5ce8d1cc9b3b4162974262326c
     embedding_config:
-      path: "poc/config/embedding_text_policy.yaml"
-      sha256: "abffcd9fff948f347b28cf351eec597bd3429843b64d3957f8b1cb0e98c59d93"
+      path: poc/config/embedding_text_policy.yaml
+      sha256: c7c564fd817fc1d272356986e18f843c317c05910af88470675e707d193b2730
     domain_taxonomy:
-      path: "poc/config/domain_taxonomy.yaml"
-      sha256: "b73a5b83c93f036645b93839e8456f9867a342484ad57610503c29d2b4006d0f"
+      path: poc/config/domain_taxonomy.yaml
+      sha256: b73a5b83c93f036645b93839e8456f9867a342484ad57610503c29d2b4006d0f
     temporal_expected:
-      path: "poc/config/temporal_expected.yaml"
-      sha256: "46c60d97ee85e1a66822b0e356f88dbd5546fa9659338ea12a0f2685ed49c257"
+      path: poc/config/temporal_expected.yaml
+      sha256: 7b1deeb2135b81410e5b140891900c902b7373ebc73ed84176022042f755d7f2
     retrieval_gold:
-      path: "poc/gold/retrieval_queries.yaml"
-      sha256: "d615f03994202807d45bb9467b4910744ff80dab640ea86bc389a1f67c745a57"
+      path: poc/gold/retrieval_queries.yaml
+      sha256: d615f03994202807d45bb9467b4910744ff80dab640ea86bc389a1f67c745a57
     retrieval_gold_manifest:
-      path: "poc/gold/retrieval_queries_manifest.json"
-      sha256: "865146ae7b1d705cb94d89590de2657dd3cdab3e977bd149454f10d8b2cc7039"
+      path: poc/gold/retrieval_queries_manifest.json
+      sha256: 2b8a2c535b1d83f52d39ca0361c082802f8abe5c1d0a5755a72bb8006a32cd28
     graph_smoke_gold:
-      path: "poc/gold/neo4j_graph_smoke.yaml"
-      sha256: "7f3546d96dc9926bf36f1feaf9aa836fe3cc64179957e8b9ee43c0ab416134a8"
+      path: poc/gold/neo4j_graph_smoke.yaml
+      sha256: a9f11729027844e5acb69170d1368c96ed8952ce4012d142209e74c5a928c661
     graph_smoke_gold_manifest:
-      path: "poc/gold/neo4j_graph_smoke_manifest.json"
-      sha256: "45531de197555396653f090d42c0ea80f5a3e57de3be1130b9190a38298dc94d"
+      path: poc/gold/neo4j_graph_smoke_manifest.json
+      sha256: 946ad186358b3f240e10a6049dcc158464f154ae9ff1df9b9536e5cb38488f8c

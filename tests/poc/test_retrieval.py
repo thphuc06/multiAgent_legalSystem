@@ -229,6 +229,16 @@ def test_filter_first_temporal_domain_dedupe_and_expired_nearest(
     )
     assert [hit.version_id for hit in undated] == ["version:b"]
 
+    dated_with_only_unverified_versions = retriever.retrieve(
+        RetrievalRequest(
+            embedding=_unit_vector(0),
+            domain=second_domain,
+            as_of_date=date(2023, 1, 1),
+            top_k=config.retrieval.top_k,
+        )
+    )
+    assert dated_with_only_unverified_versions == []
+
 
 @pytest.mark.parametrize("invalid", ["short", "long", "zero", "nan", "inf"])
 def test_local_request_vector_rejects_shape_zero_and_non_finite(
