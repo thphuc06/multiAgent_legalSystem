@@ -4,7 +4,7 @@
   "gold_path": "poc/gold/phase13_intake_sufficiency.yaml",
   "gold_sha256": "0c2f9da172bb1379eb4ff66203d75430167311f0985a6e1ac9285cf11ad0006a",
   "config_path": "poc/config/phase13_intake_sufficiency.yaml",
-  "config_sha256": "96a77b92ee388c519ce4020fc441b9e541800bf60caabb8dbc90efa7edf05087",
+  "config_sha256": "c7379455977ecc37ec519b300ac2b88fe19b4d2a0cccd12216f347d790b2c21d",
   "checklist_catalog_path": "poc/config/sufficiency_checklists_lao_dong.v1.yaml",
   "checklist_catalog_sha256": "232fb56540e4873faf5ece426ada4e6a74c4e6ac18c7de4972117b8d12669878",
   "fixture_count": 19,

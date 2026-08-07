@@ -104,5 +104,5 @@ gates:
   sealed_execution_limit: 1
 
 input_contract:
-  phase12_run_sha256: "474443b799297fb15271979790aaf3999c25ee58f7c91f5a23110bd387fd365c"
-  phase12_dev_freeze_sha256: "94658de3cabf97a641f10bbdfd9f5294fb6c188d98842ac35e3027f43a252620"
+  phase12_run_sha256: "d8cd5739350171b54c9d1023853794c738b335dbb1ca6bd8db6cbb070cdb35b5"
+  phase12_dev_freeze_sha256: "487c9958fde62175bc6768c37a1d5612fd4490e932b8eb03adfe0f5ab853cd22"
