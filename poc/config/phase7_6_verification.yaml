@@ -16,8 +16,8 @@ gates:
   sealed_execution_limit: 1
 
 input_contract:
-  phase7_5_r1_config_sha256: "9729dcf807cd228cfe91535c388efd6a1a4c2b21121c386795f0cb782bce3d46"
+  phase7_5_r1_config_sha256: "9c9d957283ea135d9693e5e67fde248767a03615462bf3c5f93941ae6322da18"
   phase7_5_r1_gold_sha256: "2a8c9b9a16658682ce1c57789d7c101d69881d4ff788b28e9b3e833e8a8b8bca"
-  phase7_5_r1_gold_manifest_sha256: "3125e78185df91246b946e4e12e6ae74567723defea66bf032f62332e57fd864"
+  phase7_5_r1_gold_manifest_sha256: "cb4964e832649a01f87bd99a49a63e95228038a5470f1ec95a95f88b5cbf0f26"
   phase7_5_r1_sealed_report_sha256: "4bb53175038b6a04e4fcfe8a9158b582305f919179a4271d176e4d262397c10d"
   phase7_5_r1_final_report_sha256: "507d24273aea1d6d2e898df4b82fc6c32e7de67fecc8c835be3173d08863f9fa"
