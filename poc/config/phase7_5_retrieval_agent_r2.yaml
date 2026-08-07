@@ -12,7 +12,7 @@ generator:
   parameter_count: 8190735360
   quantization: "Q4_K_M"
   context_length: 40960
-  ollama_server_version: "0.32.5"
+  ollama_server_version: "0.32.6"
   ollama_python_version: "0.6.2"
   adapter: "none"
   stream: false
@@ -154,31 +154,31 @@ gates:
     - "phase7_test_traffic_vehicle_paint_location"
 
 input_contract:
-  phase7_config_sha256: "3ca85d0f6180c90aa582be170a045ce20882ba7d9e0c3acf85d5a576184dbdaf"
+  phase7_config_sha256: "bcc659a3852508b70bde6bfb1b830b997c8502565bcff9b5765a5eb6f617041f"
   phase7_gold_sha256: "627ab0f65c1004722834fc8503f4909bfd5bfff9fadc82e5ca6efe3a15e89621"
   phase7_sealed_report_sha256: "94f6f037b953871ba16d16f062ab12da39a1ab0f38bab004dfdac9af061eb9cc"
   prior_phase7_5_gold_sha256: "f0d1786c8c06ea4c95265b26647b619306216a97c34e3d57f516be68183284f2"
   prior_phase7_5_sealed_report_sha256: "4bb53175038b6a04e4fcfe8a9158b582305f919179a4271d176e4d262397c10d"
   prior_phase7_5_final_report_sha256: "507d24273aea1d6d2e898df4b82fc6c32e7de67fecc8c835be3173d08863f9fa"
-  phase6_input_manifest_hash: "d49d165c4760731708503eced1ba9f6aec984ee3f172d3d1aad8977b055d2b5c"
-  phase6_local_manifest_hash: "be04288d8e5a0a89c5fe9fd7960f3a8dc9404663872b61ded2667baa4bc7ae64"
-  database_content_hash: "3cb41472151cd8e375f035e500a65e8b32cb30775edc78ccba75915e4a13670e"
+  phase6_input_manifest_hash: "628f3707809f401db5501fb459224c61306cccd90fe00e1701b50163db22b3ab"
+  phase6_local_manifest_hash: "8b01bb8e0b548cb63c7530fe83c4240c63ecf1d61d54044c84ff62289364c853"
+  database_content_hash: "b3074cb75e293eb27ea811457f4eedf2034a202023655dc591f06d997f6c8b1b"
   artifacts:
     neo4j_config:
       path: "poc/config/neo4j_import.yaml"
-      sha256: "65315d0184c7b8da675c060c89f5ef101076e8749397dabd5bb084084225b7eb"
+      sha256: "ca014f5a4d9aea0c4eb44cc70323c8c01d403ea1993e946410c6bfe078531ae6"
     embedding_config:
       path: "poc/config/embedding_text_policy.yaml"
-      sha256: "abffcd9fff948f347b28cf351eec597bd3429843b64d3957f8b1cb0e98c59d93"
+      sha256: "c7c564fd817fc1d272356986e18f843c317c05910af88470675e707d193b2730"
     embedding_model_manifest:
       path: "build/poc/manifests/model_manifest.json"
       sha256: "6736fb62dbc2f916f7ae95890689d349fc579c025720bb19eeb48d42abf48997"
     hierarchy_nodes:
       path: "build/poc/hierarchy/nodes.base.jsonl"
-      sha256: "c8676aafe6283db19bcffef8775970924827e91bb7a3d16e569a026938a1aa10"
+      sha256: "cd7e7ce5bde4447c9fb036a736939bb60657cc70cb318723714e87104c13f4dc"
     retrieval_manifest:
       path: "build/poc/retrieval/retrieval_manifest.json"
-      sha256: "8583f2d657504266e5a5664b211a4c3c9b7a4609e2a0bf0a14769c2df4b54c88"
+      sha256: "5fe4e0b429e47ab4f56aecd8b3192a52c623fb440c69523ed8da92626576183b"
     phase7_gold_manifest:
       path: "poc/gold/phase7_smoke_qa_manifest.json"
       sha256: "c6d24fc511b46c1e3fadf6d1cb58da5b4c209b5af83aef6694ca48996c946e94"

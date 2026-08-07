@@ -1,7 +1,7 @@
 {
   "claim_ceiling": "TECHNICAL_EVALUATION_ONLY",
   "config_path": "poc/config/phase7_5_retrieval_agent_r2.yaml",
-  "config_sha256": "9729dcf807cd228cfe91535c388efd6a1a4c2b21121c386795f0cb782bce3d46",
+  "config_sha256": "9c9d957283ea135d9693e5e67fde248767a03615462bf3c5f93941ae6322da18",
   "dev_query_count": 26,
   "domains": [
     "dat_dai",
