@@ -62,3 +62,13 @@ sources:
     source_doc_name: "139264"
     expected_content_type: text/html
     expected_markers: ["45/2019/QH14"]
+  - source_id: hf_vbpl_vn_corpus_self_declared
+    title: >-
+      HuggingFace dataset tmquan/vbpl-vn — nguồn toàn văn markdown đã dùng để
+      dựng corpus PoC; ngày hiệu lực được trích tự động từ điều khoản "hiệu
+      lực thi hành" tự công bố ngay trong chính văn bản (không phải xác minh
+      chéo với một cổng thông tin chính phủ độc lập khác)
+    url: "https://huggingface.co/datasets/tmquan/vbpl-vn"
+    role: primary_text
+    expected_content_type: text/html
+    expected_markers: ["tmquan/vbpl-vn", "vbpl.vn"]
