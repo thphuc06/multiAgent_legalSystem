@@ -109,13 +109,13 @@ gates:
 
 input_contract:
   phase3_hash: "df9accd9fa22dc2b8b72e70897c37a5bab47125baf7406931fce34c15c832136"
-  phase6_input_manifest_hash: "628f3707809f401db5501fb459224c61306cccd90fe00e1701b50163db22b3ab"
-  phase6_local_manifest_hash: "8b01bb8e0b548cb63c7530fe83c4240c63ecf1d61d54044c84ff62289364c853"
+  phase6_input_manifest_hash: "6394f9e448e32672b0a368228bb09f49f4aed85e8df2f7708910a1d0302e7049"
+  phase6_local_manifest_hash: "533590040e2a8cc947db9065a8864c0b8bc60dcec0a22c3609f2a4f723424634"
   database_content_hash: "b3074cb75e293eb27ea811457f4eedf2034a202023655dc591f06d997f6c8b1b"
   artifacts:
     neo4j_config:
       path: "poc/config/neo4j_import.yaml"
-      sha256: "ca014f5a4d9aea0c4eb44cc70323c8c01d403ea1993e946410c6bfe078531ae6"
+      sha256: "04a88c7f8064b3aad052e052b26ad14e77ea27dba429e378f27846b6227cd49d"
     embedding_config:
       path: "poc/config/embedding_text_policy.yaml"
       sha256: "c7c564fd817fc1d272356986e18f843c317c05910af88470675e707d193b2730"
@@ -124,7 +124,7 @@ input_contract:
       sha256: "6736fb62dbc2f916f7ae95890689d349fc579c025720bb19eeb48d42abf48997"
     retrieval_manifest:
       path: "build/poc/retrieval/retrieval_manifest.json"
-      sha256: "5fe4e0b429e47ab4f56aecd8b3192a52c623fb440c69523ed8da92626576183b"
+      sha256: "2f22707e64f79fb1d3afade93d3e91773dc8ea19ea87415bc02b3afb955282ca"
     phase7_gold:
       path: "poc/gold/phase7_smoke_qa.yaml"
       sha256: "627ab0f65c1004722834fc8503f4909bfd5bfff9fadc82e5ca6efe3a15e89621"

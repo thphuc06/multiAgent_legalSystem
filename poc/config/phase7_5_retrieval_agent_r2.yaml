@@ -154,19 +154,19 @@ gates:
     - "phase7_test_traffic_vehicle_paint_location"
 
 input_contract:
-  phase7_config_sha256: "bcc659a3852508b70bde6bfb1b830b997c8502565bcff9b5765a5eb6f617041f"
+  phase7_config_sha256: "62a8206f6cb053ed6052c8de761987ad8f934e77d268b0c804eacb819a7f7d29"
   phase7_gold_sha256: "627ab0f65c1004722834fc8503f4909bfd5bfff9fadc82e5ca6efe3a15e89621"
   phase7_sealed_report_sha256: "94f6f037b953871ba16d16f062ab12da39a1ab0f38bab004dfdac9af061eb9cc"
   prior_phase7_5_gold_sha256: "f0d1786c8c06ea4c95265b26647b619306216a97c34e3d57f516be68183284f2"
   prior_phase7_5_sealed_report_sha256: "4bb53175038b6a04e4fcfe8a9158b582305f919179a4271d176e4d262397c10d"
   prior_phase7_5_final_report_sha256: "507d24273aea1d6d2e898df4b82fc6c32e7de67fecc8c835be3173d08863f9fa"
-  phase6_input_manifest_hash: "628f3707809f401db5501fb459224c61306cccd90fe00e1701b50163db22b3ab"
-  phase6_local_manifest_hash: "8b01bb8e0b548cb63c7530fe83c4240c63ecf1d61d54044c84ff62289364c853"
+  phase6_input_manifest_hash: "6394f9e448e32672b0a368228bb09f49f4aed85e8df2f7708910a1d0302e7049"
+  phase6_local_manifest_hash: "533590040e2a8cc947db9065a8864c0b8bc60dcec0a22c3609f2a4f723424634"
   database_content_hash: "b3074cb75e293eb27ea811457f4eedf2034a202023655dc591f06d997f6c8b1b"
   artifacts:
     neo4j_config:
       path: "poc/config/neo4j_import.yaml"
-      sha256: "ca014f5a4d9aea0c4eb44cc70323c8c01d403ea1993e946410c6bfe078531ae6"
+      sha256: "04a88c7f8064b3aad052e052b26ad14e77ea27dba429e378f27846b6227cd49d"
     embedding_config:
       path: "poc/config/embedding_text_policy.yaml"
       sha256: "c7c564fd817fc1d272356986e18f843c317c05910af88470675e707d193b2730"
@@ -178,7 +178,7 @@ input_contract:
       sha256: "cd7e7ce5bde4447c9fb036a736939bb60657cc70cb318723714e87104c13f4dc"
     retrieval_manifest:
       path: "build/poc/retrieval/retrieval_manifest.json"
-      sha256: "5fe4e0b429e47ab4f56aecd8b3192a52c623fb440c69523ed8da92626576183b"
+      sha256: "2f22707e64f79fb1d3afade93d3e91773dc8ea19ea87415bc02b3afb955282ca"
     phase7_gold_manifest:
       path: "poc/gold/phase7_smoke_qa_manifest.json"
       sha256: "c6d24fc511b46c1e3fadf6d1cb58da5b4c209b5af83aef6694ca48996c946e94"

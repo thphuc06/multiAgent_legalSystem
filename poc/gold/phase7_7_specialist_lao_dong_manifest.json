@@ -3,7 +3,7 @@
   "fixture_set_version": "2026-07-30.1",
   "gold_path": "poc/gold/phase7_7_specialist_lao_dong.yaml",
   "gold_sha256": "9363f117498c0a4a6d4f5884665957c155cb3c12fdcfe905a261a38622128785",
-  "config_sha256": "7be493910645329bcc943e5d3aafd45e54249e09827a88d17d24ffcf37b2a92b",
+  "config_sha256": "08f7ff95a651837a81b82050dc0ff3b6a71b1031e8eed7a35e730933b70af4e2",
   "fixture_count": 42,
   "dev_fixture_count": 18,
   "negative_fixture_count": 12,

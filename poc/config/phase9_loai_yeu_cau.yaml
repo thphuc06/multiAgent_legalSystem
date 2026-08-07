@@ -46,5 +46,5 @@ gates:
   sealed_execution_limit: 1
 
 input_contract:
-  phase7_7_config_sha256: "7be493910645329bcc943e5d3aafd45e54249e09827a88d17d24ffcf37b2a92b"
+  phase7_7_config_sha256: "08f7ff95a651837a81b82050dc0ff3b6a71b1031e8eed7a35e730933b70af4e2"
   phase8_5_final_report_sha256: "9a3db2351c97bb5b6175401a532fb22a91d0f95cbb3bb3b26117aa9aa21caa0b"
