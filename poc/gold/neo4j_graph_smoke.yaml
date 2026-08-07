@@ -115,7 +115,6 @@ fixtures:
     expected_direction: "outgoing"
     expected_temporal_ambiguities:
       - "dieu:153339:main:5:gap"
-      - "khoan:dieu:140152:main:49:3:gap"
       - "khoan:dieu:140152:main:5:10:gap"
       - "khoan:dieu:140152:main:5:11:gap"
       - "khoan:dieu:140152:main:5:1:gap"
@@ -148,7 +147,12 @@ fixtures:
       keeping every gap reachable from owner 5:3 itself (via hierarchy
       descendants of Dieu 5, and via 5:3's own DAN_CHIEU edge to 49:3's
       Dieu) per temporal_rules.yaml coverage (only 140152:main:5:3 is
-      covered).
+      covered). Updated 2026-08-07: bulk auto-extracted effective-date
+      coverage (8,342 entries, pattern-matched from each document's own
+      "hieu luc thi hanh" article) added a verified coverage entry for
+      khoan:dieu:140152:main:49:3 (hieu_luc_tu 2020-01-01, no conflicting
+      SUA_DOI/BAI_BO edge), so it is no longer an expected gap at
+      2021-01-01; removed from expected_temporal_ambiguities.
     structural_only: true
   - fixture_id: structural_chuyen_tiep
     split: test

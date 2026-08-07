@@ -4,7 +4,7 @@
 - Claim ceiling: `TECHNICAL_PASS`
 - PhienBan tagged: `11400`
 - Macro-F1: `1.0000`
-- Repeatability: `0.9861`
+- Repeatability: `0.9944`
 - Live/replay deterministic: `True`
 - Cross-domain power: `INCONCLUSIVE`
 

@@ -1,9 +1,9 @@
 {
-  "schema_version": "1.0",
-  "fixture_set_version": "2026-07-28.2",
   "fixture_count": 7,
-  "gold_sha256": "db2085708b1e5a83803417f18ef27adc7b991990fa895ec2abd0f68912a5b776",
-  "phase3_hash": "df9accd9fa22dc2b8b72e70897c37a5bab47125baf7406931fce34c15c832136",
-  "temporal_edges_sha256": "e93d5732923f9ad068086e1a7b8986328a66c952b9a0d71475e86879863cc965",
-  "independent_legal_signoff": false
+  "fixture_set_version": "2026-07-28.2",
+  "gold_sha256": "c3e7a1ce44a9a334b1f1e64f917216c32472c327dd69faa2f69d61a0619f30d9",
+  "independent_legal_signoff": false,
+  "phase3_hash": "29747dd0221b734f694bc8da722edb6ba826fdd19a5217303b6d9bf372d60596",
+  "schema_version": "1.0",
+  "temporal_edges_sha256": "5da9ae98b5423e38829f7e8cf9257010a83134904ff506a2d61190ddc71bd3f1"
 }

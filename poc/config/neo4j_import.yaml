@@ -142,10 +142,10 @@ expansion:
   - HUONG_DAN
   hierarchy_depth: 2
   legal_hops: 1
-  max_hierarchy_nodes: 300
-  max_direct_legal_edges: 50
+  max_hierarchy_nodes: 350
+  max_direct_legal_edges: 150
   max_document_bridge_edges: 20
-  max_expanded_nodes: 300
+  max_expanded_nodes: 400
 performance:
   import_index_max_minutes: 30
   measured_query_runs: 300
@@ -154,16 +154,16 @@ performance:
   cypher_p95_max_seconds: 2
   warm_end_to_end_max_hours: 4
 input_contract:
-  phase3_hash: df9accd9fa22dc2b8b72e70897c37a5bab47125baf7406931fce34c15c832136
+  phase3_hash: 29747dd0221b734f694bc8da722edb6ba826fdd19a5217303b6d9bf372d60596
   required_phase5_status: TECHNICAL_PASS
   required_phase5_performance_status: PASS
   artifacts:
     nodes_embedded:
       path: build/poc/nodes.embedded.jsonl
-      sha256: bf5526605d000440df2dbaff0f7c6bbec7978a2d2048ecf2136a05f0ead7f3ff
+      sha256: 355078a0bbcbaac535d774abc1639314680dfee2c9a2624e8b35807b7caec69b
     temporal_edges:
       path: build/poc/temporal/edges.temporal.jsonl
-      sha256: e93d5732923f9ad068086e1a7b8986328a66c952b9a0d71475e86879863cc965
+      sha256: 5da9ae98b5423e38829f7e8cf9257010a83134904ff506a2d61190ddc71bd3f1
     domain_tags:
       path: build/poc/tagging/domain_tags.jsonl
       sha256: 5bb7fbac71272f60f031eaf76074910491533b0163f75ff64dd71bc6977252ac
@@ -172,7 +172,7 @@ input_contract:
       sha256: eef57f7fea9f3c9fb29338f68985c69c7325717a0e4f3488dcbb212721fdb3c4
     embedding_input_manifest:
       path: build/poc/manifests/embedding_input_manifest.json
-      sha256: 1c67757123299f489a05f11e2f6ed6fd578f4751ffcbd625cbafca8d865075bd
+      sha256: cb77f7dc0ea910d16ad5bf6fc1edbdc21c2e2a87f5cbb21340e09d7908668eed
     model_manifest:
       path: build/poc/manifests/model_manifest.json
       sha256: 6736fb62dbc2f916f7ae95890689d349fc579c025720bb19eeb48d42abf48997
@@ -181,10 +181,10 @@ input_contract:
       sha256: 9674b8a1f44fabb84374e00ad3be237f6a3137cab9cc526df46907b72b088cfa
     exact_retrieval:
       path: build/poc/reports/retrieval_smoke_metrics.json
-      sha256: 392d3a06b0b08a8b2c34529be200b66a5626ca5ce8d1cc9b3b4162974262326c
+      sha256: 566bf809c1c8dd7e0dbbf100048d69317229a6484d539db090ec18aaba855af1
     embedding_config:
       path: poc/config/embedding_text_policy.yaml
-      sha256: c7c564fd817fc1d272356986e18f843c317c05910af88470675e707d193b2730
+      sha256: e64ff3c1f7259acc0a56abddb7960c2439c92012b72c47ad35109ff3181d4f5b
     domain_taxonomy:
       path: poc/config/domain_taxonomy.yaml
       sha256: b73a5b83c93f036645b93839e8456f9867a342484ad57610503c29d2b4006d0f
@@ -196,10 +196,10 @@ input_contract:
       sha256: d615f03994202807d45bb9467b4910744ff80dab640ea86bc389a1f67c745a57
     retrieval_gold_manifest:
       path: poc/gold/retrieval_queries_manifest.json
-      sha256: 2b8a2c535b1d83f52d39ca0361c082802f8abe5c1d0a5755a72bb8006a32cd28
+      sha256: 819e5fc0bf8d5e1ac48027b445933758812d5668d6d82637a30392a8298bd99d
     graph_smoke_gold:
       path: poc/gold/neo4j_graph_smoke.yaml
-      sha256: db2085708b1e5a83803417f18ef27adc7b991990fa895ec2abd0f68912a5b776
+      sha256: c3e7a1ce44a9a334b1f1e64f917216c32472c327dd69faa2f69d61a0619f30d9
     graph_smoke_gold_manifest:
       path: poc/gold/neo4j_graph_smoke_manifest.json
-      sha256: 62c2e18b4471fddb9e4338c59bee0f6f248ac22fb90a292399ee4c65d2c5a7e0
+      sha256: 619662f1ef3d683ecac3ca55c7c0dbf000c7278ccc2f3278e8fe5ca036545740

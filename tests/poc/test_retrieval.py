@@ -211,6 +211,7 @@ def test_filter_first_temporal_domain_dedupe_and_expired_nearest(
     dated = retriever.retrieve(
         RetrievalRequest(
             embedding=_unit_vector(0),
+            query_text="test query",
             domain=first_domain,
             as_of_date=date(2023, 1, 1),
             top_k=config.retrieval.top_k,
@@ -222,6 +223,7 @@ def test_filter_first_temporal_domain_dedupe_and_expired_nearest(
     undated = retriever.retrieve(
         RetrievalRequest(
             embedding=_unit_vector(0),
+            query_text="test query",
             domain=second_domain,
             as_of_date=None,
             top_k=config.retrieval.top_k,
@@ -232,6 +234,7 @@ def test_filter_first_temporal_domain_dedupe_and_expired_nearest(
     dated_with_only_unverified_versions = retriever.retrieve(
         RetrievalRequest(
             embedding=_unit_vector(0),
+            query_text="test query",
             domain=second_domain,
             as_of_date=date(2023, 1, 1),
             top_k=config.retrieval.top_k,

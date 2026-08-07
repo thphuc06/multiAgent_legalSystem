@@ -396,6 +396,7 @@ class Phase6RetrievalTools:
         return self._runtime.local.retrieve(
             RetrievalRequest(
                 embedding=vector,
+                query_text=query,
                 domain=domain,
                 as_of_date=parsed_date,
                 top_k=self._runtime.config.retrieval_top_k,
@@ -845,11 +846,7 @@ class RetrievalEvidenceSubgraph:
         candidate_seeds = hits[: self.config.retrieval_top_k]
         for rank, hit in enumerate(candidate_seeds, start=1):
             try:
-                hit_expansion = (
-                    expansion
-                    if hit in expanded_hits
-                    else self.tools.expand([hit], as_of_date=request.as_of_date)
-                )
+                hit_expansion = self.tools.expand([hit], as_of_date=request.as_of_date)
             except Exception:
                 continue
             packet = build_evidence_packet(

@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import functools
 import json
 import os
 import time
@@ -15,13 +16,20 @@ import numpy as np
 
 from legal_poc.errors import Neo4jPhaseError
 from legal_poc.io_utils import canonical_json_hash, sha256_file
+from legal_poc.lexical import LEXICAL_RRF_WEIGHT, bm25_rank, reciprocal_rank_fusion
 from legal_poc.models import DomainTaxonomy, EmbeddingConfig, Neo4jConfig
-from legal_poc.paths import PROJECT_ROOT, RETRIEVAL_DIR, ensure_output_directories
+from legal_poc.paths import (
+    HIERARCHY_DIR,
+    PROJECT_ROOT,
+    RETRIEVAL_DIR,
+    ensure_output_directories,
+)
 
 
 @dataclass(frozen=True)
 class RetrievalRequest:
     embedding: Sequence[float]
+    query_text: str
     domain: str
     as_of_date: date | None
     top_k: int
@@ -316,7 +324,9 @@ def validate_local_exact_artifacts(
 
 
 class LocalExactRetriever:
-    """Authoritative filter-first vectorized cosine retrieval."""
+    """Authoritative filter-first vectorized cosine retrieval, fused with a
+    plain BM25 lexical score via Reciprocal Rank Fusion so exact numeric
+    phrases stay competitive against dense-embedding vocabulary confusion."""
 
     def __init__(
         self,
@@ -343,6 +353,7 @@ class LocalExactRetriever:
             )
             for domain in sorted(self.allowed_domains)
         }
+        self.raw_text_by_owner = load_owner_raw_text()
 
     def retrieve(self, request: RetrievalRequest) -> list[RetrievalHit]:
         if request.domain not in self.allowed_domains:
@@ -376,15 +387,22 @@ class LocalExactRetriever:
             return []
         row_numbers = np.asarray(candidate_rows, dtype=np.int64)
         scores = np.asarray(self.matrix[row_numbers] @ vector, dtype=np.float32)
+        fused_scores = fuse_dense_and_lexical(
+            request.query_text,
+            candidate_rows,
+            scores,
+            metadata=self.metadata,
+            raw_text_by_owner=self.raw_text_by_owner,
+        )
         hits = [
             RetrievalHit(
                 dieu_id=self.metadata[row_number]["dieu_id"],
                 owner_id=self.metadata[row_number]["owner_id"],
                 version_id=self.metadata[row_number]["version_id"],
                 source_doc_name=self.metadata[row_number]["source_doc_name"],
-                score=float(score),
+                score=fused_scores[self.metadata[row_number]["version_id"]],
             )
-            for row_number, score in zip(candidate_rows, scores, strict=True)
+            for row_number in candidate_rows
         ]
         best: dict[str, RetrievalHit] = {}
         for hit in sorted(hits, key=hit_sort_key):
@@ -436,6 +454,53 @@ def validate_request_vector(
 
 def hit_sort_key(hit: RetrievalHit) -> tuple[float, str, str]:
     return (-hit.score, hit.dieu_id, hit.version_id)
+
+
+@functools.cache
+def load_owner_raw_text() -> dict[str, str]:
+    """Load Dieu/Khoan/Diem raw_text keyed by owner_id, for BM25 lexical scoring.
+
+    Cached process-wide: nodes.base.jsonl is tens of MB and unchanged for the
+    lifetime of a run, so re-parsing it per retriever instance is wasteful.
+    """
+
+    lookup: dict[str, str] = {}
+    for row in read_jsonl(HIERARCHY_DIR / "nodes.base.jsonl"):
+        if row["node_type"] in ("Dieu", "Khoan", "Diem"):
+            lookup[row["id"]] = row["raw_text"]
+    return lookup
+
+
+def fuse_dense_and_lexical(
+    query_text: str,
+    candidate_rows: Sequence[int],
+    dense_scores: np.ndarray,
+    *,
+    metadata: Sequence[Mapping[str, Any]],
+    raw_text_by_owner: Mapping[str, str],
+) -> dict[str, float]:
+    """Fuse dense cosine ranking with a BM25 lexical ranking via RRF.
+
+    Keyed by version_id so a stable tie-break (dieu_id, version_id) survives
+    the fusion; both rankings cover the exact same candidate set, so this
+    never introduces or drops a candidate versus pure dense scoring.
+    """
+
+    version_ids = [metadata[row_number]["version_id"] for row_number in candidate_rows]
+    dense_rank = [
+        version_id
+        for _, version_id in sorted(
+            zip((-float(score) for score in dense_scores), version_ids, strict=True)
+        )
+    ]
+    lexical_corpus = {
+        metadata[row_number]["version_id"]: raw_text_by_owner.get(
+            metadata[row_number]["owner_id"], ""
+        )
+        for row_number in candidate_rows
+    }
+    lexical_rank = bm25_rank(query_text, lexical_corpus)
+    return reciprocal_rank_fusion(dense_rank, lexical_rank, weights=[1.0, LEXICAL_RRF_WEIGHT])
 
 
 def hits_as_rows(hits: Sequence[RetrievalHit]) -> list[dict[str, Any]]:

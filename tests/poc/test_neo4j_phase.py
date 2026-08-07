@@ -725,6 +725,7 @@ def test_retrieval_dedupes_with_stable_tie_break(config: Neo4jConfig) -> None:
     results = retriever.retrieve_ann_shadow(
         RetrievalRequest(
             embedding=vector,
+            query_text="test query",
             domain="lao_dong",
             as_of_date=date(2025, 1, 1),
             top_k=config.retrieval.top_k,

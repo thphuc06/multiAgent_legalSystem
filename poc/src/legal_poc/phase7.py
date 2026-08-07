@@ -969,6 +969,7 @@ class Phase7Runtime:
             )
             request = RetrievalRequest(
                 embedding=vector,
+                query_text=query.text,
                 domain=query.domain,
                 as_of_date=parsed_date,
                 top_k=self.config.retrieval_top_k,

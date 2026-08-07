@@ -43,12 +43,14 @@ from legal_poc.paths import (
     REPORT_DIR,
     TEMPORAL_DIR,
 )
+from legal_poc.lexical import LEXICAL_RRF_WEIGHT, bm25_rank, reciprocal_rank_fusion
 from legal_poc.retrieval import (
     LocalExactRetriever,
     RetrievalHit,
     RetrievalRequest,
     hit_sort_key,
     hits_as_rows,
+    load_owner_raw_text,
 )
 from legal_poc.temporal_query import evaluate_query
 
@@ -1571,6 +1573,7 @@ class Neo4jRetriever:
         self.taxonomy = taxonomy
         self.preflight = preflight
         self.store = store
+        self.raw_text_by_owner = load_owner_raw_text()
 
     def retrieve_ann_shadow(
         self,
@@ -1744,6 +1747,17 @@ class Neo4jRetriever:
                 "dated_required_status": self.config.retrieval.dated_required_status,
             },
         )
+        dense_rank = [
+            row["version_id"]
+            for row in sorted(rows, key=lambda item: (-float(item["score"]), item["version_id"]))
+        ]
+        lexical_corpus = {
+            row["version_id"]: self.raw_text_by_owner.get(row["owner_id"], "") for row in rows
+        }
+        lexical_rank = bm25_rank(request.query_text, lexical_corpus)
+        fused_scores = reciprocal_rank_fusion(
+            dense_rank, lexical_rank, weights=[1.0, LEXICAL_RRF_WEIGHT]
+        )
         best: dict[str, RetrievalHit] = {}
         for row in rows:
             hit = RetrievalHit(
@@ -1751,7 +1765,7 @@ class Neo4jRetriever:
                 owner_id=row["owner_id"],
                 version_id=row["version_id"],
                 source_doc_name=row["source_doc_name"],
-                score=float(row["score"]),
+                score=fused_scores[row["version_id"]],
             )
             current = best.get(hit.dieu_id)
             if current is None or hit_sort_key(hit) < hit_sort_key(current):
@@ -2076,6 +2090,7 @@ def _request_for_query(
 ) -> RetrievalRequest:
     return RetrievalRequest(
         embedding=vector,
+        query_text=query.text,
         domain=query.domain,
         as_of_date=date.fromisoformat(query.as_of_date) if query.as_of_date else None,
         top_k=config.retrieval.top_k,

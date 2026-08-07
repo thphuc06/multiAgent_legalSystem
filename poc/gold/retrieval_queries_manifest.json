@@ -1,5 +1,5 @@
 {
-  "config_sha256": "c7c564fd817fc1d272356986e18f843c317c05910af88470675e707d193b2730",
+  "config_sha256": "e64ff3c1f7259acc0a56abddb7960c2439c92012b72c47ad35109ff3181d4f5b",
   "dev_count": 9,
   "document_group_split": true,
   "gold_sha256": "d615f03994202807d45bb9467b4910744ff80dab640ea86bc389a1f67c745a57",
@@ -10,7 +10,7 @@
     "lao_dong": 5
   },
   "maximum_claim": "TECHNICAL_PASS",
-  "phase3_hash": "df9accd9fa22dc2b8b72e70897c37a5bab47125baf7406931fce34c15c832136",
+  "phase3_hash": "29747dd0221b734f694bc8da722edb6ba826fdd19a5217303b6d9bf372d60596",
   "query_count": 15,
   "schema_version": "1.0",
   "sealed_test_used_for_tuning": false,

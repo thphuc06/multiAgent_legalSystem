@@ -1,5 +1,5 @@
 schema_version: '1.0'
-template_sha256: 6a24f5ae57b509d1c3bbc286eb3deffb49842ae002bca1b7090ed70f0a1169d6
+template_sha256: 2d897119a0ae485dc2e7c41922ea7e20a00ab5cc78476ee6046d95dcc4a90f95
 independent_legal_signoff: false
 decisions:
 - node_id: phien_ban:dieu:132982:main:1:132982:c80d1c32abe7

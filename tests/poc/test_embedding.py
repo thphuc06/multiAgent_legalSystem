@@ -251,6 +251,7 @@ def test_exact_retrieval_applies_domain_and_half_open_temporal_filter() -> None:
         {},
         _query(date="2022-01-01"),
         config,
+        raw_text_by_owner={},
     )
     undated = exact_retrieve(
         query_vector,
@@ -260,6 +261,7 @@ def test_exact_retrieval_applies_domain_and_half_open_temporal_filter() -> None:
         {},
         _query(),
         config,
+        raw_text_by_owner={},
     )
 
     assert [row["version_id"] for row in dated] == ["new"]
@@ -306,6 +308,7 @@ def test_exact_retrieval_maps_khoan_to_dieu_dedupes_and_tie_breaks() -> None:
         build_owner_to_dieu(edges),
         _query(),
         config,
+        raw_text_by_owner={},
     )
 
     assert [row["dieu_id"] for row in rows] == ["dieu:shared", "dieu:other"]

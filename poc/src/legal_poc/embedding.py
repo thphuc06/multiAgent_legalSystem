@@ -25,6 +25,7 @@ import numpy as np
 
 from legal_poc.errors import EmbeddingBuildError, EmbeddingValidationError
 from legal_poc.io_utils import canonical_json_hash, sha256_file, utc_now_iso
+from legal_poc.lexical import LEXICAL_RRF_WEIGHT, bm25_rank, reciprocal_rank_fusion
 from legal_poc.models import (
     DomainTaxonomy,
     EmbeddingCandidateConfig,
@@ -50,6 +51,7 @@ from legal_poc.paths import (
     TOKEN_BOUNDARY_GOLD_PATH,
     ensure_output_directories,
 )
+from legal_poc.retrieval import load_owner_raw_text
 
 RuntimeName = Literal["baseline", "latest"]
 RunSlot = Literal["primary", "repeat"]
@@ -1037,6 +1039,7 @@ def evaluate_runtime_retrieval(
     versions = {row["id"]: row for row in phase["versions"]}
     tags = {row["node_id"]: row["labels"] for row in phase["tags"]}
     owner_to_dieu = build_owner_to_dieu(phase["edges"])
+    raw_text_by_owner = load_owner_raw_text()
     selected = [query for query in gold.queries if split == "all" or query.split == split]
     rows = []
     per_domain: dict[str, Counter[str]] = {
@@ -1052,6 +1055,7 @@ def evaluate_runtime_retrieval(
             owner_to_dieu,
             query,
             config,
+            raw_text_by_owner=raw_text_by_owner,
         )
         hit = any(row["dieu_id"] == query.expected_dieu_id for row in results)
         expected_result = next(
@@ -1150,6 +1154,8 @@ def exact_retrieve(
     owner_to_dieu: dict[str, str],
     query: RetrievalQuery,
     config: EmbeddingConfig,
+    *,
+    raw_text_by_owner: dict[str, str],
 ) -> list[dict[str, Any]]:
     scored = [(node_id, float(np.dot(query_vector, vector))) for node_id, vector in vectors.items()]
     eligible: list[dict[str, Any]] = []
@@ -1172,6 +1178,17 @@ def exact_retrieve(
                 "score": score,
             }
         )
+    dense_rank = [
+        row["version_id"]
+        for row in sorted(eligible, key=lambda item: (-item["score"], item["version_id"]))
+    ]
+    lexical_corpus = {
+        row["version_id"]: raw_text_by_owner.get(row["owner_id"], "") for row in eligible
+    }
+    lexical_rank = bm25_rank(query.text, lexical_corpus)
+    fused_scores = reciprocal_rank_fusion(dense_rank, lexical_rank, weights=[1.0, LEXICAL_RRF_WEIGHT])
+    for row in eligible:
+        row["score"] = fused_scores[row["version_id"]]
     best: dict[str, dict[str, Any]] = {}
     for row in sorted(
         eligible,
@@ -1561,6 +1578,7 @@ def _runtime_top5_overlap(
     versions = {row["id"]: row for row in phase["versions"]}
     tags = {row["node_id"]: row["labels"] for row in phase["tags"]}
     owner_to_dieu = build_owner_to_dieu(phase["edges"])
+    raw_text_by_owner = load_owner_raw_text()
     runtime_data = {}
     for runtime in ("baseline", "latest"):
         run_dir = EMBEDDING_DIR / "runs" / runtime / "primary"
@@ -1583,6 +1601,7 @@ def _runtime_top5_overlap(
                 owner_to_dieu,
                 query,
                 config,
+                raw_text_by_owner=raw_text_by_owner,
             )
             result_sets.append({row["dieu_id"] for row in rows})
         scores.append(top_k_set_overlap(result_sets[0], result_sets[1]))
