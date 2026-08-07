@@ -115,8 +115,6 @@ fixtures:
     expected_direction: "outgoing"
     expected_temporal_ambiguities:
       - "dieu:153339:main:5:gap"
-      - "khoan:dieu:140152:main:11:8:gap"
-      - "khoan:dieu:140152:main:11:9:gap"
       - "khoan:dieu:140152:main:49:3:gap"
       - "khoan:dieu:140152:main:5:10:gap"
       - "khoan:dieu:140152:main:5:11:gap"
@@ -129,22 +127,28 @@ fixtures:
       - "khoan:dieu:140152:main:5:8:gap"
       - "khoan:dieu:140152:main:5:9:gap"
       - "khoan:dieu:140152:main:74:2:gap"
-      - "khoan:dieu:140152:main:74:3:gap"
       - "khoan:dieu:140152:main:74:4:gap"
-      - "khoan:dieu:140152:main:74:5:gap"
-      - "khoan:dieu:140152:main:82:1:gap"
       - "khoan:dieu:173920:main:54:1:gap"
     provenance: >
-      Claude-session-2026-08-06, corrected 2026-08-07. Phase 2 edge plus
-      Phase 3 verified half-open interval; related owner is an expected
-      temporal gap at 2021-01-01. The original single-entry list only
-      covered the DAN_CHIEU target (49:3); it predates the fix that made
-      is_seed_related also count nodes reached via expansion.paths (not
-      just hierarchy descendants of the seed dieu_id), which now
-      correctly surfaces every reachable provision (via the seed's own
-      Dieu 5, its second legal hop, and the DAN_CHIEU target's Dieu 49)
-      that has no verified dated PhienBan for 2021-01-01, per
-      temporal_rules.yaml coverage (only 140152:main:5:3 is covered).
+      Claude-session-2026-08-06, corrected 2026-08-07, re-narrowed
+      2026-08-07. Phase 2 edge plus Phase 3 verified half-open interval;
+      related owner is an expected temporal gap at 2021-01-01. The
+      original single-entry list only covered the DAN_CHIEU target
+      (49:3); a same-day fix made is_seed_related also count nodes
+      reached via expansion.paths, but that first version counted paths
+      from ANY khoan under the seed's Dieu (not just the cited khoan),
+      pulling in gaps from unrelated sibling clauses' own DAN_CHIEU edges
+      (11:8/9, 74:3/5, 82:1) that have nothing to do with owner 5:3. Found
+      live: this same over-broad matching caused a real dated lao_dong
+      specialist query (Dieu 34 Khoan 1) to abstain on gaps from sibling
+      Khoan 34:2..34:11's own unrelated cross-references. Narrowed
+      is_seed_related to only follow a direct_legal path whose via-node
+      (resolved through point_owners for Diem) is one of the actual seed
+      hits' own owner_id, dropping the sibling-Khoan-edge noise while
+      keeping every gap reachable from owner 5:3 itself (via hierarchy
+      descendants of Dieu 5, and via 5:3's own DAN_CHIEU edge to 49:3's
+      Dieu) per temporal_rules.yaml coverage (only 140152:main:5:3 is
+      covered).
     structural_only: true
   - fixture_id: structural_chuyen_tiep
     split: test

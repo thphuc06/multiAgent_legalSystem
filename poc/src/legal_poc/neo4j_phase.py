@@ -2013,8 +2013,14 @@ class Neo4jRetriever:
             hit.dieu_id if hasattr(hit, "dieu_id") and hit.dieu_id else hit.owner_id
             for hit in seed_hits
         }
+        seed_owner_ids = {hit.owner_id for hit in seed_hits}
         for path in paths:
-            seed_provision_prefixes.update(path["node_ids"])
+            node_ids = path["node_ids"]
+            if path["kind"] == "direct_legal" and len(node_ids) == 3:
+                via_owner = point_owners.get(node_ids[1], node_ids[1])
+                if via_owner not in seed_owner_ids:
+                    continue
+            seed_provision_prefixes.update(node_ids)
         for owner_id in sorted(owner_ids):
             matches = versions_by_owner.get(owner_id, [])
             if as_of_date is not None and len(matches) != 1:

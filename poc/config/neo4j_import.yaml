@@ -199,7 +199,7 @@ input_contract:
       sha256: 2b8a2c535b1d83f52d39ca0361c082802f8abe5c1d0a5755a72bb8006a32cd28
     graph_smoke_gold:
       path: poc/gold/neo4j_graph_smoke.yaml
-      sha256: a9f11729027844e5acb69170d1368c96ed8952ce4012d142209e74c5a928c661
+      sha256: db2085708b1e5a83803417f18ef27adc7b991990fa895ec2abd0f68912a5b776
     graph_smoke_gold_manifest:
       path: poc/gold/neo4j_graph_smoke_manifest.json
-      sha256: 946ad186358b3f240e10a6049dcc158464f154ae9ff1df9b9536e5cb38488f8c
+      sha256: 62c2e18b4471fddb9e4338c59bee0f6f248ac22fb90a292399ee4c65d2c5a7e0
