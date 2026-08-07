@@ -1440,6 +1440,23 @@ coverage:
     thuc te nao tro vao no.
 
     '
+- coverage_id: lao_dong_khoan_dieu_139264_main_9_2
+  owner_id: khoan:dieu:139264:main:9:2
+  source_doc_name: '139264'
+  hieu_luc_tu: '2021-01-01'
+  hieu_luc_den: null
+  temporal_status: verified
+  source_ids:
+  - bo_luat_lao_dong_2019
+  note: 'Claude-session-2026-08-07. WP5 live-verification follow-up: Dieu 9 co
+    2 khoan (9:1 da co coverage tu Phase 3, 9:2 la khoan con lai), them coverage
+    cho 9:2 de co 1 Dieu "sach hoan toan" (khong con gap tu khoan anh em) phuc
+    vu demo song end-to-end. Cung mot Bo luat Lao dong 45/2019/QH14 hieu luc tu
+    01/01/2021 (vanban.chinhphu.vn docid=198540), cung mot dieu voi 9:1. Da
+    kiem tra: khong co canh SUA_DOI/BAI_BO nao tro vao khoan:dieu:139264:main:9:2
+    trong corpus hien tai (kiem tra truc tiep qua Neo4j).
+
+    '
 - coverage_id: lao_dong_khoan_dieu_139264_main_90_2
   owner_id: khoan:dieu:139264:main:90:2
   source_doc_name: '139264'
