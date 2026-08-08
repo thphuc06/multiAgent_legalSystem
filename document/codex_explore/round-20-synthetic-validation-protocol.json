@@ -1,0 +1,97 @@
+{
+  "schema_version": "20.0",
+  "status": "PREREGISTERED_BEFORE_AUTHOR_OUTPUT",
+  "scientific_label": "SYNTHETIC_FROZEN_POC_HOLDOUT",
+  "candidate": {
+    "name": "body_title_colbert_bm25_consensus_swap",
+    "round18_design_hash": "17dd217907e5529f26220c10bd4789bdedd7a1d0c3a5f107d21a1c969b6ee234",
+    "parent": "round16_authority_unique_dieu_colbert",
+    "mechanism_frozen_before_query_generation": true,
+    "retuning_after_query_generation": false,
+    "chunking_change": false,
+    "dense_embedding_change": false
+  },
+  "generation": {
+    "seed": 2026080820,
+    "authors": [
+      "author_dat_dai",
+      "author_giao_thong",
+      "author_lao_dong"
+    ],
+    "authors_are_isolated_from_repo_gold_reports_and_retrieval": true,
+    "candidate_rows_per_domain": 64,
+    "selected_rows_per_domain": 40,
+    "source_type": "synthetic_isolated_author",
+    "real_consultation_claim": false,
+    "selection": {
+      "exposed_semantic_cosine_reject_at_or_above": 0.92,
+      "selected_intra_domain_cosine_reject_at_or_above": 0.94,
+      "shared_token_span_reject_at_or_above": 8,
+      "order": "sha256(seed, domain, local_id, normalized_text)",
+      "threshold_sweep": false,
+      "short_quota_rule": "regenerate the affected complete author batch; never relax a threshold"
+    }
+  },
+  "holdout": {
+    "queries": 120,
+    "domain_quota": {
+      "dat_dai": 40,
+      "giao_thong": 40,
+      "lao_dong": 40
+    },
+    "naturalistic_synthetic": {
+      "queries": 72,
+      "per_domain": 24
+    },
+    "diagnostic_challenge": {
+      "queries": 48,
+      "per_domain": 16,
+      "per_domain_cells": {
+        "cross_document_repeated_phrase_title_governs": 4,
+        "cross_document_repeated_phrase_body_governs_negative_control": 4,
+        "same_document_precise_numeric_khoan": 2,
+        "dated_or_version_sensitive": 2,
+        "missing_or_duplicate_title_fallback": 2,
+        "generic_scope_negative_control": 2
+      }
+    },
+    "target_disjointness": "all grade-3 owner_id/version_id pairs absent from the existing 96 rankable records",
+    "document_novelty": "at least 50 percent of primary target documents per domain absent from existing gold target documents"
+  },
+  "assessment": {
+    "assessors": 2,
+    "adjudicator": 1,
+    "pool_depth_per_system": 20,
+    "pool_systems": [
+      "bm25",
+      "dense_bge_m3",
+      "global_rrf",
+      "round10_authority_hierarchy",
+      "round16_authority_unique_dieu_colbert",
+      "body_title_colbert_bm25_consensus_swap"
+    ],
+    "rank_score_system_identity_hidden": true,
+    "all_pool_items_judged": true,
+    "manual_or_independent_authority_recall_required": true
+  },
+  "acceptance": {
+    "exact_regressions": 0,
+    "new_dated_version_failures": 0,
+    "top5_dieu_set_changes": 0,
+    "minimum_candidate_only_exact_wins": 6,
+    "minimum_naturalistic_exact_wins": 1,
+    "maximum_mcnemar_p": 0.05,
+    "positive_mean_mrr_delta": true,
+    "maximum_mrr_randomization_p": 0.05,
+    "recall_at_5_may_decrease": false,
+    "deterministic_repetitions": 3,
+    "maximum_candidate_p95_seconds": 0.25,
+    "maximum_candidate_to_global_rrf_p95_ratio": 1.1
+  },
+  "decisions": [
+    "BLIND_PASS_ELIGIBLE_FOR_USER_IMPLEMENTATION_REVIEW",
+    "INCONCLUSIVE_NO_DEMONSTRATED_BENEFIT",
+    "BLIND_FAIL_NEW_MECHANISM_CLASS_REQUIRED"
+  ],
+  "stop_rule": "one final score only; no query, qrel, threshold or candidate changes after observing retrieval results"
+}

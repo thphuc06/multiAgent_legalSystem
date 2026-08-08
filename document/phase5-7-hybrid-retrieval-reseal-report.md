@@ -195,7 +195,10 @@ a complete, honest record: `status: NO_GO_PHASE_8`,
 deliberately not re-sealed on top of this known limitation** (user
 decision, explicit).
 
-## 6. Open items for a future, separate session
+## 6. Open items at the time of the original report
+
+Current research status is appended in §8; this list is retained as the
+historical handoff state rather than rewritten after seeing later evidence.
 
 1. Fix the BM25 mis-citation class of error without touching the sealed
    Phase 7 test again — e.g. scoping BM25 candidates to the query's own
@@ -224,3 +227,107 @@ decision, explicit).
   `test_retrieval_agent.py`
 - `document/phase3-completion-report.md`, `document/phase4-completion-report.md`
   (auto-updated hashes from the rebuilds above)
+
+## 8. Post-report update: retrieval research and blind gate
+
+On 2026-08-08, a research-only sequence of 19 preregistered rounds investigated
+the failure class in §5. Runtime retrieval, chunking, promoted dense embeddings,
+config, gold fixtures and every sealed state/report remained unchanged; no
+`--action sealed` command was invoked.
+
+The strongest frozen parent from Round 16 combines typed authority/status/
+hierarchy arbitration, ten unique-Điều candidates and exact BGE-M3 ColBERT
+MaxSim with one GPU-to-host transfer. It reached 71/77 exact top-1 and 77/77
+Điều@5 on dev with zero protected regression, deterministic output and p95
+1.0455x global RRF. Its one-way test was honestly rejected: 83/96 exact,
+92/96 Điều@5 and two dated-version failures on the combined exposed set.
+
+Round 18 added a boolean, top-five-preserving title/body consensus rule: a
+top-1 swap is possible only when body ColBERT, title-only ColBERT and positive
+title-only BM25 nominate the same Điều, while identity/verified/hierarchy
+decisions stay locked. It was a safe no-op on all 77 dev queries and p95 was
+1.0217x global RRF. On the already-exposed regression set it changed exactly
+the original labor query and restored the complete expected Điều 26 owner and
+version. This is causal confirmation, not unbiased acceptance evidence.
+
+Round 19 therefore froze an external blind-validation protocol instead of
+implementing Round 18. The holdout contract is 120 private queries, balanced
+across the three domains and naturalistic/diagnostic strata, with independent
+topic authors, two legal assessors, a third adjudicator and an evaluator. The
+workflow has two irreversible seals: questions are frozen before a randomized
+rank/score/system-hidden assessment pool is generated; qrels are frozen after
+assessment and before three final ranking repetitions. Retrieval actions cannot
+read qrels, and final scoring can run only once.
+
+The executable handoff is frozen as bundle
+`38e036964e8070d3ce28d9d0cdd63ea9da190005323d8550d1d4dc3080ec4b14`
+in `poc/scripts/blind_retrieval_evaluator_manifest.json`. Its self-test covers a
+statistical pass and a safety failure; the dedicated evaluator tests are green.
+Full research reports, protocol and authoring guide are under
+`document/codex_explore/`.
+
+Decision at this update: **do not integrate retrieval yet**. A separate legal/
+evaluator role must create and run the private holdout outside this repository.
+Only `BLIND_PASS_ELIGIBLE_FOR_USER_IMPLEMENTATION_REVIEW` makes the mechanism
+eligible for a later implementation decision. The stale vehicle-paint fixture
+and Phase 7→14.5 reseal cascade remain pending until that decision. No
+rechunking or dense re-embedding is proposed by the current candidate.
+
+## 9. Round 20 synthetic holdout attempt: inconclusive before scoring
+
+With explicit POC approval, three isolated synthetic topic-author roles created
+192 candidate questions outside the repository. A preregistered deterministic
+selector sealed 120 questions (40/domain; 72 naturalistic, 48 diagnostic) at
+query package ID
+`7706bdc94f3e0ba22ecc576212af6a8996f0d06a458ef23aaca0771d86bcc631`.
+This package is explicitly synthetic and is not represented as anonymized real
+consultations or expert-human ground truth.
+
+The frozen six-system evaluator produced a rank/score/system-hidden assessment
+pool of 4,397 items, ID
+`7be9c395f41f5dfe529a19b977352bf8c2d801103c52f935a729d610bd93da4f`.
+Automated qrel annotation then failed to sustain valid structured output. After
+four pre-label transport amendments, v5 wrote one assessor-A row and failed
+repeatedly on the next query. The protocol was not modified after the first
+valid row; assessor B, adjudication, qrel sealing, final repetitions and the
+one-time scorer were not run.
+
+Decision: `INCONCLUSIVE_ANNOTATION_EXECUTION_FAILURE`. This is neither a pass
+nor a measured retrieval failure, and Round 18 remains ineligible for
+integration. The valid next step is fixed-tool human legal assessment of the
+already frozen query/pool, or a separately preregistered automated-annotation
+round with new assessor identities. Runtime, config, gold, fixture, chunking,
+embeddings and sealed artifacts remain unchanged. Detailed audit:
+`document/codex_explore/round-20.md`.
+
+## 10. Round 21 DeepSeek qrel pilot: execution failure before qrels
+
+Round 21 preregistered a new `API_ASSISTED_SYNTHETIC_PILOT` over the unchanged
+Round-20 query package and hidden pool. It used only `deepseek-v4-flash` with
+thinking disabled, JSON object output, temperature zero and no Ollama/Qwen
+fallback or repository cache. Candidate IDs were replaced by deterministic
+per-role `cNNN` keys and positive judgments by a grade-map object; the manifest
+does not fabricate a model digest/seed or claim official reproducibility.
+
+The frozen synthetic evaluator bundle first reverified at
+`34d72c481a34e2afe6ab266c2a6d07b5fae79dfacc4a30ebd72e3ec0401a80b4`.
+Unit tests passed and a live 42-candidate non-legal transport smoke succeeded.
+The subsequent annotation freeze ID was
+`23471b1da871ddd80fc843f5eb9bd1efa45f71e3a65f30619f94120b0f5a0ecd`,
+pinning the original query/pool hashes, runner, contract, prompts, schemas,
+roles, candidate-order seeds, timeout, retry policy and output limits before
+real labeling.
+
+Assessor A then wrote 44/120 valid rows. The next request returned HTTP 200 but
+failed the frozen semantic schema validator on all three identical attempts.
+Because at least one real row existed and this request's preregistered retry
+budget was exhausted, the execution stopped without changing or resuming the
+protocol. Assessor B, adjudication, qrel construction, frozen evaluator
+validation, private seal, three final ranking repetitions and the one-time
+score were not run.
+
+Decision: `ANNOTATION_EXECUTION_FAILURE`. This is not a retrieval pass/fail,
+not expert-human blind validation and not authority to implement Round 18 or
+reseal Phase 7. Human legal validation remains required. Runtime retrieval,
+config, query, pool, gold, corpus, embeddings and sealed artifacts were not
+changed; detailed audit: `document/codex_explore/round-21.md`.

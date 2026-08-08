@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0",
+  "status": "PUBLIC_PROTOCOL_FROZEN_BEFORE_PRIVATE_HOLDOUT",
+  "candidate": {
+    "name": "body_title_colbert_bm25_consensus_swap",
+    "round18_design_hash": "17dd217907e5529f26220c10bd4789bdedd7a1d0c3a5f107d21a1c969b6ee234",
+    "parent": "round16_authority_unique_dieu_colbert",
+    "latency_control": "global_rrf",
+    "chunking_change": false,
+    "dense_embedding_change": false
+  },
+  "role_separation": {
+    "development_role": "freezes public bundle and receives no private queries/qrels before final decision",
+    "topic_author_role": "writes questions without retrieval outputs or statute wording",
+    "assessor_roles": 2,
+    "adjudicator_roles": 1,
+    "evaluator_role": "owns private package outside repository and runs the frozen bundle"
+  },
+  "holdout": {
+    "queries": 120,
+    "domain_quota": {
+      "dat_dai": 40,
+      "giao_thong": 40,
+      "lao_dong": 40
+    },
+    "naturalistic_core": {
+      "queries": 72,
+      "per_domain": 24,
+      "minimum_deidentified_consultations": 36
+    },
+    "diagnostic_challenge": {
+      "queries": 48,
+      "per_domain": 16,
+      "per_domain_cells": {
+        "cross_document_repeated_phrase_title_governs": 4,
+        "cross_document_repeated_phrase_body_governs_negative_control": 4,
+        "same_document_precise_numeric_khoan": 2,
+        "dated_or_version_sensitive": 2,
+        "missing_or_duplicate_title_fallback": 2,
+        "generic_scope_negative_control": 2
+      }
+    },
+    "target_disjointness": "all grade-3 owner_id/version_id pairs absent from existing 96 rankable gold records",
+    "document_novelty": "at least 50 percent of primary target documents per domain absent from existing gold target documents"
+  },
+  "qrels": {
+    "grades": {
+      "3": "primary governing authority",
+      "2": "jointly necessary or direct support",
+      "1": "useful context",
+      "0": "not relevant"
+    },
+    "minimum_assessors": 2,
+    "all_disagreements_adjudicated": true,
+    "all_retrieved_top5_judged": true,
+    "positive_evidence_required": true,
+    "pool_depth_per_system": 20,
+    "pool_systems": [
+      "bm25",
+      "dense_bge_m3",
+      "global_rrf",
+      "round10_authority_hierarchy",
+      "round16_authority_unique_dieu_colbert",
+      "body_title_colbert_bm25_consensus_swap"
+    ],
+    "manual_legal_recall_required": true
+  },
+  "workflow": {
+    "private_location": "outside repository",
+    "query_seal_before_retrieval_pool": true,
+    "assessment_pool": "top20 per system, deduplicated and randomized with rank, score and system identity removed",
+    "qrel_seal_after_assessment_pool": true,
+    "qrels_parsed_by_retrieval_actions": false,
+    "qrel_bytes_hashed_for_seal_integrity": true,
+    "final_ranking_repetitions": 3,
+    "final_score_actions": 1
+  },
+  "statistics": {
+    "primary": "two-sided exact McNemar on grade-3 owner/version top1",
+    "ranking": "two-sided paired randomization with 100000 fixed-seed flips",
+    "effect_interval": "paired bootstrap 95 percent with 10000 resamples",
+    "minimum_candidate_only_wins_with_zero_losses": 6
+  },
+  "acceptance": {
+    "exact_regressions": 0,
+    "new_dated_version_failures": 0,
+    "top5_dieu_set_changes": 0,
+    "minimum_candidate_only_exact_wins": 6,
+    "minimum_naturalistic_exact_wins": 1,
+    "maximum_mcnemar_p": 0.05,
+    "positive_mean_mrr_delta": true,
+    "maximum_mrr_randomization_p": 0.05,
+    "recall_at_5_may_decrease": false,
+    "deterministic_repetitions": 3,
+    "maximum_candidate_p95_seconds": 0.25,
+    "maximum_candidate_to_global_rrf_p95_ratio": 1.1
+  },
+  "decision_states": [
+    "BLIND_PASS_ELIGIBLE_FOR_USER_IMPLEMENTATION_REVIEW",
+    "INCONCLUSIVE_NO_DEMONSTRATED_BENEFIT",
+    "BLIND_FAIL_NEW_MECHANISM_CLASS_REQUIRED"
+  ],
+  "stop_rule": "one final score only; any modified candidate requires a new private holdout"
+}
