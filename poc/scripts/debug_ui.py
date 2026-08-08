@@ -1,4 +1,4 @@
-"""Streamlit Multi-Agent Debug & Testing Studio (Phases 7.7 to 14)
+"""Streamlit Multi-Agent Debug & Testing Studio (Phases 7.7 to 15)
 
 Drive a real Vietnamese legal query through the complete multi-agent pipeline:
 1. Phase 14 Triage Router & Emergency Crisis Detector (Pre-LLM 0ms hotline emergency check + multi-label domain tagging)
@@ -7,6 +7,7 @@ Drive a real Vietnamese legal query through the complete multi-agent pipeline:
 4. Phase 13 Sufficiency & Initial Clarification (Checklist selection, grounded fact extraction, Sufficiency Score calculation, and interactive LangGraph interrupt() question batching)
 5. Phase 10 Narrative Facts & Phase 11 Question Rewrite
 6. Phase 7.7 Specialist Retrieval (BGE-M3 + Neo4j Graph), CRAG self-grading, and numeric calculator.
+7. Phase 15 LegalOpinion → Aggregator → Verifier → Communicator composition.
 
 Run:
     uv run streamlit run poc/scripts/debug_ui.py
@@ -48,16 +49,17 @@ from langgraph.checkpoint.memory import InMemorySaver  # noqa: E402
 from langgraph.types import Command  # noqa: E402
 from legal_poc.case_context_extractor import CaseContextExtractionRuntime  # noqa: E402
 from legal_poc.emergency_llm_runtime import detect_emergency_llm  # noqa: E402
-from legal_poc.sufficiency_models import Phase13CaseState  # noqa: E402
 from legal_poc.intake_classifier import IntakeClassifierRuntime  # noqa: E402
-from legal_poc.intake_graph_phase13 import build_phase13_full_graph  # noqa: E402
+from legal_poc.intake_graph_phase15 import build_phase15_full_graph  # noqa: E402
 from legal_poc.narrative_fact_extractor import NarrativeFactExtractionRuntime  # noqa: E402
+from legal_poc.phase15_models import Phase15CaseState  # noqa: E402
+from legal_poc.phase15_round18 import build_phase15_specialist_runtime  # noqa: E402
+from legal_poc.phase15_runtime import Phase15SpecialistRuntime  # noqa: E402
 from legal_poc.question_rewriter import QuestionRewriteRuntime  # noqa: E402
 from legal_poc.specialist_lao_dong import SpecialistRuntime  # noqa: E402
 from legal_poc.sufficiency_runtime import SufficiencyRuntime  # noqa: E402
 from legal_poc.triage_runtime import (  # noqa: E402
     TriageRuntime,
-    detect_emergency,
     load_emergency_catalog,
 )
 
@@ -79,10 +81,18 @@ _Runtimes = tuple[
 ]
 
 
-@st.cache_resource
-def get_runtimes() -> _Runtimes:
-    return (
-        SpecialistRuntime(numeric_calculator_enabled=True),
+def get_runtimes(retrieval_profile: str) -> _Runtimes:
+    cached_profile = st.session_state.get("_runtime_retrieval_profile")
+    cached = st.session_state.get("_runtime_bundle")
+    if cached is not None and cached_profile == retrieval_profile:
+        return cached
+    if cached is not None:
+        cached[0].close()
+    runtimes: _Runtimes = (
+        build_phase15_specialist_runtime(
+            retrieval_profile,
+            numeric_calculator_enabled=True,
+        ),
         IntakeClassifierRuntime(),
         NarrativeFactExtractionRuntime(),
         QuestionRewriteRuntime(),
@@ -90,6 +100,9 @@ def get_runtimes() -> _Runtimes:
         SufficiencyRuntime(),
         TriageRuntime(),
     )
+    st.session_state["_runtime_retrieval_profile"] = retrieval_profile
+    st.session_state["_runtime_bundle"] = runtimes
+    return runtimes
 
 
 _VERIFICATION_STATUS_EXPLAIN = {
@@ -134,19 +147,30 @@ def _render_overview(latest_output: dict[str, Any]) -> None:
         )
 
 
-def _render_final(latest_output: dict[str, Any]) -> None:
-    status = latest_output.get("status")
-    if status == "ANSWERED":
-        issue = latest_output["issue"]
-        st.success("⚖️ Kết luận Pháp lý (ANSWERED)")
-        st.write(f"**Căn cứ pháp lý (owner_ids):** `{issue['owner_ids']}`")
-        st.write(f"**Nội dung áp dụng:** {issue['application']}")
-        st.write(f"**Kết luận cụ thể:** {issue['conclusion']}")
-        st.write(f"**Độ tin cậy:** `{issue['confidence']}`")
-        if issue.get("assumptions"):
-            st.info(f"**Giả định hệ thống áp dụng:** {issue['assumptions']}")
-    else:
-        st.warning(f"⚠️ ABSTAIN (Từ chối trả lời) -- Lý do: `{latest_output.get('abstention_reason')}`")
+def _render_final(final_state: dict[str, Any]) -> None:
+    latest_output = final_state.get("latest_output") or {}
+    final_answer = final_state.get("final_answer")
+    final_verification = final_state.get("final_verification") or {}
+    communicator = final_state.get("communicator_output") or {}
+    if final_answer:
+        if communicator.get("status") == "ANSWER":
+            st.success("⚖️ Câu trả lời cuối sau Aggregator + Verifier + Communicator")
+        elif communicator.get("status") == "SAFE_FAILURE":
+            st.error("🛑 Final Verifier đã chặn câu trả lời không bảo đảm toàn vẹn")
+        else:
+            st.warning("⚠️ Hệ thống dừng an toàn vì chưa đủ căn cứ")
+        st.markdown(final_answer)
+        st.caption(
+            "Final Verifier: "
+            f"`{final_verification.get('status')}` · "
+            f"defects=`{final_verification.get('defect_codes', [])}` · "
+            "phạm vi kiểm tra: structural grounding, chưa phải thẩm định pháp lý độc lập."
+        )
+    elif latest_output:
+        st.warning(
+            "Specialist đã chạy nhưng Phase 15 chưa tạo được final_answer; "
+            f"specialist_status=`{latest_output.get('status')}`."
+        )
 
 
 def _reset_case() -> None:
@@ -159,6 +183,7 @@ def _reset_case() -> None:
         "pause_payload",
         "emergency_match",
         "triage_entries",
+        "unsupported_domain",
     ):
         st.session_state.pop(key, None)
 
@@ -166,27 +191,36 @@ def _reset_case() -> None:
 # ---------------- SIDEBAR CONTROLS ----------------
 st.sidebar.title("⚙️ Cấu hình Multi-Agent Studio")
 
-llm_choice = st.sidebar.radio(
-    "🤖 Chọn LLM Backend:",
-    options=["Qwen3:8b (Ollama Local)", "DeepSeek-V3 / R1 (API)"],
-    index=0 if os.environ.get("LLM_BACKEND") != "deepseek" else 1,
-    help="Chuyển đổi giữa mô hình Qwen3:8b chạy local offline và DeepSeek API.",
-)
+os.environ.pop("LLM_BACKEND", None)
+st.sidebar.info("🔵 Backend đã khóa bởi compatibility profile: qwen3:8b (Ollama)")
 
-if "DeepSeek" in llm_choice:
-    os.environ["LLM_BACKEND"] = "deepseek"
-    st.sidebar.success("🟢 LLM_BACKEND = deepseek")
-    if not os.environ.get("DEEPSEEK_API_KEY"):
-        st.sidebar.warning("⚠️ Thiếu DEEPSEEK_API_KEY trong .env!")
-else:
-    os.environ.pop("LLM_BACKEND", None)
-    st.sidebar.info("🔵 LLM_BACKEND = qwen3:8b (Ollama)")
+retrieval_profile_choice = st.sidebar.selectbox(
+    "🔎 Retrieval profile:",
+    options=["baseline_r2", "round18_experimental"],
+    index=0,
+    help=(
+        "Baseline R2 là mặc định. Round 18 là nhánh on-demand ColBERT "
+        "NON_SEALED_EXPERIMENTAL và không phải blind-validation PASS."
+    ),
+)
 
 cache_mode_choice = st.sidebar.selectbox(
     "💾 Cache Mode:",
-    options=["bypass", "read_write"],
+    options=["bypass"],
     index=0,
-    help="bypass: Chạy suy luận tươi 100%. read_write: Tái sử dụng kết quả đã cache.",
+    help=(
+        "Phase 15 compatibility profile bắt buộc bypass để không đọc/ghi cache "
+        "của các phase đã đóng băng."
+    ),
+)
+st.sidebar.warning(
+    "🧪 Runtime profile: "
+    + (
+        "NON_SEALED_EXPERIMENTAL (Round 18 on-demand)"
+        if retrieval_profile_choice == "round18_experimental"
+        else "NON_SEALED_POC_ONLY (baseline R2)"
+    )
+    + " — không phải sealed PASS hay thẩm định pháp lý."
 )
 
 if st.sidebar.button("🧹 Xóa cuộc hội thoại / Thử ca mới"):
@@ -196,6 +230,7 @@ if st.sidebar.button("🧹 Xóa cuộc hội thoại / Thử ca mới"):
 st.sidebar.divider()
 st.sidebar.markdown(
     "**Dự án Multi-Agent Tư vấn Pháp luật Việt Nam**\n"
+    "- **Phase 15**: Aggregator, Final Verifier & Communicator\n"
     "- **Phase 14**: Triage & Emergency Detector\n"
     "- **Phase 13**: Intake Sufficiency & Clarification\n"
     "- **Phase 12**: Case Context & Timeline\n"
@@ -217,7 +252,7 @@ st.caption(
     context_runtime,
     sufficiency_runtime,
     triage_runtime,
-) = get_runtimes()
+) = get_runtimes(retrieval_profile_choice)
 
 with st.form("ask_form", clear_on_submit=False):
     question = st.text_area(
@@ -234,11 +269,10 @@ if submitted and question.strip():
     with st.status("🤖 Hệ thống Multi-Agent đang tiến hành suy luận realtime...", expanded=True) as status_box:
         st.write("🚨 **Bước 1/4**: Chẩn đoán Khẩn cấp (Phase 14.5 LLM Safety Guardrail)...")
         emergency_catalog = load_emergency_catalog()
-        backend = "deepseek" if "DeepSeek" in llm_choice else "ollama"
         emergency_match = detect_emergency_llm(
             question.strip(),
             catalog=emergency_catalog,
-            backend_override=backend,
+            backend_override="ollama",
         )
         st.session_state["emergency_match"] = emergency_match
 
@@ -257,8 +291,8 @@ if submitted and question.strip():
             st.write("👤 **Bước 3/4**: Trích xuất Nhân vật & Mốc thời gian (Phase 12 Case File Context)...")
             st.write("📋 **Bước 4/4**: Thẩm định Tiêu chuẩn & Tính điểm Đủ thông tin (Phase 13 Intake Sufficiency)...")
 
-            graph = build_phase13_full_graph(
-                specialist_runtime,
+            graph = build_phase15_full_graph(
+                Phase15SpecialistRuntime(specialist_runtime),
                 intake_runtime,
                 extractor_runtime,
                 rewriter_runtime,
@@ -274,33 +308,53 @@ if submitted and question.strip():
                 if triage_entries and hasattr(triage_entries[0], "domain")
                 else "lao_dong"
             )
-            state = Phase13CaseState(
-                case_id=case_id,
-                question=question.strip(),
-                question_of_user=question.strip(),
-                narrative_raw=question.strip(),
-                domain=detected_domain,
-                intake_domain_hint=detected_domain,
-                consultation_date=date.today().isoformat(),
-            )
-            config = {"configurable": {"thread_id": case_id}}
-            try:
-                result = graph.invoke(state, config=config)
-            except Exception as error:  # noqa: BLE001
-                st.error(f"Lỗi khi thực thi Graph: {error}")
-                result = None
+            if detected_domain != "lao_dong":
+                st.session_state["stage"] = "unsupported_domain"
+                st.session_state["unsupported_domain"] = detected_domain
+                status_box.update(
+                    label="⏸️ Chưa có specialist cho lĩnh vực được định tuyến.",
+                    state="error",
+                    expanded=False,
+                )
+            else:
+                state = Phase15CaseState(
+                    case_id=case_id,
+                    question=question.strip(),
+                    question_of_user=question.strip(),
+                    narrative_raw=question.strip(),
+                    domain="lao_dong",
+                    intake_domain_hint="lao_dong",
+                    consultation_date=date.today().isoformat(),
+                )
+                config = {"configurable": {"thread_id": case_id}}
+                try:
+                    result = graph.invoke(state, config=config)
+                except Exception as error:  # noqa: BLE001
+                    st.error(f"Lỗi khi thực thi Graph: {error}")
+                    result = None
 
-            if result is not None:
-                st.session_state["graph"] = graph
-                st.session_state["config"] = config
-                st.session_state["state_first"] = result
-                if "__interrupt__" in result:
-                    st.session_state["stage"] = "awaiting_answer"
-                    st.session_state["pause_payload"] = result["__interrupt__"][0].value
-                    status_box.update(label="💬 Đã xong phân tích ban đầu -- Cần hỏi bổ sung thông tin!", state="running", expanded=False)
-                else:
-                    st.session_state["stage"] = "done"
-                    status_box.update(label="✅ Hoàn tất suy luận thành công!", state="complete", expanded=False)
+                if result is not None:
+                    st.session_state["graph"] = graph
+                    st.session_state["config"] = config
+                    st.session_state["state_first"] = result
+                    if "__interrupt__" in result:
+                        st.session_state["stage"] = "awaiting_answer"
+                        st.session_state["pause_payload"] = result["__interrupt__"][0].value
+                        status_box.update(
+                            label=(
+                                "💬 Đã xong phân tích ban đầu -- "
+                                "Cần hỏi bổ sung thông tin!"
+                            ),
+                            state="running",
+                            expanded=False,
+                        )
+                    else:
+                        st.session_state["stage"] = "done"
+                        status_box.update(
+                            label="✅ Hoàn tất suy luận thành công!",
+                            state="complete",
+                            expanded=False,
+                        )
 
 # ---------------- DISPLAY WORKFLOW TRACE ----------------
 
@@ -339,6 +393,13 @@ if "emergency_match" in st.session_state:
                     value=f"Mức độ: {entry.muc_lien_quan.upper()}",
                     delta=entry.khia_canh,
                 )
+        unsupported_domain = st.session_state.get("unsupported_domain")
+        if unsupported_domain:
+            st.warning(
+                "Phase 15.0 hiện chỉ có `specialist_lao_dong`; "
+                f"lĩnh vực `{unsupported_domain}` đã được triage nhưng dừng an toàn, "
+                "không fallback sang specialist lao động."
+            )
 
 # 🔍 STEP 2+: PHASE 9-13 FULL WORKFLOW
 if "state_first" in st.session_state:
@@ -428,7 +489,7 @@ if "state_first" in st.session_state:
     if latest_output:
         _render_overview(latest_output)
         _render_attempts(latest_output.get("attempts", []), start_index=6)
-        _render_final(latest_output)
+        _render_final(final_state)
     elif st.session_state.get("stage") == "done":
         if final_state.get("intake_errors"):
             st.error(f"Hồ sơ bị chặn trước Specialist: {final_state.get('intake_errors')}")

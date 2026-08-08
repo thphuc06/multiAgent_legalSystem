@@ -409,7 +409,8 @@ class Phase6RetrievalTools:
         *,
         as_of_date: str | None,
     ) -> ExpansionResult:
-        return self._runtime.graph.expand(hits, as_of_date=as_of_date)
+        parsed_date = date.fromisoformat(as_of_date) if as_of_date else None
+        return self._runtime.graph.expand(hits, as_of_date=parsed_date)
 
 
 class OllamaRetrievalPlanner:

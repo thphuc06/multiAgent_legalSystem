@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.0",
+  "freeze_id": "03ee8d0d638eb8bc2aa75b5918ea8af32570e38340bff95a020d58bcf3944524",
+  "state": "FROZEN_FOR_TWO_NON_SEALED_DIAGNOSTIC_RUNS",
+  "frozen_at": "2026-08-08T19:30:00+07:00",
+  "claim_scope": "EVIDENCE_READINESS_ROOT_CAUSE_ONLY",
+  "diagnostic_contract_id": "c824a9578a9493fdef8e6e82341f17c08caa9a311ca798d2c67139b9f259d31f",
+  "live_execution_policy": {
+    "profiles": [
+      "baseline_r2",
+      "round18_experimental"
+    ],
+    "planned_runs_per_profile": 1,
+    "cache_mode": "bypass",
+    "persistence": "in_memory_only",
+    "result_may_change_schema": false,
+    "sealed_actions_allowed": false
+  },
+  "pre_live_verification": {
+    "focused_tests": "87/87 passed",
+    "new_code_lint": "passed",
+    "redaction_tests": "passed"
+  },
+  "frozen_artifacts": {
+    "diagnostic_contract": {
+      "path": "poc/config/phase15_2a_evidence_diagnostic.yaml",
+      "sha256": "f73869d1f0a72d227f0c01298b4a681f3b99c1029c053e38b537831aa6240d13"
+    },
+    "diagnostic_runtime": {
+      "path": "poc/src/legal_poc/phase15_diagnostics.py",
+      "sha256": "ce7c539c18af8ef46e6783a46e83495e8b80cd3b0547ad98f8050439d3af6bd1"
+    },
+    "diagnostic_tests": {
+      "path": "tests/poc/test_phase15_diagnostics.py",
+      "sha256": "8105162e0a2bb92eca5dd677078b893bc501e8878005ce05581efedc190ebb55"
+    },
+    "diagnostic_plan": {
+      "path": "document/phase15-2a-evidence-readiness-diagnostic-plan.md",
+      "sha256": "ef7b45e115cd570394c723682668b060965b57b90595616c118422f6da1dc5a1"
+    },
+    "phase15_1_implementation_manifest": {
+      "path": "poc/config/phase15_1_round18_implementation_manifest.json",
+      "sha256": "6fe71ea7157798502ed62d78eac1c88ec4208aa05e222f794c99d61db5ebd186"
+    }
+  },
+  "prohibited_claims": [
+    "RETRIEVAL_PASS",
+    "BLIND_VALIDATION_PASS",
+    "LEGAL_VALIDATION",
+    "PRODUCTION_READY"
+  ]
+}

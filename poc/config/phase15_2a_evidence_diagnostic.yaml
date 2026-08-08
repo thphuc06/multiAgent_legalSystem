@@ -1,0 +1,59 @@
+schema_version: "1.0"
+contract_id: "a6f64cc393b62fa38623a488519230a1c6581cb4e17f639f1a054955023848e7"
+state: "PREREGISTERED_NON_SEALED_DIAGNOSTIC"
+claim_scope: "EVIDENCE_READINESS_ROOT_CAUSE_ONLY"
+question_sha256: "c4a1427074c825da1090cfd84b67cbaa04d2cdc650fc02805fb291f83b85f02e"
+domain: "lao_dong"
+consultation_date: "2026-08-08"
+retrieval_profiles:
+  - "baseline_r2"
+  - "round18_experimental"
+planned_runs_per_profile: 1
+cache_mode: "bypass"
+persistence: "in_memory_only"
+max_captured_attempts: 3
+allowed_live_output:
+  - "status_and_reason_codes"
+  - "counts_and_booleans"
+  - "content_hashes"
+  - "latencies"
+forbidden_live_output:
+  - "question_text"
+  - "rewritten_query_text"
+  - "evidence_text"
+  - "extract_text"
+  - "title_text"
+  - "source_descriptor_text"
+  - "prompt_or_model_response"
+  - "candidate_or_owner_identifiers"
+protected_artifacts:
+  phase15_1_implementation_manifest:
+    path: "poc/config/phase15_1_round18_implementation_manifest.json"
+    sha256: "6fe71ea7157798502ed62d78eac1c88ec4208aa05e222f794c99d61db5ebd186"
+  phase15_1_profile:
+    path: "poc/config/phase15_1_round18_on_demand.yaml"
+    sha256: "18231829c7672e69a319debc1ac5527c88cfc2a74980e9658c18d4bb9a25020f"
+  compatibility_profile:
+    path: "poc/config/phase15_current_snapshot_compatibility.yaml"
+    sha256: "d95961b3eb94b3a25672e0ef7eb8d52104bbedf4574338a75d6cdd704b9b9aa2"
+  specialist_engine:
+    path: "poc/src/legal_poc/specialist_engine.py"
+    sha256: "aec3fd647ebbb6c81b401927e9337f2fb1cbd4f79e2b23fd5772608f1873babc"
+  phase15_capture_runtime:
+    path: "poc/src/legal_poc/phase15_runtime.py"
+    sha256: "43bf6541b89701831df87b1a8f358be2bb174413a548bd030095b2f45535d841"
+  round18_runtime:
+    path: "poc/src/legal_poc/phase15_round18.py"
+    sha256: "c7f50e380c0891087a9ea10afc16afd2e3a2d9f89ea60236f61028d9b8756e7f"
+prohibited_changes:
+  - "retrieval_candidate_generation"
+  - "retrieval_ranking_or_weights"
+  - "query_rewrite_policy"
+  - "thresholds_or_acceptance_gates"
+  - "corpus_chunking_or_embeddings"
+  - "sealed_state"
+prohibited_claims:
+  - "RETRIEVAL_PASS"
+  - "BLIND_VALIDATION_PASS"
+  - "LEGAL_VALIDATION"
+  - "PRODUCTION_READY"

@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "freeze_id": "895ec1222d9bb2c7f64c6803664eedc358921a4cf05ccaded8dc5c3e16a0037a",
+  "state": "FROZEN_FOR_NON_SEALED_LIVE_E2E",
+  "frozen_at": "2026-08-08T18:00:00+07:00",
+  "claim_scope": "TECHNICAL_E2E_COMPARISON_ONLY",
+  "retrieval_profile": "round18_experimental",
+  "default_profile": "baseline_r2",
+  "representation_mode": "on_demand",
+  "round18_profile_id": "9fb7ea64b22d344cefba48fb4f9226beacc8a4ef9b82881bf74fb8aa0d231479",
+  "live_execution_policy": {
+    "planned_runs": 1,
+    "result_may_change_contract": false,
+    "silent_fallback_to_baseline": false,
+    "sealed_actions_allowed": false
+  },
+  "pre_live_verification": {
+    "focused_regression_tests": "78/78 passed",
+    "new_code_lint": "passed",
+    "python_compile": "passed"
+  },
+  "frozen_artifacts": {
+    "experimental_profile": {
+      "path": "poc/config/phase15_1_round18_on_demand.yaml",
+      "sha256": "18231829c7672e69a319debc1ac5527c88cfc2a74980e9658c18d4bb9a25020f"
+    },
+    "experimental_runtime": {
+      "path": "poc/src/legal_poc/phase15_round18.py",
+      "sha256": "9fc95807911363d51abdeb623ccb442bb6db819a1781ca51fe56098d6034e0b8"
+    },
+    "experimental_tests": {
+      "path": "tests/poc/test_phase15_round18.py",
+      "sha256": "3d3aada4489a1071dc779ec5253232d9cc19140bc02d629bd3d4d14438ae5f34"
+    },
+    "compatibility_runtime": {
+      "path": "poc/src/legal_poc/phase15_compatibility.py",
+      "sha256": "0a34a54d716a7820ad552a7b885630159119e35b3bc2c8d2d4f0e74b60a7438d"
+    },
+    "debug_ui": {
+      "path": "poc/scripts/debug_ui.py",
+      "sha256": "959778c8dda093e12e48696c258372aa56b0dbf0ded3dbb1fd46a71fac722f7b"
+    }
+  },
+  "prohibited_claims": [
+    "SEALED_PASS",
+    "BLIND_VALIDATION_PASS",
+    "LEGAL_VALIDATION",
+    "PRODUCTION_READY",
+    "DEFAULT_RETRIEVER_PROMOTION"
+  ]
+}

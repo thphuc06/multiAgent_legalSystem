@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "freeze_id": "2506671318649a40cb16a2c0e91d384c6d501cd8066a57c8fa70e49e7172975d",
+  "state": "FROZEN_FOR_ONE_NON_SEALED_BASELINE_LIVE_RUN",
+  "frozen_at": "2026-08-08T21:00:00+07:00",
+  "claim_scope": "TEMPORAL_DATE_TYPE_ADAPTER_BUGFIX_ONLY",
+  "query_sha256": "c4a1427074c825da1090cfd84b67cbaa04d2cdc650fc02805fb291f83b85f02e",
+  "live_policy": {
+    "retrieval_profile": "baseline_r2",
+    "planned_runs": 1,
+    "cache_mode": "bypass",
+    "sealed_actions_allowed": false,
+    "ranking_or_gate_changes_allowed": false
+  },
+  "pre_live_verification": {
+    "adapter_tests": "3/3 passed",
+    "focused_regression_tests": "169/169 passed",
+    "known_unrelated_failure": "tests/poc/test_neo4j_phase.py::test_every_expansion_budget_fails_closed[total]",
+    "known_unrelated_failure_scope": "direct Neo4j expansion total-node fixture; neo4j_phase.py unchanged"
+  },
+  "frozen_artifacts": {
+    "adapter_runtime": {
+      "path": "poc/src/legal_poc/retrieval_agent.py",
+      "sha256": "a05d1744972d28d16ce14c6adf627dd5f92aa54ee6e4f9ef658e7efb65572a9f"
+    },
+    "adapter_tests": {
+      "path": "tests/poc/test_phase15_temporal_date_adapter.py",
+      "sha256": "df3364c9829347fc4ef7898982d032119f4f1c5a4fdfb0f47345bd296029bf19"
+    },
+    "bugfix_plan": {
+      "path": "document/phase15-2b-temporal-date-adapter-fix-plan.md",
+      "sha256": "0f65c16a424534f8fbe47ac64205192fc520b9c9c2b1949e903774b7c7dac4de"
+    }
+  },
+  "prohibited_claims": [
+    "RETRIEVAL_QUALITY_PASS",
+    "LEGAL_VALIDATION",
+    "SEALED_PASS",
+    "PRODUCTION_READY"
+  ]
+}

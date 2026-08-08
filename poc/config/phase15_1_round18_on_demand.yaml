@@ -1,0 +1,79 @@
+schema_version: "1.0"
+profile_id: "9fb7ea64b22d344cefba48fb4f9226beacc8a4ef9b82881bf74fb8aa0d231479"
+status: "NON_SEALED_EXPERIMENTAL"
+claim_scope: "TECHNICAL_E2E_COMPARISON_ONLY"
+default_profile: "baseline_r2"
+experimental_profile: "round18_experimental"
+representation_mode: "on_demand"
+device: "cuda"
+cache_mode: "bypass"
+persistence: "in_memory_only"
+
+round18_provenance:
+  design_hash: "17dd217907e5529f26220c10bd4789bdedd7a1d0c3a5f107d21a1c969b6ee234"
+  input_set_hash: "5dcbc8880e62d4f0865297109551269fb56b240f32c0b5b780ee7f2da99a38ec"
+  winner: "body_title_colbert_bm25_consensus_swap"
+  decision: "FROZEN_DEV_WINNER_REQUIRES_BLIND_HOLDOUT"
+
+fixed_parameters:
+  article_pool_k: 10
+  output_top_k: 5
+  rrf_k: 60
+  lexical_weight: 0.2
+  max_tokens: 512
+  colbert_batch_size: 12
+  title_field: "tieu_de"
+  authority_evidence_reasons:
+    - "hierarchy_dense"
+    - "hierarchy_global"
+    - "identity"
+    - "verified_dense"
+    - "verified_global"
+
+model:
+  canonical_id: "BAAI/bge-m3"
+  revision: "5617a9f61b028005a4858fdac845db406aefb181"
+  colbert_head_filename: "colbert_linear.pt"
+  colbert_head_sha256: "19bfbae397c2b7524158c919d0e9b19393c5639d098f0a66932c91ed8f5f9abb"
+
+artifacts:
+  compatibility_profile:
+    path: "poc/config/phase15_current_snapshot_compatibility.yaml"
+    sha256: "d95961b3eb94b3a25672e0ef7eb8d52104bbedf4574338a75d6cdd704b9b9aa2"
+  vectors:
+    path: "build/poc/retrieval/vectors.f32.npy"
+    sha256: "b259f3d54f4c31b60fb14d4852890bee28eb0744475bdb00cc4119500c9e6be3"
+  retrieval_metadata:
+    path: "build/poc/retrieval/metadata.jsonl"
+    sha256: "f45956aac366104bf1fec268d733a94a5d9844c0f26b2904db1190a6017f094c"
+  hierarchy_nodes:
+    path: "build/poc/hierarchy/nodes.base.jsonl"
+    sha256: "cd7e7ce5bde4447c9fb036a736939bb60657cc70cb318723714e87104c13f4dc"
+  raw_document_metadata:
+    path: "data/raw/poc/metadata.jsonl"
+    sha256: "f36fa72253e5242779805599b3dace4d8c0351b74af75fc1f8ab73df60f9a686"
+  core_documents:
+    path: "poc/config/core_documents.yaml"
+    sha256: "33b3f4553e3ec03d0aec7daf87afa92440312ed49c3cb509a8f2eb6bc7049ea5"
+  embedding_config:
+    path: "poc/config/embedding_text_policy.yaml"
+    sha256: "e64ff3c1f7259acc0a56abddb7960c2439c92012b72c47ad35109ff3181d4f5b"
+  model_manifest:
+    path: "build/poc/manifests/model_manifest.json"
+    sha256: "6736fb62dbc2f916f7ae95890689d349fc579c025720bb19eeb48d42abf48997"
+  round18_report:
+    path: "document/codex_explore/round-18.md"
+    sha256: "e5f488da42b1924e872b2751f4a32732a36ec90cdf1be4f8db1b2846176ea96c"
+  round18_preregistered_design:
+    path: "build/poc/experiments/hybrid_retrieval_research_round18/preregistered_design.json"
+    sha256: "400cc18b161053af316eff55d302d17cbfc9884c24e85b84af69b28cd27d8cbe"
+  round18_frozen_winner:
+    path: "build/poc/experiments/hybrid_retrieval_research_round18/frozen_winner.json"
+    sha256: "ebea27cfef7d1043d5d03cc14778f61feae6a5fd488dd38ee78ba21db66f6f42"
+
+prohibited_claims:
+  - "SEALED_PASS"
+  - "BLIND_VALIDATION_PASS"
+  - "LEGAL_VALIDATION"
+  - "PRODUCTION_READY"
+  - "DEFAULT_RETRIEVER_PROMOTION"
