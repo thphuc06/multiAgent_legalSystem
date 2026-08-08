@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENT.md
 ### Bản đồ dự án cho coding agent — đọc file này TRƯỚC KHI đọc bất kỳ doc nào khác
 
 > Dự án: Hệ thống Q&A Pháp luật Việt Nam Multi-Agent GraphRAG ("Văn phòng luật sư ảo" — working title).
@@ -16,6 +16,7 @@
 | `retrieval-aggregation-rules.md` | ✅ Xong |
 | `eval-benchmark-plan.md` | ✅ Xong |
 | `poc/README.md` + `poc/config/` + `poc/review*/` + `poc/gold/` | ✅ Phase 0–6 local `TECHNICAL_PASS` (29/07/2026). Canonical embedding hiện là `BAAI/bge-m3@5617a9f...`, dense 1024-D, effective 512 token; HaLong được giữ làm baseline lịch sử. Phase 6 v1.3 đã migrate đúng một vector index, không reset DB, và giữ `local_exact_vectorized` authoritative + Neo4j controlled expansion; exposed regression 15/15, parity exact 1,0, expansion 15/15. Model-selection sealed mới chạy đúng một lần; sealed Phase 6 cũ không được mở lại. Accuracy pháp lý độc lập chưa được xác nhận; chưa có Q&A/agent/LangGraph |
+| `phase15-single-domain-final-answer-composition-plan.md` + `phase15-current-snapshot-compatibility-contract.md` + `phase15-1-round18-experimental-integration-{plan,report}.md` + `phase15-2a-evidence-readiness-diagnostic-{plan,report}.md` + `phase15-2b-temporal-date-adapter-fix-{plan,report}.md` + `poc/src/legal_poc/phase15_*.py` + `intake_graph_phase15.py` | ✅ Phase 15.0 đã nối E2E kỹ thuật `specialist_lao_dong → LegalOpinion → Aggregator pass-through → final Verifier → Communicator`; Phase 15.1 thêm Round-18 opt-in. Phase 15.2a tìm thấy false `TEMPORAL_AMBIGUITY`; Phase 15.2b xác định adapter truyền ISO string vào Neo4j `DATE` API và sửa đúng boundary conversion, không nới gate. Adapter `3/3`, focused `169/169`; live baseline giảm ambiguity 18→0, evidence `VERIFIED`, specialist `ANSWERED`, final `PASS`, Communicator `ANSWER`. Một direct Neo4j total-budget fixture độc lập vẫn fail và được ghi rõ. Chỉ là technical signal, không phải blind/retrieval/legal PASS; freeze/seal cũ không đổi. |
 | `blueprint-addendum-dataset-findings.md` | 🔀 **ĐÃ GOM vào `blueprint-v2-neo4j-bge-m3-legal-vn.md`** (09/07/2026; đổi tên 29/07/2026 khi promote BGE-M3) — file riêng đã xóa |
 | `audit-checklist-2026-07.md` + `audit-findings-2026-07.md` | ✅ Audit 09/07/2026 — đọc PHẦN 1 (CR-1..CR-6) của findings trước khi build data; các fix CR-1..CR-5 đã áp trực tiếp vào doc |
 | `roadmap.md` | ⏳ **CHƯA VIẾT** — không có timeline/demo-script/cây thư mục chính thức nào ngoài các mẩu rải rác ghi ở mục 5 dưới đây |
@@ -30,7 +31,7 @@
 3. `agent-orchestration-spec.md` — nếu việc là code agent/tool/hook/Case File.
 4. `retrieval-aggregation-rules.md` — nếu việc đụng logic hợp nhất, xử xung đột, debate, self-grading.
 5. `eval-benchmark-plan.md` — nếu việc là viết eval script hoặc cần biết "đúng" nghĩa là gì.
-6. 3 file gốc (`docs/reference/`) — chỉ khi cần chi tiết KHÔNG có trong 5 file trên (xem bảng §2). Đừng đọc tràn lan — chúng chứa cả phần đã bị supersede (xem §3).
+6. 3 file gốc trong `document/` — chỉ khi cần chi tiết KHÔNG có trong 5 file trên (xem bảng §2). Đừng đọc tràn lan — chúng chứa cả phần đã bị supersede (xem §3).
 
 ## 2. Source of truth theo chủ đề (đọc đúng 1 chỗ, đừng đoán từ chỗ khác)
 
@@ -72,7 +73,7 @@
 | 12 | Neo4j 5.26 ANN `db.index.vector.queryNodes()` là retrieval authoritative và ANN-vs-exact là gate bắt buộc để qua Phase 6 | `document/poc-plan.md` v1.1 và implementation Phase 6 ban đầu | Phase 6 v1.2 ngày 28/07/2026: `local_exact_vectorized` là authoritative, `neo4j_exact` là conformance oracle, `neo4j_ann` chỉ shadow diagnostic; Neo4j chịu trách nhiệm graph expansion | Dev diagnostic cho thấy phải over-fetch tới 8.000/10.350 vector mới đạt parity 1,0. Remediation đã implement/test, dev 9/9, sealed chạy đúng một lần và tổng 15/15 với parity 1,0; ANN v1.1 fail vẫn là bằng chứng lịch sử, không được gọi là ANN pass |
 | 13 | HaLong 768-D là canonical embedding cố định | Phase 5/v1.2 ngày 28/07/2026 và các đoạn lịch sử trong blueprint/poc-plan | Phase 5/6 v1.3 ngày 29/07/2026 dùng `BAAI/bge-m3@5617a9f61b028005a4858fdac845db406aefb181`, dense 1024-D, effective 512/native 8192, bare text/no prefix | Bộ so sánh Codex-assisted mới, đóng băng trước scoring, cho BGE-M3 thắng top-1 dev 13/18 so với 9/18 và sealed 11/12 so với 9/12, không giảm top-5 hay dated accuracy. HaLong config/report được giữ làm baseline lịch sử |
 
-**Quy tắc chung khi gặp mâu thuẫn không có trong bảng trên:** doc trong `docs/spec/` luôn thắng doc trong `docs/reference/`; trong `docs/spec/`, doc có phạm vi hẹp hơn/mới hơn thắng (vd `agent-orchestration-spec.md` thắng phần rationale liên quan trong `project-overview.md`). Nghi ngờ mâu thuẫn mới phát sinh → hỏi người dùng, đừng tự chọn.
+**Quy tắc chung khi gặp mâu thuẫn không có trong bảng trên:** tài liệu đặc tả trong `document/` thắng tài liệu tham khảo/lịch sử trong cùng thư mục; tài liệu có phạm vi hẹp hơn/mới hơn thắng (vd `agent-orchestration-spec.md` thắng phần rationale liên quan trong `project-overview.md`). Nghi ngờ mâu thuẫn mới phát sinh → hỏi người dùng, đừng tự chọn.
 
 ## 4. Convention bắt buộc (áp dụng toàn bộ codebase, không ngoại lệ)
 
@@ -122,8 +123,15 @@
   expansion 15/15, graph fixture 7/7 và temporal 20/20. Bộ sealed mới dùng
   chọn model đã chạy đúng một lần; sealed Phase 6 cũ không chạy lại.
   `neo4j_ann` vẫn chỉ là shadow diagnostic và không được gọi là ANN pass.
-  Q&A, agent và LangGraph chưa được build/test; Phase 6 pass không tự động cho
-  phép claim Q&A/current-law accuracy hoặc legal sign-off.
+  Phase 15 đã build/test một Q&A LangGraph E2E single-domain, nối debug UI,
+  và chạy direct live backend qua Neo4j+Ollama bằng non-sealed compatibility
+  profile. Phase 15.1 thêm Round 18 opt-in; Phase 15.2b sửa adapter ngày
+  Neo4j `DATE` và live baseline đã đi tới `EVIDENCE_READY → VERIFIED →
+  ANSWERED → ANSWER`. UI runtime hiện chạy được bằng môi trường GPU có
+  Streamlit/PyTorch hoặc môi trường `.venv` tạo theo root `README.md`.
+  Chưa có human legal evaluation. Phase 6 pass hoặc Phase 15 composition pass
+  không tự động cho phép claim current-law accuracy, production readiness hay
+  legal sign-off.
 - 9 relation cố định: `THUOC, CO_PHIEN_BAN, SUA_DOI, BAI_BO, THAY_THE, HUONG_DAN, DAN_CHIEU, CHUYEN_TIEP, DINH_NGHIA`.
 - Rank map thứ bậc văn bản (`retrieval-aggregation-rules.md` §2.1) neo theo Điều 4 Luật 64/2025 **đã sửa đổi bởi Luật 87/2025/QH15, hiệu lực 01/7/2025** (thêm QĐ Chủ tịch UBND tỉnh, NQ HĐND xã, QĐ UBND xã; bỏ cấp huyện) — sửa map này phải kèm căn cứ pháp lý, không sửa theo cảm tính.
 - V1 không tài khoản, không lưu dữ liệu sau phiên (episodic memory là v2 — `requirements.md` §3).
@@ -132,16 +140,17 @@
 ## 6. Cấu trúc repo (chi tiết đầy đủ sẽ ở `roadmap.md` khi viết xong — đây là bản tối thiểu để bắt đầu)
 
 ```
-docs/
-  spec/       — 7 doc mới (project-overview, requirements, agent-orchestration-spec,
-                retrieval-aggregation-rules, eval-benchmark-plan, roadmap, risk-compliance)
-  reference/  — 3 file gốc (blueprint-v2, multiagent-architecture-design,
-                solution-research)
-CLAUDE.md     — file này, ở root
-config/       — rules.yaml, hierarchy_rank.yaml, sufficiency_checklists.yaml,
-                emergency_keywords.yaml, disclaimer.txt (chưa tồn tại — tạo khi code)
-data/         — traffic_penalty_table.sqlite, land_procedure_flows.json
-                (chưa tồn tại); labor_formulas.json ĐÃ có (2 công thức: trợ
+README.md     — hướng dẫn clone/setup/run UI hiện tại
+AGENT.md      — file này, source-of-truth cho coding agent
+CLAUDE.md     — compatibility handoff; đọc AGENT.md trước
+document/     — proposal/spec/report/research journal/phase contracts
+poc/
+  src/legal_poc/ — runtime PoC, agents, retrieval adapters, verifier
+  scripts/       — build/validation/experiment/UI scripts
+  config/        — rules, manifests, runtime profiles
+  locks/         — dependency locks theo phase/runtime
+tests/        — focused regression/composition tests
+data/         — local generated/private data; gitignored. `labor_formulas.json` ĐÃ có (2 công thức: trợ
                 cấp thôi việc/mất việc làm). review_status đã đổi thành
                 "approved" ngày 2026-08-01 nhưng ĐÂY LÀ QUYẾT ĐỊNH CỦA CHỦ
                 DỰ ÁN CHO MỤC ĐÍCH DEMO/THỬ NGHIỆM KỸ THUẬT, KHÔNG PHẢI xác
@@ -167,7 +176,14 @@ data/         — traffic_penalty_table.sqlite, land_procedure_flows.json
                 kết luận được (xem document/phase11-completion-report.md
                 §3), và smoke test trình duyệt của debug_ui.py bị hoãn
                 theo quyết định của người dùng, chưa xác nhận trực quan
-eval/         — test set + eval scripts (chi tiết: eval-benchmark-plan.md §9)
+                Phase 15.0 (phase15_models.py + phase15_runtime.py +
+                intake_graph_phase15.py) nối verified evidence của đúng
+                specialist execution qua Aggregator pass-through, final
+                structural Verifier và Communicator 5 phần; debug_ui.py đã
+                chuyển sang graph này. Phase 15.1 thêm Round 18 opt-in và
+                Phase 15.2b đã đạt live technical answer path. Disclaimer vẫn
+                là placeholder POC vì risk-compliance.md chưa tồn tại.
+build/        — generated reports/artefacts; gitignored
 ```
 
 ## 7. Việc đầu tiên coding agent nên làm khi bắt đầu implement

@@ -162,6 +162,15 @@ overflow, cross-domain requests and restricted formulas. This result is not
 Q&A readiness or legal sign-off; see
 `document/phase7-completion-report.md`.
 
+Round 21 research did not change that status. A separately preregistered
+`API_ASSISTED_SYNTHETIC_PILOT` used `deepseek-v4-flash` and short-key grade maps
+over the frozen Round-20 pool. Its 42-candidate non-legal transport smoke passed,
+but assessor A stopped after 44/120 valid rows when one request exhausted three
+frozen schema-validation attempts. Final status is
+`ANNOTATION_EXECUTION_FAILURE`; no assessor B, adjudication, qrels, final
+ranking or score exists, and Round 18 remains unauthorized for implementation.
+See `document/codex_explore/round-21.md`.
+
 ## Reproduce
 
 ```powershell
@@ -563,7 +572,7 @@ deterministic Verification composition is authorized.
 Run the isolated harness from a shell that has loaded `poc/neo4j/.env`:
 
 ```powershell
-.\.venv-phase7-5\Scripts\python.exe `
+.\.venv\Scripts\python.exe `
   poc\scripts\19_phase7_5_retrieval_agent.py --action validate
 ```
 
@@ -571,3 +580,155 @@ The design and stop rules are in
 `document/phase7_5-retrieval-evidence-subagent-plan.md`; implementation,
 metrics, latency, freeze/sealed hashes and the only allowed next composition
 are in `document/phase7_5-completion-report.md`.
+
+## Phase 15 single-domain final-answer composition
+
+Phase 15.0 adds the missing terminal composition for the currently implemented
+`lao_dong` specialist without changing retrieval:
+
+```text
+Phase 9–13 intake/sufficiency
+  → specialist_lao_dong + Phase 7.6 verified evidence
+  → LegalOpinion
+  → single-domain Aggregator pass-through
+  → final structural Verifier
+  → deterministic five-section Communicator
+```
+
+The capture adapter retains the exact retrieval and verification run used by
+the specialist. The final verifier rejects mismatched run IDs, missing or
+unknown evidence, owner/citation drift, altered hashes, and any aggregate that
+changes the specialist content. The Communicator cannot repair a failed result;
+it emits a safe failure instead.
+
+Primary files:
+
+- `poc/src/legal_poc/phase15_models.py`
+- `poc/src/legal_poc/phase15_runtime.py`
+- `poc/src/legal_poc/phase15_compatibility.py`
+- `poc/src/legal_poc/intake_graph_phase15.py`
+- `poc/config/phase15_current_snapshot_compatibility.yaml`
+- `tests/poc/test_phase15_compatibility.py`
+- `tests/poc/test_phase15_composition.py`
+- `document/phase15-single-domain-final-answer-composition-plan.md`
+- `document/phase15-current-snapshot-compatibility-contract.md`
+
+Run the focused non-live suite:
+
+```powershell
+uv run pytest -q tests/poc/test_phase15_composition.py `
+  tests/poc/test_phase15_compatibility.py `
+  tests/poc/test_intake_graph_phase13.py `
+  tests/poc/test_specialist_engine.py
+```
+
+This phase establishes only a technical single-domain composition signal. It
+does not validate legal correctness. `risk-compliance.md` is still absent, so
+the runtime marks its notice as a POC placeholder rather than an approved legal
+disclaimer. Round 18 retrieval was integrated later as an opt-in experimental
+profile in Phase 15.1; baseline retrieval remains the default. Until another
+specialist exists, the debug UI stops explicitly on a non-labor triage result
+instead of silently routing it to `specialist_lao_dong`.
+
+The first live attempt on 2026-08-08 confirmed Neo4j Bolt and Ollama/Qwen were
+available, then correctly stopped because the frozen Phase 7.5 input contract
+references a different snapshot. After explicit authorization, Phase 15 gained
+an additive `NON_SEALED_POC_ONLY` compatibility runtime. It preserves the
+pinned R2 retrieval behavior, substitutes only a hash-pinned current input
+contract, forces cache bypass, and does not edit any frozen constructor or
+sealed artifact.
+
+A subsequent live run completed triage through Communicator. The labor
+specialist returned `EVIDENCE_ABSTAIN`; therefore the five-section final answer
+was a safe refusal. This proves live fail-closed orchestration, not successful
+retrieval grounding or legal correctness. See the compatibility contract for
+the exact profile and live stack IDs.
+
+### Phase 15.1 opt-in Round 18 retrieval
+
+Phase 15.1 adds an experimental retrieval selector without replacing baseline:
+
+- `baseline_r2` — default;
+- `round18_experimental` — full Round 10/15/16 candidate path followed by the
+  Round-18 body-ColBERT + title-ColBERT + positive-title-BM25 verifier.
+
+The experimental profile encodes one query, up to ten bodies, and up to ten
+titles on demand using the existing BGE-M3 backbone and pinned ColBERT head. It
+does not create a full-corpus token cache. Both profiles require cache bypass.
+
+Primary additions:
+
+- `poc/src/legal_poc/phase15_round18.py`
+- `poc/config/phase15_1_round18_on_demand.yaml`
+- `poc/config/phase15_1_round18_implementation_manifest.json`
+- `tests/poc/test_phase15_round18.py`
+- `document/phase15-1-round18-experimental-integration-plan.md`
+- `document/phase15-1-round18-experimental-integration-report.md`
+
+The focused total is `78/78 passed`. A live Neo4j + Ollama run completed the
+whole graph with the Round-18 profile and preserved the top-five set. The
+question triggered the frozen authority identity guard, so no swap occurred and
+the specialist still returned `EVIDENCE_ABSTAIN`. Engineering status is
+`EXPERIMENTAL_E2E_READY`, not a retrieval-quality or legal-validation pass.
+
+### Phase 15.2a evidence-readiness diagnostic
+
+Phase 15.2a keeps the proposal's multi-domain Phase 15.2 pending and diagnoses
+the single-domain abstention without changing retrieval. A frozen redacted
+serializer compared baseline and Round 18 exactly once each. Both retrieved
+five hits and expanded the graph, but Phase 7 found respectively 18 and 22
+temporal ambiguities, built zero candidates, and returned
+`TEMPORAL_AMBIGUITY`. The retrieval planner, specialist relevance grader, and
+specialist conclude model were never called.
+
+The diagnostic suite brings the focused total to `87/87 passed`. Outcome is
+`DIAGNOSTIC_COMPLETE`; remediation is `PROTOCOL_CHANGE_REQUIRED`. A new
+temporal graph audit must separate seed-owner gaps/overlaps from support-owner
+ambiguities before any data repair or change to the packet-level temporal gate.
+See `document/phase15-2a-evidence-readiness-diagnostic-{plan,report}.md`.
+
+### Phase 15.2b temporal date adapter fix
+
+The follow-up audit found that Neo4j effective dates are native `DATE`, while
+`Phase6RetrievalTools.expand` forwarded the retrieval-agent ISO string to the
+`date | None` graph API. Phase 15.2b now parses that string at the adapter
+boundary. Genuine `unverified` rows are still excluded from dated resolution.
+
+The new adapter tests pass `3/3`; the focused retrieval-to-Phase-15 suite passes
+`169/169`. One independent direct-expansion total-budget fixture remains
+failing and is recorded in the report. In the single frozen live baseline run,
+temporal ambiguities dropped from 18 to zero, retrieval became
+`EVIDENCE_READY`, verification became `VERIFIED`, the specialist returned
+`ANSWERED`, and the five-section Communicator returned `ANSWER`. Status is
+`TECHNICAL_PASS_FOR_TEMPORAL_DATE_ADAPTER`, not legal or retrieval-quality
+validation. See `document/phase15-2b-temporal-date-adapter-fix-{plan,report}.md`.
+
+### Run the current local UI
+
+Use a normal project environment named `.venv` for the current UI. The historical
+`.venv-phase7-5` directory is not required by name; it was only the local
+exploration environment retained as a fallback.
+
+From the repository root:
+
+```powershell
+uv python install 3.12.13
+uv venv --python 3.12.13 .venv
+uv pip sync poc\locks\phase7_5.lock `
+  --require-hashes `
+  --python .venv\Scripts\python.exe
+uv pip install --python .venv\Scripts\python.exe streamlit==1.59.1
+uv pip check --python .venv\Scripts\python.exe
+```
+
+Then start the app:
+
+```powershell
+$env:PYTHONPATH = "poc/src"
+.\.venv\Scripts\python.exe -m streamlit run poc\scripts\debug_ui.py
+```
+
+The app loads `.env` and `poc/neo4j/.env` locally. Those files remain ignored
+and must never be committed. Neo4j and Ollama must be running before submitting
+a live case. The UI is an end-to-end POC studio; an `ANSWER` demonstrates the
+technical pipeline, not validated legal advice.

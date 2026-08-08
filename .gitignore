@@ -1,9 +1,5 @@
 .venv/
-.venv-embed-baseline/
-.venv-embed-latest/
-.venv-neo4j/
-.venv-phase7/
-.venv-phase7-5/
+.venv-*/
 .uv-cache/
 __pycache__/
 *.py[cod]
@@ -15,6 +11,10 @@ __pycache__/
 coverage.xml
 htmlcov/
 *.egg-info/
+.streamlit/secrets.toml
+
+# Machine-specific agent tooling (keep local, do not publish)
+.claude/skills/
 
 # Local data and generated PoC artefacts
 data/raw/
