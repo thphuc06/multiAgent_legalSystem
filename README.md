@@ -4,9 +4,16 @@ PoC này xây một pipeline hỏi đáp pháp luật Việt Nam bằng nhiều 
 intake, specialist theo domain, retrieval hybrid/graph, verifier, rồi
 communicator sinh câu trả lời tiếng Việt tự nhiên.
 
-Trạng thái hiện tại là demo kỹ thuật single-domain `lao_dong`. UI local đã có
-thể chạy end-to-end với Neo4j + Ollama `qwen3:8b`; kết quả `ANSWER` chỉ là tín
-hiệu kỹ thuật, không phải tư vấn pháp lý đã được luật sư xác nhận.
+Trạng thái hiện tại là demo kỹ thuật single-domain `lao_dong`. Active Phase
+9–15 UI dùng DeepSeek primary theo provider contract; Ollama `qwen3:8b` chỉ là
+rollback tường minh. Phase-15.6 R2.2 không được nối runtime sau khi Gate H được
+owner hoãn. Docker Linux verification hiện đạt health `READY`, focused `64/64`,
+full `767 passed, 1 skipped, 5` lỗi lịch sử, ba live E2E case và ba exposed
+safety smoke case không lỗi thực thi/provider. Strict health hiện kiểm tra cả
+CUDA, BGE-M3 cache, Ollama/model digest và dựng runtime không inference;
+`--mode regression` là đường CPU offline riêng. Windows-host runtime vẫn bị
+Application Control chặn. Kết quả `ANSWER` chỉ là tín hiệu kỹ thuật, không phải
+tư vấn pháp lý đã được luật sư xác nhận.
 
 ## Current Architecture
 
@@ -34,6 +41,7 @@ instead of being silently answered by the wrong specialist.
 - `document/` - proposal, phase plans, reports, research journal, and contracts.
 - `poc/src/legal_poc/` - PoC runtime modules.
 - `poc/scripts/` - build, validation, migration, experiment, and UI scripts.
+- `poc/docker/` - test-only Linux CPU/CUDA verification image; not production.
 - `poc/config/` - locked configs and runtime profiles.
 - `poc/locks/` - pinned dependency locks for phase/runtime environments.
 - `tests/` - focused regression and composition tests.
@@ -42,8 +50,8 @@ instead of being silently answered by the wrong specialist.
 ## Quick Start: Current UI
 
 Reference environment: Windows, Python 3.12.13, `uv`, Docker, Neo4j container,
-Ollama with `qwen3:8b`, and an NVIDIA/CUDA setup compatible with the pinned
-Torch CUDA wheel.
+DeepSeek API access, and an NVIDIA/CUDA setup compatible with the pinned Torch
+CUDA wheel. Windows Application Control must permit the pinned native wheels.
 
 Create one working environment named `.venv`:
 
@@ -76,8 +84,22 @@ Start services:
 ```powershell
 docker compose --env-file poc\neo4j\.env `
   -p legal-poc-neo4j -f poc\neo4j\docker-compose.poc.yml up -d
-ollama pull qwen3:8b
 ```
+
+Run the non-mutating preflight before the UI:
+
+```powershell
+.\.venv\Scripts\python.exe poc\scripts\47_phase15_demo_health.py `
+  --output build\poc\phase15_demo_closeout\health.json
+```
+
+Continue only on `READY`. `BLOCKED` identifies missing/import-rejected Python
+modules, local configuration, provider contract/credential, profile integrity,
+or Neo4j read connectivity without printing secrets or changing services.
+
+If Windows Application Control blocks native wheels, use the scoped Docker
+Linux verification route documented in the Phase 15 technical reports. This
+route does not claim direct Windows-host readiness.
 
 Run the UI:
 
@@ -90,17 +112,19 @@ $env:PYTHONPATH = "poc/src"
 
 ```powershell
 .\.venv\Scripts\python.exe -c "import streamlit, torch, sentence_transformers, neo4j; print(streamlit.__version__, torch.__version__, sentence_transformers.__version__, neo4j.__version__)"
-.\.venv\Scripts\pytest.exe -q tests\poc\test_phase15_composition.py tests\poc\test_phase15_compatibility.py tests\poc\test_phase15_round18.py tests\poc\test_retrieval_agent.py tests\poc\test_specialist_engine.py
+.\.venv\Scripts\python.exe -m pytest -q tests\poc\test_phase15_demo_health.py
+.\.venv\Scripts\python.exe -m pytest -q tests\poc\test_phase15_composition.py tests\poc\test_phase15_compatibility.py tests\poc\test_phase15_round18.py tests\poc\test_retrieval_agent.py tests\poc\test_specialist_engine.py
 ```
 
 To run the full non-live test suite:
 
 ```powershell
-.\.venv\Scripts\pytest.exe -q tests\poc\
+.\.venv\Scripts\python.exe -m pytest -q tests\poc\
 ```
 
-5 tests are expected to fail on a normal clone, and this is not a setup
-problem:
+5 tests are expected to fail after the suite collects normally, and this is
+not a setup problem. Import/DLL policy errors before collection are separate
+environment blockers and are not part of these five:
 
 - `test_case_file_eval_phase12.py::test_phase12_config_gold_manifest_counts_and_hashes_validate`,
   `test_case_file_eval_phase12.py::test_phase12_report_contract_rejects_stale_source_or_gold_hash`,
@@ -139,6 +163,5 @@ git diff --check
 
 ## Deeper Documentation
 
-Start with `AGENT.md`, then read `poc/README.md` for phase history and
-`document/phase15-2b-temporal-date-adapter-fix-report.md` for the current
-end-to-end technical status.
+Start with `AGENT.md`, then read `document/poc-final-technical-report.md` for
+closeout evidence and `poc/README.md` for phase history.

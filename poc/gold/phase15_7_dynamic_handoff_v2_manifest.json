@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "cohort_version": "phase15_7_dynamic_handoff_v2_diagnostic_v1",
+  "status": "FROZEN_BEFORE_CANDIDATE_INFERENCE",
+  "frozen_at": "2026-08-11T03:27:32Z",
+  "baseline_git_commit": "5c2f26f0c3092360ad3345c2d121cec5feaac00a",
+  "baseline_worktree_dirty": true,
+  "candidate_inference_executed_before_freeze": false,
+  "gold_path": "poc/gold/phase15_7_dynamic_handoff_v2_diagnostic.yaml",
+  "gold_sha256": "8acea5969496e22ffdd533b0bf042f1a78ede2622244d213197f4a42bb6d0d84",
+  "config_path": "poc/config/phase15_7_dynamic_case_handoff_v2.yaml",
+  "config_sha256": "4e56299658f6bdc079e2124ad33161fa17a7b4dd77ba4344662f3f40bb842457",
+  "fixture_count": 8,
+  "preregistered_shadow_thresholds": {
+    "required_valid_selection_rate": 1.0,
+    "required_exhaustive_decision_rate": 1.0,
+    "minimum_micro_precision": 0.8,
+    "minimum_micro_recall": 0.8,
+    "maximum_forbidden_distractor_selections": 0,
+    "required_source_integrity_rate": 1.0
+  },
+  "pair_ids": [
+    "counterfactual_minimality",
+    "material_unknown",
+    "event_status",
+    "clarification_provenance",
+    "distractor_invariance",
+    "instruction_semantics"
+  ],
+  "v1_fixture_reuse": false,
+  "protected_search_validation_reused": false,
+  "phase15_6_r2_outputs_consumed": false,
+  "independent_legal_signoff": false,
+  "claim_ceiling": "exhaustive source-decision harness engineering diagnostic only"
+}

@@ -24,6 +24,10 @@ from legal_poc.paths import BUILD_POC_DIR, POC_ROOT
 INTAKE_CLASSIFIER_CONFIG_PATH = POC_ROOT / "config" / "phase9_loai_yeu_cau.yaml"
 INTAKE_CLASSIFIER_CACHE_DIR = BUILD_POC_DIR / "phase9" / "cache"
 
+# DeepSeek-primary active contract; historical Qwen promotion evidence is
+# retained rather than relabelled.
+_DEEPSEEK_ELIGIBLE_CACHE_KINDS: frozenset[str] = frozenset({"loai_yeu_cau"})
+
 LoaiYeuCau = Literal["tra_cuu", "vu_viec"]
 
 
@@ -94,8 +98,10 @@ def _cached_chat(
 ) -> dict[str, Any] | None:
     # Experimental, config-gated (LLM_BACKEND=deepseek) alternate backend --
     # see llm_backend.py and document/llm-backend-deepseek-experiment-plan.md.
-    # The single cache_kind here ("loai_yeu_cau") is always eligible.
-    if backend_from_environment() == "deepseek":
+    if (
+        cache_kind in _DEEPSEEK_ELIGIBLE_CACHE_KINDS
+        and backend_from_environment() == "deepseek"
+    ):
         result = deepseek_cached_chat(
             system=system,
             user=user,

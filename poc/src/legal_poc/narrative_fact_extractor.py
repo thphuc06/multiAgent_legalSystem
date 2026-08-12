@@ -32,6 +32,13 @@ NARRATIVE_EXTRACTOR_CONFIG_PATH = (
 )
 NARRATIVE_EXTRACTOR_CACHE_DIR = BUILD_POC_DIR / "phase10" / "cache"
 
+# DeepSeek-primary active contract. The known Vietnamese-unit risk remains a
+# required validation slice and every returned Python value is still checked
+# by code before it reaches the Case File.
+_DEEPSEEK_ELIGIBLE_CACHE_KINDS: frozenset[str] = frozenset(
+    {"narrative_extraction"}
+)
+
 _KIEU_TO_JSON_TYPE = {
     "number": "number",
     "integer": "integer",
@@ -141,7 +148,10 @@ def _cached_chat(
 ) -> dict[str, Any] | None:
     # Experimental, config-gated (LLM_BACKEND=deepseek) alternate backend --
     # see llm_backend.py and document/llm-backend-deepseek-experiment-plan.md.
-    if backend_from_environment() == "deepseek":
+    if (
+        cache_kind in _DEEPSEEK_ELIGIBLE_CACHE_KINDS
+        and backend_from_environment() == "deepseek"
+    ):
         result = deepseek_cached_chat(
             system=system,
             user=user,

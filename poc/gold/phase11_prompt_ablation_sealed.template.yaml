@@ -1,0 +1,10 @@
+# TEMPLATE ONLY — intentionally empty and never loaded by the ablation harness.
+# A future independent evaluator must author fresh fixtures without seeing
+# candidate outputs, assign a new version, then expose the cohort once only.
+schema_version: "1.0"
+fixture_set_version: "UNASSIGNED_BY_INDEPENDENT_AUTHOR"
+status: "SEALED_AUDIT_TEMPLATE_ONLY"
+author_independent_of_prompt_tuning: true
+candidate_outputs_seen_by_author: false
+single_execution_limit: 1
+fixtures: []

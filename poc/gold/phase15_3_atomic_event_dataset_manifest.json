@@ -1,0 +1,10 @@
+{
+  "runtime_authorization": false,
+  "schema_version": "1.0",
+  "sealed_actions_available": false,
+  "status": "DATASETS_FROZEN_BEFORE_FIRST_TUNE_INFERENCE",
+  "tune_sha256": "9dceabf816ca2b0dfbc98d421365b9c750b917e096be48506eae07987ebfd146",
+  "tune_version": "2026-08-09.1-tune",
+  "validation_sha256": "35d4b5550618dd82a7b2cadfc556d02c25e5b684b1be60374eaee0eda807c646",
+  "validation_version": "2026-08-09.1-search-validation"
+}

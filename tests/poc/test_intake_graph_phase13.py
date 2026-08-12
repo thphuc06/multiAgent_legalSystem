@@ -448,9 +448,14 @@ def test_known_fact_never_re_asked() -> None:
     assert asked_keys == {"fact_four"}
 
 
-def test_exactly_one_interrupt_call_site() -> None:
+def test_exactly_three_interrupt_call_sites() -> None:
+    # 1 static-checklist site (`intake_initial_clarify`, reachable from both
+    # `build_phase13_sufficiency_graph` and `build_phase13_full_graph`) + 2
+    # Phase 13.3 grounded-dynamic-fallback sites (`dynamic_ask_disambiguation`,
+    # `dynamic_ask_decisive`), reachable only from `build_phase13_full_graph`
+    # -- the isolated sealed-promotion graph still has exactly one.
     source = Path("poc/src/legal_poc/intake_graph_phase13.py").read_text(encoding="utf-8")
-    assert source.count("interrupt(") == 1
+    assert source.count("interrupt(") == 3
 
 
 # ---------- non-gating full Phase 9-13 composition wiring ----------

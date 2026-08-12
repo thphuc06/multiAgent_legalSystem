@@ -443,7 +443,7 @@ def test_mapper_mixed_batch_only_calls_model_for_non_deterministic_items() -> No
 def test_official_attestation_returns_exact_local_model_metadata(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    monkeypatch.delenv("LLM_BACKEND", raising=False)
+    monkeypatch.setenv("LLM_BACKEND", "ollama")
     config = load_phase13_config()
     client = _ScriptedClient(
         {}, models=[{"model": config.generator_model, "digest": config.generator_digest}]
@@ -464,7 +464,7 @@ def test_official_attestation_rejects_non_ollama_backend(monkeypatch: pytest.Mon
 
 
 def test_official_attestation_rejects_digest_drift(monkeypatch: pytest.MonkeyPatch) -> None:
-    monkeypatch.delenv("LLM_BACKEND", raising=False)
+    monkeypatch.setenv("LLM_BACKEND", "ollama")
     config = load_phase13_config()
     client = _ScriptedClient({}, models=[{"model": config.generator_model, "digest": "f" * 64}])
     runtime = SufficiencyRuntime(client=client)
@@ -478,7 +478,7 @@ def test_official_attestation_rejects_digest_drift(monkeypatch: pytest.MonkeyPat
 def test_sealed_fresh_refuses_existing_cache_and_persists_for_replay(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    monkeypatch.delenv("LLM_BACKEND", raising=False)
+    monkeypatch.setenv("LLM_BACKEND", "ollama")
     monkeypatch.setattr(sufficiency_runtime, "SUFFICIENCY_CACHE_DIR", tmp_path)
     config = load_phase13_config()
     client = _ScriptedClient({"checklist_ids": ["c1"], "resolved": True})
@@ -499,7 +499,7 @@ def test_sealed_fresh_refuses_existing_cache_and_persists_for_replay(
 
 
 def test_read_write_and_bypass_cache_modes(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
-    monkeypatch.delenv("LLM_BACKEND", raising=False)
+    monkeypatch.setenv("LLM_BACKEND", "ollama")
     monkeypatch.setattr(sufficiency_runtime, "SUFFICIENCY_CACHE_DIR", tmp_path)
     config = load_phase13_config()
     client = _ScriptedClient({"checklist_ids": ["c1"], "resolved": True})

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 from typing import Any
 
 from langgraph.checkpoint.memory import InMemorySaver
@@ -7,10 +8,12 @@ from langgraph.types import Command
 from legal_poc.case_file_models import CaseContextExtraction, Party
 from legal_poc.intake_graph_phase15 import build_phase15_full_graph
 from legal_poc.io_utils import canonical_json_hash
+from legal_poc.phase7_models import EvidenceExtract
 from legal_poc.phase15_models import Phase15CaseState
 from legal_poc.phase15_runtime import (
     CapturedSpecialistAttempt,
     Phase15SpecialistExecution,
+    _opinion_evidence,
     aggregate_single_domain,
     build_legal_opinion,
     communicate,
@@ -36,6 +39,32 @@ from test_specialist_engine import (
 )
 
 SPECIALIST_RUN = "c" * 64
+
+
+def test_opinion_evidence_selects_the_quote_most_relevant_to_the_answer() -> None:
+    item = _make_item(
+        owner_id="khoan:dieu:139264:main:41:1",
+        dieu_id="dieu:139264:main:41",
+        source_doc_name="Bộ luật Lao động 2019",
+        text="Phải nhận người lao động trở lại làm việc theo hợp đồng lao động.",
+    )
+    remedy_text = "Phải trả tiền lương và một khoản tiền tương ứng với tiền lương."
+    remedy_extract = EvidenceExtract(
+        extract_id="extract_02_01",
+        text=remedy_text,
+        text_sha256=hashlib.sha256(remedy_text.encode("utf-8")).hexdigest(),
+    )
+    item = item.model_copy(update={"extracts": [*item.extracts, remedy_extract]})
+    packet = _make_ready_output([item]).packet
+    assert packet is not None
+
+    evidence = _opinion_evidence(
+        packet,
+        [item.evidence_id],
+        support_context="Có phải trả khoản tiền tương ứng và bồi thường tiền lương không?",
+    )
+
+    assert evidence[0].supporting_quote == remedy_text
 
 
 def _answered_execution(
@@ -285,6 +314,7 @@ def test_citation_formatter_orders_article_paragraph_point_then_source() -> None
 
 class ScriptedPhase15SpecialistRuntime:
     runtime_contract_hash = CONTRACT_HASH
+    document_titles: dict[str, str] = {}
 
     def __init__(self) -> None:
         self.requests: list[SpecialistInput] = []

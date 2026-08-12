@@ -34,6 +34,30 @@ class Phase15CaseState(Phase13CaseState):
     final_verification: dict[str, Any] | None = None
     communicator_output: dict[str, Any] | None = None
     final_answer: str | None = None
+    # doc_name -> official tieu_de, captured at specialist-call time so the
+    # Communicator can cite the real document title instead of the raw
+    # internal doc_name (document/phase13-3-grounded-dynamic-sufficiency-
+    # plan.md's live E2E pass surfaced this display bug).
+    document_titles: dict[str, str] = Field(default_factory=dict)
+    # Phase 15.7 dynamic Case File handoff. Raw context exists only in the
+    # ephemeral graph state when consume mode is explicitly enabled; audit
+    # records carry IDs/hashes/statuses instead of unrestricted source text.
+    handoff_mode: Literal["off", "shadow", "consume"] = "off"
+    handoff_status: Literal[
+        "bypassed", "selected", "baseline_fallback", "rejected"
+    ] = "bypassed"
+    handoff_schema_version: str | None = None
+    handoff_provider_status: str | None = None
+    handoff_selected_source_ids: list[str] = Field(default_factory=list)
+    handoff_registry_hash: str | None = Field(
+        default=None, pattern=r"^[0-9a-f]{64}$"
+    )
+    handoff_compiled_hash: str | None = Field(
+        default=None, pattern=r"^[0-9a-f]{64}$"
+    )
+    handoff_compiled: dict[str, Any] | None = None
+    handoff_fallback_reason: str | None = None
+    handoff_provider_trace: dict[str, Any] = Field(default_factory=dict)
 
 
 class OpinionEvidence(StrictModel):
@@ -44,6 +68,10 @@ class OpinionEvidence(StrictModel):
     provenance_sha256: Sha256 = Field(pattern=r"^[0-9a-f]{64}$")
     supporting_quote: str = Field(min_length=1)
     supporting_quote_sha256: Sha256 = Field(pattern=r"^[0-9a-f]{64}$")
+    # Display-only; never used for grounding/verification decisions -- those
+    # still key off `citation`/`evidence_id`. None when the lookup misses,
+    # in which case the Communicator falls back to the raw doc_name.
+    source_doc_title: str | None = None
 
 
 class LegalOpinion(StrictModel):

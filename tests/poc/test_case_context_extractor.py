@@ -308,7 +308,7 @@ def test_malformed_model_output_fails_to_empty_context() -> None:
 def test_official_attestation_returns_exact_local_model_metadata(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    monkeypatch.delenv("LLM_BACKEND", raising=False)
+    monkeypatch.setenv("LLM_BACKEND", "ollama")
     config = load_case_context_config()
     client = _ScriptedClient(
         {},
@@ -351,7 +351,7 @@ def test_official_attestation_rejects_model_or_digest_drift(
     models: list[dict[str, Any]],
     message: str,
 ) -> None:
-    monkeypatch.delenv("LLM_BACKEND", raising=False)
+    monkeypatch.setenv("LLM_BACKEND", "ollama")
     extractor = OllamaCaseContextExtractor(
         _config(), client=_ScriptedClient({}, models=models)
     )
@@ -363,7 +363,7 @@ def test_sealed_fresh_refuses_existing_cache_and_persists_for_replay(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    monkeypatch.delenv("LLM_BACKEND", raising=False)
+    monkeypatch.setenv("LLM_BACKEND", "ollama")
     monkeypatch.setattr(case_context, "CASE_CONTEXT_CACHE_DIR", tmp_path)
     decision = {
         "parties": [],
@@ -396,7 +396,7 @@ def test_existing_cache_modes_keep_their_original_semantics(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    monkeypatch.delenv("LLM_BACKEND", raising=False)
+    monkeypatch.setenv("LLM_BACKEND", "ollama")
     monkeypatch.setattr(case_context, "CASE_CONTEXT_CACHE_DIR", tmp_path)
     client = _ScriptedClient(
         {"parties": [], "timeline": [], "primary_event_index": None}

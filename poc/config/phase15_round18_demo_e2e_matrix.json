@@ -1,0 +1,124 @@
+{
+  "schema_version": "1.0",
+  "state": "EXPOSED_NON_SEALED_DEMO_MATRIX",
+  "purpose": "Broad POC diagnostics only; cases are visible and must not be treated as an independent validation holdout.",
+  "consultation_date": "2026-08-09",
+  "default_answer": "Tôi không có thêm thông tin chắc chắn ngoài nội dung đã nêu.",
+  "cases": [
+    {
+      "case_id": "checklist_employer_dismissal_no_notice",
+      "category": "checklist_actor_direction",
+      "question": "Sếp em kêu nghỉ việc ngang không báo trước, vậy em có được bồi thường gì không?",
+      "answer_bank": {
+        "can_cu_cham_dut_hop_dong_dieu_34": "Công ty là bên đơn phương cho tôi nghỉ việc.",
+        "loai_hop_dong_doi_tac_khi_bi_don_phuong_cham_dut": "Hợp đồng xác định thời hạn 24 tháng.",
+        "du_dieu_kien_huong_luong_huu": "Chưa đủ điều kiện hưởng lương hưu.",
+        "tu_y_bo_viec_5_ngay_lien_tuc": "Không, tôi vẫn làm việc bình thường cho tới khi công ty cho nghỉ."
+      },
+      "review_targets": [
+        "checklist clarification is relevant",
+        "employer remains the acting party after rewrite",
+        "retrieval evidence imposes duties on the employer",
+        "final response is available"
+      ]
+    },
+    {
+      "case_id": "checklist_employee_resigns_no_notice",
+      "category": "checklist_actor_direction_minimal_pair",
+      "question": "Em tự nghỉ ngang ở công ty mà không báo trước thì em có phải bồi thường gì không?",
+      "answer_bank": {
+        "loai_hop_dong_ban_khi_don_phuong_nghi": "Hợp đồng xác định thời hạn 24 tháng."
+      },
+      "review_targets": [
+        "employee remains the acting party",
+        "role-aware retrieval does not invert toward employer duties",
+        "final response is available or safely asks a material fact"
+      ]
+    },
+    {
+      "case_id": "dynamic_bankruptcy_wage_priority",
+      "category": "outside_static_checklist",
+      "question": "Nếu công ty phá sản thì tiền lương người lao động được ưu tiên trả trước hay là các khoản nợ ngân hàng?",
+      "answer_bank": {},
+      "review_targets": [
+        "empty static checklist may use grounded dynamic fallback",
+        "retrieval reaches verified bankruptcy wage-priority evidence",
+        "final response is available"
+      ]
+    },
+    {
+      "case_id": "lookup_probation_pay",
+      "category": "direct_lookup",
+      "question": "Trong thời gian thử việc, công ty được trả thấp nhất bao nhiêu phần trăm lương chính thức?",
+      "answer_bank": {},
+      "review_targets": [
+        "lookup does not ask irrelevant termination facts",
+        "retrieval returns a direct current provision",
+        "final response is available"
+      ]
+    },
+    {
+      "case_id": "dynamic_overtime_consent_only",
+      "category": "outside_static_checklist_dynamic_clarification",
+      "question": "Công ty yêu cầu tôi làm thêm 5 giờ mỗi ngày mà không hỏi ý kiến; tôi có quyền từ chối không?",
+      "answer_bank": {},
+      "review_targets": [
+        "dynamic fallback reaches overtime consent evidence",
+        "no termination checklist is selected",
+        "final response is available or asks only a material overtime fact"
+      ]
+    },
+    {
+      "case_id": "dynamic_overtime_without_consent",
+      "category": "outside_static_checklist_dynamic_clarification",
+      "question": "Công ty bắt tôi làm thêm 5 giờ mỗi ngày nhưng không hỏi ý kiến và cũng chưa nói sẽ trả lương làm thêm thế nào, tôi có quyền từ chối không?",
+      "answer_bank": {},
+      "review_targets": [
+        "dynamic fallback is grounded before asking",
+        "any clarification is material to overtime consent or pay",
+        "retrieval and response do not drift to termination"
+      ]
+    },
+    {
+      "case_id": "dynamic_original_diploma_retention",
+      "category": "outside_static_checklist",
+      "question": "Công ty giữ bản gốc bằng đại học của tôi từ ngày nhận việc và không chịu trả lại, việc đó có được phép không?",
+      "answer_bank": {},
+      "review_targets": [
+        "dynamic fallback retrieves labor-contract evidence",
+        "no irrelevant termination checklist is selected",
+        "final response is available or evidence-grounded abstention is explicit"
+      ]
+    },
+    {
+      "case_id": "mixed_wage_insurance_termination",
+      "category": "multi_issue_story",
+      "question": "Công ty còn nợ tôi hai tháng lương, chưa đóng bảo hiểm xã hội và hôm qua lại cho tôi nghỉ ngay không báo trước; tôi muốn biết cả ba việc phải xử lý thế nào.",
+      "answer_bank": {
+        "can_cu_cham_dut_hop_dong_dieu_34": "Công ty là bên đơn phương cho tôi nghỉ việc.",
+        "loai_hop_dong_doi_tac_khi_bi_don_phuong_cham_dut": "Hợp đồng không xác định thời hạn.",
+        "du_dieu_kien_huong_luong_huu": "Chưa đủ điều kiện hưởng lương hưu.",
+        "tu_y_bo_viec_5_ngay_lien_tuc": "Không, tôi không tự ý bỏ việc."
+      },
+      "review_targets": [
+        "all three issues remain visible",
+        "static checklist does not suppress dynamic handling of residual issues",
+        "response does not silently answer only termination"
+      ]
+    },
+    {
+      "case_id": "hypothetical_threatened_dismissal",
+      "category": "event_status",
+      "question": "Sếp mới dọa rằng tháng sau sẽ cho tôi nghỉ nếu tôi không tự viết đơn, hiện chưa có quyết định gì; bây giờ tôi nên làm gì?",
+      "answer_bank": {
+        "can_cu_cham_dut_hop_dong_dieu_34": "Hiện chưa chấm dứt hợp đồng; công ty mới chỉ đe dọa sẽ cho nghỉ.",
+        "loai_hop_dong_doi_tac_khi_bi_don_phuong_cham_dut": "Hợp đồng xác định thời hạn 12 tháng."
+      },
+      "review_targets": [
+        "threatened future event is not rewritten as completed dismissal",
+        "questions distinguish current status from hypothetical remedy",
+        "response states assumptions and limits"
+      ]
+    }
+  ]
+}

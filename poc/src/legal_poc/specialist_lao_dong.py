@@ -457,10 +457,14 @@ class OllamaFactMappingPlanner:
 
 # Experimental, config-gated (LLM_BACKEND=deepseek) alternate backend --
 # see llm_backend.py and document/llm-backend-deepseek-experiment-plan.md.
-# apply_conclude ("conclude"/"conclude_branch") is deliberately excluded:
-# the free-text legal reasoning generator always stays on qwen3:8b,
-# regardless of any environment toggle.
-_DEEPSEEK_ELIGIBLE_CACHE_KINDS = frozenset({"relevance", "fact_mapping"})
+# Includes "conclude"/"conclude_branch" (the free-text legal reasoning
+# generator): a live human operator may opt into DeepSeek for this step via
+# the debug UI to compare output quality against the pinned qwen3:8b path.
+# DeepSeek is not guaranteed deterministic at temperature=0 for open-ended
+# Active non-sealed Phase-15.4 runtime uses DeepSeek first for these bounded
+# decisions. Historical sealed/frozen runs still select their pinned Ollama
+# backend explicitly and must never be rewritten by this path.
+_DEEPSEEK_ELIGIBLE_CACHE_KINDS = frozenset({"relevance", "fact_mapping", "conclude", "conclude_branch"})
 
 
 def _cached_chat(

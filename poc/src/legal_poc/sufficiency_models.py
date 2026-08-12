@@ -30,7 +30,16 @@ SufficiencyStatus = Literal[
     "SUFFICIENT",
     "EXHAUSTED_WITH_GAPS",
     "BLOCKED_CHECKLIST_UNRESOLVED",
+    # Phase 13.3 grounded dynamic fallback (only reachable when static
+    # checklist selection resolves empty -- document/phase13-3-grounded-
+    # dynamic-sufficiency-plan.md):
+    "PENDING_DYNAMIC",
+    "SUFFICIENT_DYNAMIC",
+    "NO_GROUNDABLE_EVIDENCE",
 ]
+
+# Phase 13.3 preliminary-evidence grading verdict (plan Section 3.2).
+DynamicGradeOutcome = Literal["CORRECT", "AMBIGUOUS", "INCORRECT"]
 
 FactResolution = Literal["known", "explicit_unknown"]
 FactOrigin = Literal["upstream", "narrative", "user_answer"]
@@ -88,8 +97,32 @@ class Phase13CaseState(Phase12CaseState):
     intake_assumptions: list[str] = Field(default_factory=list)
     sufficiency_warnings: list[str] = Field(default_factory=list)
 
+    # Phase 13.3 grounded dynamic fallback state (additive; only populated
+    # when static checklist selection resolved empty). Evidence/fact
+    # payloads are kept as plain JSON-safe dicts across the interrupt/resume
+    # checkpoint boundary, same caution as `latest_output` elsewhere in this
+    # state contract.
+    dynamic_grade_outcome: DynamicGradeOutcome | None = None
+    dynamic_evidence: list[dict] = Field(default_factory=list)
+    dynamic_ambiguous_topics: list[str] = Field(default_factory=list)
+    dynamic_pending_decisive_facts: list[dict] = Field(default_factory=list)
+    dynamic_rounds: int = Field(default=0, ge=0)
+    dynamic_retrieval_run_id: str | None = None
+
 
 # ---------- WP0 reviewed checklist catalog ----------
+
+
+class DependsOn(StrictModel):
+    """This item is only relevant/askable once ``fact_key`` resolves
+    (known) to one of ``values``. Structured form of dependency information
+    already present as approved, cited prose in this catalog's own
+    ``vi_sao_hoi`` fields -- not new legal research (see
+    document/phase13-3-grounded-dynamic-sufficiency-plan.md's related
+    fallback work, and the catalog's own item comments for provenance)."""
+
+    fact_key: str = Field(pattern=_FACT_KEY_PATTERN)
+    values: list[str] = Field(min_length=1)
 
 
 class SufficiencyChecklistItem(StrictModel):
@@ -119,6 +152,12 @@ class SufficiencyChecklistItem(StrictModel):
     # Khoan 8 -- into the job-loss checklist, which per Dieu 34 Khoan 11
     # only covers organizational-decision terminations).
     applicable_values: list[str] | None = None
+    # Only relevant/askable once depends_on.fact_key resolves to one of
+    # depends_on.values (None means always relevant, the common case).
+    # Prevents batching a downstream-conditional question together with the
+    # very fact it depends on -- see drop_inapplicable_dependent_items and
+    # select_question_candidates.
+    depends_on: DependsOn | None = None
     weight: float = Field(gt=0)
     blocking: bool
     askable: bool
@@ -165,6 +204,11 @@ class SufficiencyChecklistItem(StrictModel):
                 raise ValueError(
                     f"{self.fact_key}: applicable_values must be a subset of allowed_values"
                 )
+        if self.depends_on is not None:
+            if self.depends_on.fact_key == self.fact_key:
+                raise ValueError(f"{self.fact_key}: cannot depend on itself")
+            if len(self.depends_on.values) != len(set(self.depends_on.values)):
+                raise ValueError(f"{self.fact_key}: depends_on.values must be unique")
         return self
 
 
@@ -228,6 +272,37 @@ class SufficiencyChecklistCatalog(StrictModel):
 
 
 # ---------- deterministic scoring / question policy (pure, unit-testable) ----------
+
+DependencyResolution = Literal["always", "pending", "triggered", "excluded"]
+
+
+def _dependency_resolution(
+    item: SufficiencyChecklistItem, fact_evidence: dict[str, IntakeFactEvidence]
+) -> DependencyResolution:
+    if item.depends_on is None:
+        return "always"
+    evidence = fact_evidence.get(item.depends_on.fact_key)
+    if evidence is None or evidence.resolution != "known":
+        return "pending"
+    return "triggered" if evidence.value in item.depends_on.values else "excluded"
+
+
+def drop_inapplicable_dependent_items(
+    items: dict[str, SufficiencyChecklistItem],
+    fact_evidence: dict[str, IntakeFactEvidence],
+) -> dict[str, SufficiencyChecklistItem]:
+    """Once an item's ``depends_on`` anchor fact is known and resolves
+    outside ``depends_on.values``, the item is definitively inapplicable --
+    drop it from scoring so it can never hold sufficiency below 1.0 for a
+    condition provably not in play. An anchor that is still unresolved
+    (``pending``) never drops the item here -- only
+    ``select_question_candidates`` withholds it from the current batch."""
+
+    return {
+        key: item
+        for key, item in items.items()
+        if _dependency_resolution(item, fact_evidence) != "excluded"
+    }
 
 
 def applicable_items(
@@ -358,9 +433,13 @@ def select_question_candidates(
     batch_size: int,
 ) -> list[SufficiencyChecklistItem]:
     """Deterministic batch: applicable, askable, not known, not
-    explicit_unknown, not already asked; sorted blocking-first, then
-    priority ascending, then checklist/catalog order, then fact_key (plan
-    §6). No random ordering, no LLM ranking."""
+    explicit_unknown, not already asked, and not waiting on an unresolved
+    ``depends_on`` anchor (a still-``pending`` dependency is withheld from
+    this batch rather than asked alongside the fact it depends on -- once
+    the anchor resolves, a later round either offers it or
+    ``drop_inapplicable_dependent_items`` has already removed it);
+    sorted blocking-first, then priority ascending, then checklist/catalog
+    order, then fact_key (plan §6). No random ordering, no LLM ranking."""
 
     asked = set(asked_fact_keys)
     indexed = [
@@ -368,6 +447,7 @@ def select_question_candidates(
         for index, (key, item) in enumerate(items.items())
         if item.askable
         and key not in asked
+        and _dependency_resolution(item, fact_evidence) != "pending"
         and (
             fact_evidence.get(key) is None
             or fact_evidence[key].resolution not in ("known", "explicit_unknown")

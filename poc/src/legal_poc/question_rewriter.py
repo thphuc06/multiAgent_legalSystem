@@ -30,6 +30,10 @@ from legal_poc.paths import BUILD_POC_DIR, POC_ROOT
 QUESTION_REWRITE_CONFIG_PATH = POC_ROOT / "config" / "phase11_question_rewrite_lao_dong.yaml"
 QUESTION_REWRITE_CACHE_DIR = BUILD_POC_DIR / "phase11" / "cache"
 
+# DeepSeek-primary active contract. Subject direction remains a protected
+# validation slice; the old Qwen sealed evidence remains historical.
+_DEEPSEEK_ELIGIBLE_CACHE_KINDS: frozenset[str] = frozenset({"question_rewrite"})
+
 _SCHEMA = {
     "type": "object",
     "properties": {"cau_hoi_sach": {"type": ["string", "null"]}},
@@ -92,7 +96,10 @@ def _cached_chat(
 ) -> dict[str, Any] | None:
     # Experimental, config-gated (LLM_BACKEND=deepseek) alternate backend --
     # see llm_backend.py and document/llm-backend-deepseek-experiment-plan.md.
-    if backend_from_environment() == "deepseek":
+    if (
+        cache_kind in _DEEPSEEK_ELIGIBLE_CACHE_KINDS
+        and backend_from_environment() == "deepseek"
+    ):
         result = deepseek_cached_chat(
             system=system,
             user=user,

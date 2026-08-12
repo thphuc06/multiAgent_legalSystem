@@ -26,7 +26,13 @@ from legal_poc.intake_graph_phase12 import (
 from legal_poc.intake_graph_phase13 import (
     _assess_route,
     _component_entry_route,
+    _dynamic_facts_route,
+    _dynamic_grade_route,
     _make_assess_sufficiency,
+    _make_dynamic_ask_decisive,
+    _make_dynamic_ask_disambiguation,
+    _make_dynamic_extract_decisive_facts,
+    _make_dynamic_preliminary_assess,
     _make_extract_checklist_facts,
     _make_finalize_sufficiency,
     _make_intake_initial_clarify,
@@ -34,7 +40,11 @@ from legal_poc.intake_graph_phase13 import (
     _make_select_checklists,
 )
 from legal_poc.narrative_fact_extractor import NarrativeFactExtractionRuntime
-from legal_poc.phase7_models import EvidencePacket
+from legal_poc.phase7_models import EvidenceItem, EvidencePacket
+from legal_poc.phase15_7_dynamic_case_handoff import (
+    CompiledCaseHandoff,
+    DynamicCaseHandoffRuntime,
+)
 from legal_poc.phase15_models import (
     AggregatedOpinion,
     FinalVerification,
@@ -69,19 +79,56 @@ def _make_phase15_specialist_call(
             facts=state.facts,
             specialist_contract_hash=runtime.runtime_contract_hash,
         )
-        execution = runtime.invoke(request, cache_mode=cache_mode)
+        compiled = (
+            CompiledCaseHandoff.model_validate(state.handoff_compiled)
+            if state.handoff_mode == "consume"
+            and state.handoff_status == "selected"
+            and state.handoff_compiled is not None
+            else None
+        )
+        dynamic_evidence = [
+            EvidenceItem.model_validate(entry["item"])
+            for entry in state.dynamic_evidence
+            if entry.get("relevant") and isinstance(entry.get("item"), dict)
+        ]
+        if (
+            dynamic_evidence
+            and getattr(runtime, "supports_dynamic_evidence_recovery", False)
+        ):
+            execution = runtime.invoke(
+                request,
+                cache_mode=cache_mode,
+                handoff_context=(
+                    compiled.context_json if compiled is not None else None
+                ),
+                dynamic_evidence=dynamic_evidence,
+            )
+        elif compiled is None:
+            execution = runtime.invoke(request, cache_mode=cache_mode)
+        else:
+            execution = runtime.invoke(
+                request,
+                cache_mode=cache_mode,
+                handoff_context=compiled.context_json,
+            )
         supporting = execution.supporting_attempt()
+        packet = supporting.retrieval_output.packet if supporting else None
+        document_titles = {
+            item.citation.source_doc_name: title
+            for item in (packet.items if packet is not None else [])
+            for title in [runtime.document_titles.get(item.citation.source_doc_name)]
+            if title
+        }
         return {
             "latest_output": execution.output.model_dump(mode="json"),
             "specialist_trace": [row.model_dump(mode="json") for row in execution.trace],
             "specialist_evidence_packet": (
-                supporting.retrieval_output.packet.model_dump(mode="json")
-                if supporting and supporting.retrieval_output.packet
-                else None
+                packet.model_dump(mode="json") if packet is not None else None
             ),
             "specialist_verification": (
                 supporting.verification_result.model_dump(mode="json") if supporting else None
             ),
+            "document_titles": document_titles,
             "audit_log": [
                 {
                     "node": "specialist_call",
@@ -93,6 +140,17 @@ def _make_phase15_specialist_call(
         }
 
     return specialist_call
+
+
+def _make_prepare_dynamic_handoff(
+    runtime: DynamicCaseHandoffRuntime,
+    *,
+    cache_mode: str,
+):
+    def prepare_dynamic_handoff(state: Phase15CaseState) -> dict[str, Any]:
+        return runtime.prepare(state, cache_mode=cache_mode).state_update()
+
+    return prepare_dynamic_handoff
 
 
 def _post_specialist_route(
@@ -114,7 +172,7 @@ def _aggregate(state: Phase15CaseState) -> dict[str, Any]:
     execution = Phase15SpecialistExecution.model_validate(
         {"output": state.latest_output, "trace": state.specialist_trace}
     )
-    opinion = build_legal_opinion(execution)
+    opinion = build_legal_opinion(execution, document_titles=state.document_titles)
     aggregated = aggregate_single_domain([opinion])
     return {
         "opinions": [opinion.model_dump(mode="json")],
@@ -196,6 +254,7 @@ def build_phase15_full_graph(
     sufficiency_runtime: SufficiencyRuntime,
     *,
     checkpointer: BaseCheckpointSaver,
+    handoff_runtime: DynamicCaseHandoffRuntime | None = None,
     upstream_cache_mode: str = "read_write",
     context_cache_mode: str = "read_write",
     sufficiency_cache_mode: str = "read_write",
@@ -259,6 +318,18 @@ def build_phase15_full_graph(
         ),
     )
     graph.add_node("finalize_sufficiency", _make_finalize_sufficiency())
+    handoff_enabled = (
+        handoff_runtime is not None and handoff_runtime.config.mode != "off"
+    )
+    if handoff_enabled:
+        assert handoff_runtime is not None
+        graph.add_node(
+            "prepare_dynamic_handoff",
+            _make_prepare_dynamic_handoff(
+                handoff_runtime,
+                cache_mode=upstream_cache_mode,
+            ),
+        )
     graph.add_node(
         "specialist_call",
         _make_phase15_specialist_call(
@@ -269,6 +340,23 @@ def build_phase15_full_graph(
     graph.add_node(
         "intake_clarify",
         _make_intake_clarify(specialist_runtime, cache_mode=upstream_cache_mode),
+    )
+    graph.add_node(
+        "dynamic_preliminary_assess",
+        _make_dynamic_preliminary_assess(
+            specialist_runtime, sufficiency_runtime, cache_mode=upstream_cache_mode
+        ),
+    )
+    graph.add_node("dynamic_ask_disambiguation", _make_dynamic_ask_disambiguation())
+    graph.add_node(
+        "dynamic_extract_decisive_facts",
+        _make_dynamic_extract_decisive_facts(
+            sufficiency_runtime, cache_mode=sufficiency_cache_mode
+        ),
+    )
+    graph.add_node(
+        "dynamic_ask_decisive",
+        _make_dynamic_ask_decisive(sufficiency_runtime, cache_mode=sufficiency_cache_mode),
     )
     graph.add_node("aggregate", _aggregate)
     graph.add_node("verify", _verify)
@@ -294,7 +382,18 @@ def build_phase15_full_graph(
             "finalize_sufficiency": "finalize_sufficiency",
         },
     )
-    graph.add_edge("select_checklists", "extract_checklist_facts")
+    graph.add_conditional_edges(
+        "select_checklists",
+        lambda state: (
+            "extract_checklist_facts"
+            if state.selected_checklist_ids
+            else "dynamic_preliminary_assess"
+        ),
+        {
+            "extract_checklist_facts": "extract_checklist_facts",
+            "dynamic_preliminary_assess": "dynamic_preliminary_assess",
+        },
+    )
     graph.add_edge("extract_checklist_facts", "assess_sufficiency")
     graph.add_conditional_edges(
         "assess_sufficiency",
@@ -306,23 +405,70 @@ def build_phase15_full_graph(
     )
     graph.add_edge("prepare_initial_batch", "intake_initial_clarify")
     graph.add_edge("intake_initial_clarify", "assess_sufficiency")
+    graph.add_conditional_edges(
+        "dynamic_preliminary_assess",
+        _dynamic_grade_route,
+        {
+            "dynamic_extract_decisive_facts": "dynamic_extract_decisive_facts",
+            "dynamic_ask_disambiguation": "dynamic_ask_disambiguation",
+            "finalize_sufficiency": "finalize_sufficiency",
+        },
+    )
+    graph.add_conditional_edges(
+        "dynamic_ask_disambiguation",
+        lambda state: (
+            "dynamic_extract_decisive_facts"
+            if state.dynamic_grade_outcome == "CORRECT"
+            else "finalize_sufficiency"
+        ),
+        {
+            "dynamic_extract_decisive_facts": "dynamic_extract_decisive_facts",
+            "finalize_sufficiency": "finalize_sufficiency",
+        },
+    )
+    graph.add_conditional_edges(
+        "dynamic_extract_decisive_facts",
+        _dynamic_facts_route,
+        {
+            "dynamic_ask_decisive": "dynamic_ask_decisive",
+            "finalize_sufficiency": "finalize_sufficiency",
+        },
+    )
+    graph.add_edge("dynamic_ask_decisive", "finalize_sufficiency")
 
     def _post_sufficiency_route(
         state: Phase15CaseState,
-    ) -> Literal["specialist_call", "__end__"]:
-        return "specialist_call" if state.intake_ready else END
+    ) -> Literal["prepare_dynamic_handoff", "specialist_call", "__end__"]:
+        if not state.intake_ready:
+            return END
+        if handoff_enabled and state.loai_yeu_cau == "vu_viec":
+            return "prepare_dynamic_handoff"
+        return "specialist_call"
 
+    post_sufficiency_destinations: dict[str, str] = {
+        "specialist_call": "specialist_call",
+        END: END,
+    }
+    if handoff_enabled:
+        post_sufficiency_destinations["prepare_dynamic_handoff"] = (
+            "prepare_dynamic_handoff"
+        )
     graph.add_conditional_edges(
         "finalize_sufficiency",
         _post_sufficiency_route,
-        {"specialist_call": "specialist_call", END: END},
+        post_sufficiency_destinations,
     )
+    if handoff_enabled:
+        graph.add_edge("prepare_dynamic_handoff", "specialist_call")
     graph.add_conditional_edges(
         "specialist_call",
         _post_specialist_route,
         {"intake_clarify": "intake_clarify", "aggregate": "aggregate"},
     )
-    graph.add_edge("intake_clarify", "specialist_call")
+    graph.add_edge(
+        "intake_clarify",
+        "prepare_dynamic_handoff" if handoff_enabled else "specialist_call",
+    )
     graph.add_edge("aggregate", "verify")
     graph.add_edge("verify", "communicate")
     graph.add_edge("communicate", END)

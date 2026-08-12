@@ -1,0 +1,42 @@
+schema_version: "1.0"
+contract_version: "2026-08-09.2"
+primary_backend: "deepseek"
+fallback_backend: "ollama"
+
+deepseek:
+  model: "deepseek-v4-flash"
+  api_url: "https://api.deepseek.com/v1/chat/completions"
+  thinking: "disabled"
+  response_format: "json_object"
+  temperature: 0
+  max_output_tokens: 8192
+  timeout_seconds: 30.0
+  maximum_attempts: 2
+  retryable_http_statuses: [408, 429, 500, 502, 503, 504]
+  retry_invalid_output: true
+  model_revision_attestation: "provider_managed_alias_without_weight_digest"
+
+ollama_rollback:
+  model: "qwen3:8b"
+  digest: "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41"
+
+reproducibility:
+  fresh_agreement_runs: 3
+  cache_replay_is_not_fresh_determinism: true
+  sealed_history_mutable: false
+
+failure_policy:
+  availability_failure: "fallback"
+  transport_failure: "fallback"
+  invalid_json: "fallback"
+  schema_invalid: "fallback"
+  semantic_grounding_invalid: "abstain"
+  prompt_injection: "abstain"
+
+observability:
+  maximum_trace_events: 128
+  record_provider_request_id: true
+  record_finish_reason: true
+  record_token_usage: true
+  store_raw_prompt_in_trace: false
+  store_raw_response_in_trace: false

@@ -11,6 +11,7 @@ sealed evaluation path and cannot authorize a retrieval promotion.
 
 from __future__ import annotations
 
+import json
 import os
 from collections.abc import Mapping
 from pathlib import Path
@@ -21,11 +22,12 @@ from pydantic import Field, model_validator
 from legal_poc.benefit_calculator import load_labor_formulas
 from legal_poc.errors import RetrievalAgentError
 from legal_poc.io_utils import canonical_json_hash, load_yaml, sha256_file
+from legal_poc.llm_backend import llm_backend_contract_hash
 from legal_poc.models import Neo4jArtifactSpec, StrictModel
 from legal_poc.paths import POC_ROOT, PROJECT_ROOT
 from legal_poc.phase7 import Phase7Runtime
+from legal_poc.phase15_deepseek_primary import build_phase15_retrieval_planner
 from legal_poc.retrieval_agent import (
-    OllamaRetrievalPlanner,
     Phase6RetrievalTools,
     RetrievalAgentRuntime,
     RetrievalEvidenceSubgraph,
@@ -92,6 +94,8 @@ class Phase15CompatibilityProfile(StrictModel):
     profile_id: str = Field(pattern=r"^[0-9a-f]{64}$")
     status: Literal["NON_SEALED_POC_ONLY"]
     claim_scope: Literal["TECHNICAL_LIVE_E2E_COMPATIBILITY_ONLY"]
+    # Historical compatibility substrate identity. The active provider is
+    # bound separately through llm_backend_contract_hash().
     llm_backend: Literal["ollama"]
     cache_mode: Literal["bypass"]
     persistence: Literal["in_memory_only"]
@@ -247,6 +251,29 @@ def _validate_effective_config_against_phase7(
     return artifact_hashes
 
 
+def _load_document_titles(path: Path) -> dict[str, str]:
+    """doc_name -> tieu_de, untruncated. Reads the same frozen hierarchy
+    artifact `load_source_descriptors` uses, but independently -- that
+    function's `maximum_chars` bound applies to its *whole* combined output
+    (title + raw-text header), not just the header, so it cannot be reused
+    with `maximum_chars=0` to get an untruncated title alone (confirmed live:
+    it silently returns empty strings). For citation display only (see
+    `phase15_runtime.py::format_citation`); never used for grounding.
+    """
+
+    titles: dict[str, str] = {}
+    with path.open("r", encoding="utf-8") as handle:
+        for line in handle:
+            row = json.loads(line)
+            if row.get("node_type") != "VanBan":
+                continue
+            doc_name = row.get("doc_name")
+            title = row.get("tieu_de")
+            if isinstance(doc_name, str) and isinstance(title, str) and title.strip():
+                titles[doc_name] = title.strip()
+    return titles
+
+
 class Phase15CompatibilityRetrievalRuntime(RetrievalAgentRuntime):
     """Same retrieval agent behavior, explicit current-snapshot input contract."""
 
@@ -261,17 +288,27 @@ class Phase15CompatibilityRetrievalRuntime(RetrievalAgentRuntime):
         replay_only = os.getenv("PHASE7_REPLAY_ONLY", "false").lower() in ("true", "1")
         self.phase7 = Phase7Runtime(replay_only=replay_only)
         self.artifact_hashes = _validate_effective_config_against_phase7(self.config, self.phase7)
-        self.runtime_contract_hash = retrieval_contract_hash(
-            self.config,
-            self.artifact_hashes,
+        self.runtime_contract_hash = canonical_json_hash(
+            {
+                "base_retrieval_contract_hash": retrieval_contract_hash(
+                    self.config,
+                    self.artifact_hashes,
+                ),
+                "llm_backend_contract_hash": llm_backend_contract_hash(),
+            }
         )
         self.tools = Phase6RetrievalTools(self.phase7)
-        self.planner = OllamaRetrievalPlanner(self.config)
+        self.planner = build_phase15_retrieval_planner(self.config)
         source_spec = self.config.input_contract.artifacts[self.config.source_descriptor_artifact]
         self.source_descriptors = load_source_descriptors(
             _resolve_project_path(source_spec.path),
             self.config.budgets.max_source_descriptor_chars,
         )
+        # Title-only lookup for citation display -- fixes format_citation
+        # showing the raw internal doc_name instead of the real document
+        # title (document/phase13-3-grounded-dynamic-sufficiency-plan.md's
+        # live E2E pass surfaced this).
+        self.document_titles = _load_document_titles(_resolve_project_path(source_spec.path))
         self.subgraph = RetrievalEvidenceSubgraph(
             self.config,
             self.phase7.config,
@@ -347,8 +384,10 @@ class Phase15CompatibilitySpecialistRuntime(SpecialistRuntime):
     ) -> None:
         self.compatibility_profile = profile or load_phase15_compatibility_profile()
         configured_backend = os.getenv("LLM_BACKEND", "ollama").strip().casefold()
-        if configured_backend not in {"", "ollama"}:
-            raise RetrievalAgentError("Phase 15 compatibility profile requires LLM_BACKEND=ollama")
+        if configured_backend not in {"", "ollama", "deepseek"}:
+            raise RetrievalAgentError(
+                "Phase 15 compatibility profile requires LLM_BACKEND=ollama or deepseek"
+            )
         self.numeric_calculator_enabled = numeric_calculator_enabled
         self.config = load_specialist_config()
         self.gold = load_specialist_gold()

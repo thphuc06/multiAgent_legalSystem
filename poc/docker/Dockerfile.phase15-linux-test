@@ -1,0 +1,28 @@
+FROM python:3.12-slim@sha256:229a2c5bfa27522db7815ea81f9bed70af17ccb9de9fc7ad142b1877b5830d36
+
+ENV PIP_DISABLE_PIP_VERSION_CHECK=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PYTHONPATH=/workspace/poc/src
+
+WORKDIR /workspace
+
+ARG TORCH_INDEX_URL=https://download.pytorch.org/whl/cpu
+ARG TORCH_VERSION=2.13.0+cpu
+
+RUN python -m pip install \
+    --index-url "${TORCH_INDEX_URL}" \
+    "torch==${TORCH_VERSION}"
+
+COPY phase15-linux-test.requirements.txt /tmp/phase15-linux-test.requirements.txt
+RUN python -m pip install -r /tmp/phase15-linux-test.requirements.txt
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends socat \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY --chmod=0755 phase15-linux-test-entrypoint.sh /usr/local/bin/phase15-linux-test-entrypoint
+
+ENTRYPOINT ["phase15-linux-test-entrypoint"]
+CMD ["python", "-m", "pytest", "-q", "tests/poc"]

@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "profile_id": "f60e33f1302dd01ca9c7d9fd16d6f0fe35c03bda1863474c197725922ba8455b",
+  "state": "NON_SEALED_DEMO_SUCCESSOR",
+  "rule_version": "2026-08-09.2",
+  "retrieval_profile": "round18_role_aware",
+  "base_retrieval_profile": "round18_date_compatible",
+  "cache_mode": "bypass",
+  "ui_demo_default_allowed": true,
+  "frozen_round18_modified": false,
+  "role_aliases": {
+    "nguoi_su_dung_lao_dong": [
+      "người sử dụng lao động"
+    ],
+    "nguoi_lao_dong": [
+      "người lao động"
+    ]
+  },
+  "obligation_owner_markers": [
+    "nghĩa vụ của"
+  ],
+  "obligation_query_markers": [
+    "bồi thường",
+    "báo trước",
+    "nghĩa vụ",
+    "trách nhiệm"
+  ],
+  "incoming_non_dependency_edge_types": [
+    "DAN_CHIEU"
+  ],
+  "conclude_observation_policy": "mask_uncited_article_locators",
+  "phrase_ngram_min": 2,
+  "phrase_ngram_max": 4,
+  "protected_artifacts": {
+    "date_compatibility_profile": {
+      "path": "poc/config/phase15_round18_date_compatibility.json",
+      "sha256": "4cd3e787a293cb7195d0476a3f71911568da5afe05689df9b7f53adeef4dcada"
+    },
+    "date_compatibility_source": {
+      "path": "poc/src/legal_poc/phase15_round18_date_compatibility.py",
+      "sha256": "c1c1f92a2f6e2aef264fdcc0ce0fd1808938e90cd556e8fe455f114fe2ce6ff5"
+    },
+    "round18_frozen_profile": {
+      "path": "poc/config/phase15_1_round18_on_demand.yaml",
+      "sha256": "18231829c7672e69a319debc1ac5527c88cfc2a74980e9658c18d4bb9a25020f"
+    },
+    "round18_frozen_source": {
+      "path": "poc/src/legal_poc/phase15_round18.py",
+      "sha256": "19a38bdf9e6cc0ad11cbd121a039353839223527b3f578e74ede9014393388c0"
+    },
+    "role_aware_successor_source": {
+      "path": "poc/src/legal_poc/phase15_round18_role_aware.py",
+      "sha256": "a2ddb8d9e255138228324f9eb814607a6cbf13a8001dc2dcd0864fc5455734c1"
+    }
+  },
+  "prohibited_claims": [
+    "BLIND_VALIDATION_PASS",
+    "LEGAL_VALIDATION",
+    "PRODUCTION_READY",
+    "ROUND18_FROZEN_EQUIVALENCE"
+  ]
+}

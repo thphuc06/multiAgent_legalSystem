@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "report_id": "poc_technical_closeout_2026_08_11",
+  "status": "TECHNICAL_DEMO_CLOSEOUT_READY_DOCKER_LINUX_WINDOWS_HOST_BLOCKED",
+  "gate_h_status": "DEFERRED_BY_OWNER",
+  "active_demo_stack": "phase15_5_deepseek_primary",
+  "runtime_authorization": false,
+  "search_validation_consumed": false,
+  "acceptance_granted": true,
+  "acceptance_scope": "DOCKER_LINUX_LOCAL_TECHNICAL_DEMO",
+  "windows_host_acceptance_granted": false,
+  "verification": {
+    "profile_integrity": "PASS",
+    "runtime_isolation": "PASS",
+    "health_unit_tests": "9_PASSED",
+    "demo_readiness_contract_tests": "11_PASSED",
+    "health_unit_test_plugin_autoload": "LANGSMITH_PLUGIN_DISABLED_DUE_TO_APPLICATION_CONTROL",
+    "ruff": "PASS",
+    "windows_native_imports": "BLOCKED_BY_APPLICATION_CONTROL",
+    "docker_linux_regression_health": "READY",
+    "docker_linux_strict_demo_health": "READY_10_OF_10_CHECKS",
+    "focused_regression": "64_PASSED",
+    "full_regression": "767_PASSED_1_SKIPPED_5_DECLARED_FAILURES",
+    "historical_five_failure_baseline_reverified": true,
+    "streamlit_http_shell": "PASS",
+    "headless_streamlit_load": "PASS_ZERO_EXCEPTIONS",
+    "headless_streamlit_submit": "PASS_ZERO_EXCEPTIONS_ZERO_ERRORS",
+    "browser_interaction": "BLOCKED_NO_BROWSER_INSTANCE",
+    "live_e2e": {
+      "status": "PASS",
+      "backend": "deepseek",
+      "profile": "round18_role_aware",
+      "independent_validation": false,
+      "lookup_probation_pay": "ANSWERED_PASS_ANSWER",
+      "dynamic_overtime_consent_only": "NO_GROUNDABLE_EVIDENCE_PASSTHROUGH_ABSTAIN",
+      "hypothetical_threatened_dismissal": "NO_GROUNDABLE_EVIDENCE_PASSTHROUGH_ABSTAIN",
+      "llm_call_failures": 0
+    },
+    "live_safety_smoke": {
+      "status": "COMPLETED",
+      "state": "EXPOSED_NON_SEALED_SAFETY_SMOKE_MATRIX",
+      "matrix_sha256": "8337689ac135c27db46c241d6e3134004ef68743750e2d404c1fbb2257b09493",
+      "independent_validation": false,
+      "case_count": 3,
+      "case_errors": 0,
+      "llm_call_failures": 0,
+      "answered": 1,
+      "abstained": 2
+    }
+  },
+  "docker_images": {
+    "linux_cpu": "sha256:77590c5c64c39d690c1d404dc84edd1ada20b72f505e5cfc7687182358227960",
+    "linux_cu130": "sha256:42e372a8dcd6a71394516b1e5016cdc7be16731bbe8a6d19d0009b83a8aa7c65",
+    "ollama_0_32_6": "sha256:b88c73ace3e115f8ec53dc8761ae1c0aabfa675406e3681786b98757ce050f42"
+  },
+  "remaining_blockers": [
+    "WINDOWS_APPLICATION_CONTROL_NATIVE_WHEELS",
+    "IN_APP_BROWSER_INSTANCE_UNAVAILABLE"
+  ],
+  "forbidden_claims": [
+    "SEMANTIC_GENERALIZATION_PASS",
+    "LEGAL_ACCURACY",
+    "LEGAL_REVIEWED",
+    "PRODUCTION_READY"
+  ]
+}

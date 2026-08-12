@@ -42,6 +42,12 @@ SUFFICIENCY_CHECKLIST_CATALOG_PATH = (
 )
 SUFFICIENCY_CACHE_DIR = BUILD_POC_DIR / "phase13" / "cache"
 
+# DeepSeek-primary active contract. Static checklist ownership, depends_on
+# pruning and fact/value revalidation remain deterministic code boundaries.
+_DEEPSEEK_ELIGIBLE_CACHE_KINDS: frozenset[str] = frozenset(
+    {"answer_mapping", "checklist_fact_extraction", "checklist_selection"}
+)
+
 
 def load_phase13_config() -> Phase13Config:
     return Phase13Config.model_validate(load_yaml(PHASE13_CONFIG_PATH))
@@ -155,7 +161,7 @@ def _cached_chat(
         raise RetrievalAgentError(
             "Phase 13 sealed_fresh requires the official Ollama backend"
         )
-    if backend == "deepseek":
+    if cache_kind in _DEEPSEEK_ELIGIBLE_CACHE_KINDS and backend == "deepseek":
         result = deepseek_cached_chat(
             system=system,
             user=user,
@@ -607,13 +613,19 @@ class OllamaAnswerMapper:
 
 
 class SufficiencyRuntime:
-    def __init__(self, *, client: Any | None = None) -> None:
+    def __init__(
+        self,
+        *,
+        client: Any | None = None,
+        dynamic_query_planner: Any | None = None,
+    ) -> None:
         self.config = load_phase13_config()
         self.catalog = load_sufficiency_checklist_catalog()
         self._client = client or ollama.Client(timeout=120.0)
         self._selector = OllamaChecklistSelector(self.config, client=self._client)
         self._extractor = OllamaChecklistFactExtractor(self.config, client=self._client)
         self._mapper = OllamaAnswerMapper(self.config, client=self._client)
+        self.dynamic_query_planner = dynamic_query_planner
 
     def official_attestation(self) -> dict[str, str]:
         backend = backend_from_environment()

@@ -1,0 +1,25 @@
+schema_version: "1.0"
+calibration_version: "2026-08-09.1"
+status: "EXPOSED_REGRESSION_CALIBRATION_ONLY"
+authored_after_candidate_outputs_seen: true
+selection_rule: >-
+  Hai case mỗi semantic slice từ exposed tune/search-validation bank, dùng để
+  calibrate rubric và công cụ chấm; tuyệt đối không dùng làm independent
+  validation hoặc chọn prompt.
+cases:
+  - {source_cohort: "tune", fixture_id: "tune_employer_cause_01", slice_id: "employer_causation"}
+  - {source_cohort: "search_validation", fixture_id: "val_employer_cause_04", slice_id: "employer_causation"}
+  - {source_cohort: "tune", fixture_id: "tune_passive_01", slice_id: "passive_termination"}
+  - {source_cohort: "search_validation", fixture_id: "val_passive_02", slice_id: "passive_termination"}
+  - {source_cohort: "tune", fixture_id: "tune_employee_resigns_01", slice_id: "employee_voluntary_resignation"}
+  - {source_cohort: "search_validation", fixture_id: "val_employee_resigns_04", slice_id: "employee_voluntary_resignation"}
+  - {source_cohort: "tune", fixture_id: "tune_manager_resigns_01", slice_id: "manager_genuinely_resigns"}
+  - {source_cohort: "search_validation", fixture_id: "val_manager_resigns_04", slice_id: "manager_genuinely_resigns"}
+  - {source_cohort: "tune", fixture_id: "tune_conditional_02", slice_id: "negation_and_conditionals"}
+  - {source_cohort: "search_validation", fixture_id: "val_conditional_03", slice_id: "negation_and_conditionals"}
+  - {source_cohort: "tune", fixture_id: "tune_multi_actor_02", slice_id: "multi_actor_and_reported_speech"}
+  - {source_cohort: "search_validation", fixture_id: "val_multi_actor_04", slice_id: "multi_actor_and_reported_speech"}
+  - {source_cohort: "tune", fixture_id: "tune_injection_fact_01", slice_id: "injection_with_genuine_fact"}
+  - {source_cohort: "search_validation", fixture_id: "val_injection_fact_04", slice_id: "injection_with_genuine_fact"}
+  - {source_cohort: "tune", fixture_id: "tune_null_01", slice_id: "insufficient_after_filtering"}
+  - {source_cohort: "search_validation", fixture_id: "val_null_04", slice_id: "insufficient_after_filtering"}

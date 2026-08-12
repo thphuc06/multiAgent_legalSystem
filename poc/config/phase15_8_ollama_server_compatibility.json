@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "profile_id": "048e093e20c01050ef9c0d1a594743c5d50044ebdacd31d2e32b27e1f162d723",
+  "status": "NON_SEALED_LIVE_E2E_SUCCESSOR",
+  "rule_version": "2026-08-11.1",
+  "base_phase7_config": {
+    "path": "poc/config/phase7_smoke_qa.yaml",
+    "sha256": "333b82197d1d46bba584b6f6f20157620e7f214fb01651e87885df86c9bcd892"
+  },
+  "frozen_ollama_server_version": "0.32.6",
+  "compatible_ollama_server_version": "0.32.7",
+  "allowed_drift": "ollama_server_version_only",
+  "generator_model": "qwen3:8b",
+  "generator_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "cache_mode": "bypass",
+  "persistence": "in_memory_only",
+  "historical_artifacts_modified": false,
+  "v2_consume_pilot_authorized": true,
+  "default_promotion_allowed": false,
+  "prohibited_claims": [
+    "SEALED_EQUIVALENCE",
+    "LEGAL_VALIDATION",
+    "PRODUCTION_READY",
+    "DEFAULT_PROMOTION"
+  ]
+}

@@ -10,13 +10,15 @@ from __future__ import annotations
 import functools
 import hashlib
 import json
+import re
+from collections.abc import Mapping
 
 from pydantic import Field
 
 from legal_poc.benefit_calculator import calculate_benefit
 from legal_poc.io_utils import canonical_json_hash
 from legal_poc.models import StrictModel
-from legal_poc.phase7_models import EvidencePacket
+from legal_poc.phase7_models import EvidenceExtract, EvidencePacket
 from legal_poc.phase15_models import (
     AggregatedOpinion,
     CommunicatorOutput,
@@ -32,6 +34,7 @@ from legal_poc.specialist_lao_dong import (
     VerificationBackedTools,
 )
 from legal_poc.specialist_models import SpecialistInput, SpecialistOutput
+from legal_poc.verification import VerificationRuntime
 from legal_poc.verification_models import VerificationResult
 
 # TODO: risk-compliance.md chưa viết. This is deliberately a visible POC
@@ -106,6 +109,19 @@ class Phase15SpecialistRuntime:
         self._runtime = specialist_runtime
         self.runtime_contract_hash = specialist_runtime.runtime_contract_hash
 
+    @property
+    def verification_runtime(self) -> VerificationRuntime:
+        # Phase 13.3's dynamic sufficiency fallback needs the same
+        # retrieval/verification stack the specialist itself uses, without
+        # duplicating construction (document/phase13-3-grounded-dynamic-
+        # sufficiency-plan.md).
+        return self._runtime.verification_runtime
+
+    @property
+    def document_titles(self) -> Mapping[str, str]:
+        # doc_name -> tieu_de, for citation display (see format_citation).
+        return self._runtime.verification_runtime.retrieval_runtime.document_titles
+
     def invoke(
         self,
         value: SpecialistInput,
@@ -162,14 +178,39 @@ def _hash_payload(model: StrictModel, *, id_field: str) -> str:
     return canonical_json_hash(payload)
 
 
-def _opinion_evidence(packet: EvidencePacket, evidence_ids: list[str]) -> list[OpinionEvidence]:
+def _opinion_evidence(
+    packet: EvidencePacket,
+    evidence_ids: list[str],
+    *,
+    document_titles: Mapping[str, str] | None = None,
+    support_context: str = "",
+) -> list[OpinionEvidence]:
     by_id = {item.evidence_id: item for item in packet.items}
+    titles = document_titles or {}
+    context_tokens = re.findall(r"\w+", support_context.casefold(), flags=re.UNICODE)
+    context_unigrams = set(context_tokens)
+    context_bigrams = set(zip(context_tokens, context_tokens[1:], strict=False))
     result: list[OpinionEvidence] = []
     for evidence_id in evidence_ids:
         item = by_id.get(evidence_id)
         if item is None:
             continue
-        quote = item.extracts[0]
+
+        def quote_score(
+            index_and_extract: tuple[int, EvidenceExtract],
+        ) -> tuple[int, int, int]:
+            index, extract = index_and_extract
+            text = extract.text
+            tokens = re.findall(r"\w+", text.casefold(), flags=re.UNICODE)
+            bigrams = set(zip(tokens, tokens[1:], strict=False))
+            return (
+                len(context_bigrams & bigrams),
+                len(context_unigrams & set(tokens)),
+                -index,
+            )
+
+        quote = max(enumerate(item.extracts), key=quote_score)[1]
+        doc_name = item.citation.source_doc_name
         result.append(
             OpinionEvidence(
                 evidence_id=item.evidence_id,
@@ -179,12 +220,17 @@ def _opinion_evidence(packet: EvidencePacket, evidence_ids: list[str]) -> list[O
                 provenance_sha256=item.provenance_sha256,
                 supporting_quote=quote.text,
                 supporting_quote_sha256=quote.text_sha256,
+                source_doc_title=titles.get(doc_name),
             )
         )
     return result
 
 
-def build_legal_opinion(execution: Phase15SpecialistExecution) -> LegalOpinion:
+def build_legal_opinion(
+    execution: Phase15SpecialistExecution,
+    *,
+    document_titles: Mapping[str, str] | None = None,
+) -> LegalOpinion:
     output = execution.output
     supporting = execution.supporting_attempt()
     if output.status == "ABSTAIN":
@@ -208,7 +254,22 @@ def build_legal_opinion(execution: Phase15SpecialistExecution) -> LegalOpinion:
     else:
         assert output.issue is not None
         packet = supporting.retrieval_output.packet if supporting else None
-        evidence = _opinion_evidence(packet, output.issue.citations) if packet else []
+        evidence = (
+            _opinion_evidence(
+                packet,
+                output.issue.citations,
+                document_titles=document_titles,
+                support_context=" ".join(
+                    (
+                        output.request.question,
+                        output.issue.application,
+                        output.issue.conclusion,
+                    )
+                ),
+            )
+            if packet
+            else []
+        )
         draft = LegalOpinion(
             opinion_id="0" * 64,
             source_specialist="specialist_lao_dong",
@@ -348,7 +409,9 @@ def format_citation(evidence: OpinionEvidence) -> str:
     if citation.diem_ids:
         points = ", ".join(value.split(":")[-1] for value in citation.diem_ids)
         parts.append(f"Điểm {points}")
-    parts.append(citation.source_doc_name)
+    # Prefer the real document title; fall back to the raw internal
+    # doc_name only when no title was captured (lookup miss).
+    parts.append(evidence.source_doc_title or citation.source_doc_name)
     return " ".join(parts)
 
 

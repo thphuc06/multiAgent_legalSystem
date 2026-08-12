@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "profile_id": "363f3f7b8a174dbc4ae2978035ebcbeda8d477d8760c65416b30f4041d89b34f",
+  "state": "NON_SEALED_DEMO_SUCCESSOR",
+  "rule_version": "2026-08-09.1",
+  "retrieval_profile": "round18_role_aware",
+  "base_runtime": "phase15_4_deepseek_primary",
+  "candidate_window_max": 5,
+  "minimum_authority_gain": 1,
+  "identity_selection_reasons": [
+    "identity"
+  ],
+  "frozen_predecessors_modified": false,
+  "protected_artifacts": {
+    "phase15_4_provider_source": {
+      "path": "poc/src/legal_poc/phase15_4_deepseek_runtime.py",
+      "sha256": "d33e47390ec3af70e36a6263352f04978cc7b77444696dbbaa44d97a9d4f84c2"
+    },
+    "phase15_5_authority_scope_source": {
+      "path": "poc/src/legal_poc/phase15_5_authority_scope.py",
+      "sha256": "dd044ce0627ef546909bdc806d75a1ca5fc140d3166c8e2df03bdba4519dbc9b"
+    },
+    "role_aware_profile": {
+      "path": "poc/config/phase15_round18_role_aware.json",
+      "sha256": "9ef6da643581eea387aaabbda8316e6abdd3858d0723750264824e34877f9f06"
+    },
+    "role_aware_source": {
+      "path": "poc/src/legal_poc/phase15_round18_role_aware.py",
+      "sha256": "a2ddb8d9e255138228324f9eb814607a6cbf13a8001dc2dcd0864fc5455734c1"
+    }
+  },
+  "prohibited_claims": [
+    "BLIND_VALIDATION_PASS",
+    "LEGAL_VALIDATION",
+    "PRODUCTION_READY",
+    "ROUND18_FROZEN_EQUIVALENCE"
+  ]
+}

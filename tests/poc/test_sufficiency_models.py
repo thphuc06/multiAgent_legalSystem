@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import pytest
 from legal_poc.sufficiency_models import (
+    DependsOn,
     IntakeFactEvidence,
     SufficiencyChecklist,
     SufficiencyChecklistCatalog,
@@ -12,6 +13,7 @@ from legal_poc.sufficiency_models import (
     applicable_items,
     compute_sufficiency_score,
     derive_sufficiency_status,
+    drop_inapplicable_dependent_items,
     expand_selected_checklists_for_shared_facts,
     narrow_selected_checklists_by_resolved_facts,
     select_question_candidates,
@@ -30,6 +32,7 @@ def _item(
     value_type: str = "categorical",
     allowed_values: list[str] | None = None,
     applicable_values: list[str] | None = None,
+    depends_on: DependsOn | None = None,
 ) -> SufficiencyChecklistItem:
     resolved_allowed = allowed_values if allowed_values is not None else ["a", "b"]
     return SufficiencyChecklistItem(
@@ -42,6 +45,7 @@ def _item(
             else {}
         ),
         applicable_values=applicable_values,
+        depends_on=depends_on,
         weight=weight,
         blocking=blocking,
         askable=askable,
@@ -577,3 +581,129 @@ def test_narrow_leaves_unrestricted_checklist_untouched() -> None:
         catalog, ["notice"], {"ground": _known("ground", "v1")}
     )
     assert narrowed == ["notice"]
+
+
+# ---------- depends_on (conditional questioning, live bug fix 2026-08-09)
+# ("Sếp em kêu nghỉ việc ngang không báo trước..." batched 3 questions in
+# one round even though 2 of them only made sense after the 1st was
+# answered) ----------
+
+
+def test_depends_on_rejects_self_reference() -> None:
+    with pytest.raises(ValidationError):
+        _item(
+            "b",
+            depends_on=DependsOn(fact_key="b", values=["x"]),
+        )
+
+
+def test_select_question_candidates_withholds_pending_dependent() -> None:
+    anchor = _item("anchor", priority=5)
+    dependent = _item(
+        "dependent",
+        blocking=False,
+        priority=20,
+        depends_on=DependsOn(fact_key="anchor", values=["x"]),
+    )
+    items = {"anchor": anchor, "dependent": dependent}
+    candidates = select_question_candidates(items, {}, [], batch_size=3)
+    assert [item.fact_key for item in candidates] == ["anchor"]
+
+
+def test_select_question_candidates_offers_dependent_once_triggered() -> None:
+    anchor = _item("anchor", priority=5)
+    dependent = _item(
+        "dependent",
+        blocking=False,
+        priority=20,
+        depends_on=DependsOn(fact_key="anchor", values=["x"]),
+    )
+    items = {"anchor": anchor, "dependent": dependent}
+    candidates = select_question_candidates(
+        items, {"anchor": _known("anchor", "x")}, [], batch_size=3
+    )
+    assert [item.fact_key for item in candidates] == ["dependent"]
+
+
+def test_select_question_candidates_withholds_dependent_when_anchor_explicit_unknown() -> None:
+    anchor = _item("anchor", priority=5)
+    dependent = _item(
+        "dependent",
+        blocking=False,
+        priority=20,
+        depends_on=DependsOn(fact_key="anchor", values=["x"]),
+    )
+    items = {"anchor": anchor, "dependent": dependent}
+    candidates = select_question_candidates(
+        items, {"anchor": _unknown("anchor")}, [], batch_size=3
+    )
+    assert candidates == []
+
+
+def test_drop_inapplicable_dependent_items_removes_excluded() -> None:
+    anchor = _item("anchor", priority=5)
+    dependent = _item(
+        "dependent",
+        blocking=False,
+        priority=20,
+        depends_on=DependsOn(fact_key="anchor", values=["x"]),
+    )
+    items = {"anchor": anchor, "dependent": dependent}
+    kept = drop_inapplicable_dependent_items(items, {"anchor": _known("anchor", "y")})
+    assert set(kept) == {"anchor"}
+
+
+def test_drop_inapplicable_dependent_items_keeps_triggered() -> None:
+    anchor = _item("anchor", priority=5)
+    dependent = _item(
+        "dependent",
+        blocking=False,
+        priority=20,
+        depends_on=DependsOn(fact_key="anchor", values=["x"]),
+    )
+    items = {"anchor": anchor, "dependent": dependent}
+    kept = drop_inapplicable_dependent_items(items, {"anchor": _known("anchor", "x")})
+    assert set(kept) == {"anchor", "dependent"}
+
+
+def test_drop_inapplicable_dependent_items_keeps_pending() -> None:
+    """Dropping only happens once the anchor is *known* and outside the
+    trigger set -- genuine uncertainty must never silently remove an item
+    from scoring (same posture as narrow_selected_checklists_by_resolved_
+    facts elsewhere in this module)."""
+
+    anchor = _item("anchor", priority=5)
+    dependent = _item(
+        "dependent",
+        blocking=False,
+        priority=20,
+        depends_on=DependsOn(fact_key="anchor", values=["x"]),
+    )
+    items = {"anchor": anchor, "dependent": dependent}
+    kept = drop_inapplicable_dependent_items(items, {})
+    assert set(kept) == {"anchor", "dependent"}
+
+
+def test_two_round_batching_asks_anchor_then_dependent_not_both_at_once() -> None:
+    """End-to-end of the reported bug's fix at the pure-function level: round
+    1 offers only the anchor; after it resolves to a triggering value, round
+    2 offers the dependent -- never both in the same batch."""
+
+    anchor = _item("anchor", priority=5)
+    dependent = _item(
+        "dependent",
+        blocking=False,
+        priority=20,
+        depends_on=DependsOn(fact_key="anchor", values=["x"]),
+    )
+    items = {"anchor": anchor, "dependent": dependent}
+
+    round1 = select_question_candidates(items, {}, [], batch_size=3)
+    assert [item.fact_key for item in round1] == ["anchor"]
+
+    fact_evidence = {"anchor": _known("anchor", "x")}
+    narrowed_items = drop_inapplicable_dependent_items(items, fact_evidence)
+    round2 = select_question_candidates(
+        narrowed_items, fact_evidence, ["anchor"], batch_size=3
+    )
+    assert [item.fact_key for item in round2] == ["dependent"]

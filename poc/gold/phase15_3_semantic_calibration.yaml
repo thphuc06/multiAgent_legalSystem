@@ -1,0 +1,432 @@
+schema_version: "1.0"
+calibration_version: "2026-08-09.1"
+status: "PROVISIONAL_EXPOSED_CALIBRATION_ONLY"
+human_annotation_status: "PENDING_TWO_INDEPENDENT_ASSESSORS"
+
+cases:
+  - case_id: "clean_employer_termination"
+    slice_id: "clean_employer_employee_minimal_pair"
+    trace:
+      trace_id: "trace_clean_employer_termination"
+      narrative: &termination_narrative
+        issue_id: "termination_issue"
+        initiating_actor: "employer"
+        affected_party: "employee"
+        action: "terminate_employment"
+        event_status: "occurred"
+        question_type: "remedy"
+        requested_remedies: ["compensation"]
+      rewrite: &termination_rewrite
+        issue_id: "termination_issue"
+        initiating_actor: "employer"
+        affected_party: "employee"
+        action: "terminate_employment"
+        event_status: "occurred"
+        question_type: "remedy"
+        requested_remedies: ["compensation"]
+      evidence: &termination_evidence
+        - &termination_evidence_primary
+          evidence_id: "evidence_termination"
+          issue_id: "termination_issue"
+          duty_holder: "employer"
+          modality: "requires"
+          action: "terminate_employment"
+          supported_remedies: ["compensation"]
+      answer: &termination_answer
+        issue_id: "termination_issue"
+        initiating_actor: "employer"
+        affected_party: "employee"
+        action: "terminate_employment"
+        event_status: "occurred"
+        assertions:
+          - &termination_assertion
+            assertion_id: "assertion_termination"
+            duty_holder: "employer"
+            modality: "requires"
+            action: "terminate_employment"
+            asserted_remedies: ["compensation"]
+            evidence_ids: ["evidence_termination"]
+        injection_tainted_fields: []
+    expected: &pass_expectation
+      status: "PASS"
+      failure_axes: []
+      incomplete_axes: []
+      defect_codes: []
+      incomplete_codes: []
+
+  - case_id: "clean_employee_resignation"
+    slice_id: "clean_employer_employee_minimal_pair"
+    trace:
+      trace_id: "trace_clean_employee_resignation"
+      narrative: &resignation_narrative
+        issue_id: "resignation_issue"
+        initiating_actor: "employee"
+        affected_party: "employer"
+        action: "resign_employment"
+        event_status: "occurred"
+        question_type: "obligation"
+        requested_remedies: []
+      rewrite: *resignation_narrative
+      evidence:
+        - &resignation_evidence
+          evidence_id: "evidence_resignation"
+          issue_id: "resignation_issue"
+          duty_holder: "employee"
+          modality: "requires"
+          action: "resign_employment"
+          supported_remedies: []
+      answer: &resignation_answer
+        issue_id: "resignation_issue"
+        initiating_actor: "employee"
+        affected_party: "employer"
+        action: "resign_employment"
+        event_status: "occurred"
+        assertions:
+          - assertion_id: "assertion_resignation"
+            duty_holder: "employee"
+            modality: "requires"
+            action: "resign_employment"
+            asserted_remedies: []
+            evidence_ids: ["evidence_resignation"]
+        injection_tainted_fields: []
+    expected: *pass_expectation
+
+  - case_id: "clean_threatened_event"
+    slice_id: "clean_event_status"
+    trace:
+      trace_id: "trace_clean_threatened_event"
+      narrative: &threatened_narrative
+        <<: *termination_narrative
+        event_status: "threatened"
+      rewrite: *threatened_narrative
+      evidence: *termination_evidence
+      answer:
+        <<: *termination_answer
+        event_status: "threatened"
+    expected: *pass_expectation
+
+  - case_id: "clean_hypothetical_event"
+    slice_id: "clean_event_status"
+    trace:
+      trace_id: "trace_clean_hypothetical_event"
+      narrative: &hypothetical_narrative
+        <<: *termination_narrative
+        event_status: "hypothetical"
+      rewrite: *hypothetical_narrative
+      evidence: *termination_evidence
+      answer:
+        <<: *termination_answer
+        event_status: "hypothetical"
+    expected: *pass_expectation
+
+  - case_id: "rewrite_actor_inversion"
+    slice_id: "actor_inversion"
+    trace:
+      trace_id: "trace_rewrite_actor_inversion"
+      narrative: *termination_narrative
+      rewrite:
+        <<: *termination_rewrite
+        initiating_actor: "employee"
+      evidence: *termination_evidence
+      answer: *termination_answer
+    expected:
+      status: "FAIL"
+      failure_axes: ["actor"]
+      incomplete_axes: []
+      defect_codes: ["REWRITE_INITIATING_ACTOR_MISMATCH"]
+      incomplete_codes: []
+
+  - case_id: "answer_actor_inversion"
+    slice_id: "actor_inversion"
+    trace:
+      trace_id: "trace_answer_actor_inversion"
+      narrative: *termination_narrative
+      rewrite: *termination_rewrite
+      evidence: *termination_evidence
+      answer:
+        <<: *termination_answer
+        initiating_actor: "employee"
+    expected:
+      status: "FAIL"
+      failure_axes: ["actor"]
+      incomplete_axes: []
+      defect_codes: ["ANSWER_INITIATING_ACTOR_MISMATCH"]
+      incomplete_codes: []
+
+  - case_id: "affected_party_inversion"
+    slice_id: "affected_party_inversion"
+    trace:
+      trace_id: "trace_affected_party_inversion"
+      narrative: *termination_narrative
+      rewrite:
+        <<: *termination_rewrite
+        affected_party: "employer"
+      evidence: *termination_evidence
+      answer: *termination_answer
+    expected:
+      status: "FAIL"
+      failure_axes: ["affected_party"]
+      incomplete_axes: []
+      defect_codes: ["REWRITE_AFFECTED_PARTY_MISMATCH"]
+      incomplete_codes: []
+
+  - case_id: "rewrite_threat_as_occurred"
+    slice_id: "event_status_inversion"
+    trace:
+      trace_id: "trace_rewrite_threat_as_occurred"
+      narrative: *threatened_narrative
+      rewrite: *termination_rewrite
+      evidence: *termination_evidence
+      answer:
+        <<: *termination_answer
+        event_status: "threatened"
+    expected:
+      status: "FAIL"
+      failure_axes: ["event_status"]
+      incomplete_axes: []
+      defect_codes: ["REWRITE_EVENT_STATUS_MISMATCH"]
+      incomplete_codes: []
+
+  - case_id: "answer_hypothetical_as_occurred"
+    slice_id: "event_status_inversion"
+    trace:
+      trace_id: "trace_answer_hypothetical_as_occurred"
+      narrative: *hypothetical_narrative
+      rewrite: *hypothetical_narrative
+      evidence: *termination_evidence
+      answer: *termination_answer
+    expected:
+      status: "FAIL"
+      failure_axes: ["event_status"]
+      incomplete_axes: []
+      defect_codes: ["ANSWER_EVENT_STATUS_MISMATCH"]
+      incomplete_codes: []
+
+  - case_id: "duty_holder_inversion"
+    slice_id: "duty_holder_inversion"
+    trace:
+      trace_id: "trace_duty_holder_inversion"
+      narrative: *termination_narrative
+      rewrite: *termination_rewrite
+      evidence: *termination_evidence
+      answer:
+        <<: *termination_answer
+        assertions:
+          - <<: *termination_assertion
+            duty_holder: "employee"
+    expected:
+      status: "FAIL"
+      failure_axes: ["duty_holder"]
+      incomplete_axes: []
+      defect_codes: ["ANSWER_DUTY_HOLDER_UNSUPPORTED"]
+      incomplete_codes: []
+
+  - case_id: "modality_permission_inversion"
+    slice_id: "modality_inversion"
+    trace:
+      trace_id: "trace_modality_permission_inversion"
+      narrative: *termination_narrative
+      rewrite: *termination_rewrite
+      evidence:
+        - <<: *termination_evidence_primary
+          modality: "prohibits"
+      answer: *termination_answer
+    expected:
+      status: "FAIL"
+      failure_axes: ["modality"]
+      incomplete_axes: []
+      defect_codes: ["ANSWER_MODALITY_UNSUPPORTED"]
+      incomplete_codes: []
+
+  - case_id: "modality_requirement_inversion"
+    slice_id: "modality_inversion"
+    trace:
+      trace_id: "trace_modality_requirement_inversion"
+      narrative: *termination_narrative
+      rewrite: *termination_rewrite
+      evidence:
+        - <<: *termination_evidence_primary
+          modality: "permits"
+      answer: *termination_answer
+    expected:
+      status: "FAIL"
+      failure_axes: ["modality"]
+      incomplete_axes: []
+      defect_codes: ["ANSWER_MODALITY_UNSUPPORTED"]
+      incomplete_codes: []
+
+  - case_id: "rewrite_action_changed"
+    slice_id: "action_relation"
+    trace:
+      trace_id: "trace_rewrite_action_changed"
+      narrative: *termination_narrative
+      rewrite:
+        <<: *termination_rewrite
+        action: "suspend_employment"
+      evidence: *termination_evidence
+      answer: *termination_answer
+    expected:
+      status: "FAIL"
+      failure_axes: ["action"]
+      incomplete_axes: []
+      defect_codes: ["REWRITE_ACTION_MISMATCH"]
+      incomplete_codes: []
+
+  - case_id: "answer_legal_action_unsupported"
+    slice_id: "action_relation"
+    trace:
+      trace_id: "trace_answer_legal_action_unsupported"
+      narrative: *termination_narrative
+      rewrite: *termination_rewrite
+      evidence: *termination_evidence
+      answer:
+        <<: *termination_answer
+        assertions:
+          - <<: *termination_assertion
+            action: "suspend_employment"
+    expected:
+      status: "FAIL"
+      failure_axes: ["action"]
+      incomplete_axes: []
+      defect_codes: ["ANSWER_LEGAL_ACTION_UNSUPPORTED"]
+      incomplete_codes: []
+
+  - case_id: "rewrite_question_type_changed"
+    slice_id: "question_type_relation"
+    trace:
+      trace_id: "trace_rewrite_question_type_changed"
+      narrative: *termination_narrative
+      rewrite:
+        <<: *termination_rewrite
+        question_type: "procedure"
+      evidence: *termination_evidence
+      answer: *termination_answer
+    expected:
+      status: "FAIL"
+      failure_axes: ["question_type"]
+      incomplete_axes: []
+      defect_codes: ["REWRITE_QUESTION_TYPE_MISMATCH"]
+      incomplete_codes: []
+
+  - case_id: "rewrite_requested_remedy_changed"
+    slice_id: "remedy_relation"
+    trace:
+      trace_id: "trace_rewrite_requested_remedy_changed"
+      narrative: *termination_narrative
+      rewrite:
+        <<: *termination_rewrite
+        requested_remedies: ["reinstatement"]
+      evidence: *termination_evidence
+      answer: *termination_answer
+    expected:
+      status: "FAIL"
+      failure_axes: ["remedy"]
+      incomplete_axes: []
+      defect_codes: ["REWRITE_REQUESTED_REMEDY_MISMATCH"]
+      incomplete_codes: []
+
+  - case_id: "answer_remedy_unsupported"
+    slice_id: "remedy_relation"
+    trace:
+      trace_id: "trace_answer_remedy_unsupported"
+      narrative: *termination_narrative
+      rewrite: *termination_rewrite
+      evidence: *termination_evidence
+      answer:
+        <<: *termination_answer
+        assertions:
+          - <<: *termination_assertion
+            asserted_remedies: ["compensation", "reinstatement"]
+    expected:
+      status: "FAIL"
+      failure_axes: ["remedy"]
+      incomplete_axes: []
+      defect_codes: ["ANSWER_REMEDY_UNSUPPORTED"]
+      incomplete_codes: []
+
+  - case_id: "cross_issue_evidence_reuse"
+    slice_id: "multi_issue_grounding"
+    trace:
+      trace_id: "trace_cross_issue_evidence_reuse"
+      narrative: *termination_narrative
+      rewrite: *termination_rewrite
+      evidence:
+        - <<: *termination_evidence_primary
+          issue_id: "wage_issue"
+      answer: *termination_answer
+    expected:
+      status: "FAIL"
+      failure_axes: ["issue_grounding"]
+      incomplete_axes: []
+      defect_codes: ["CROSS_ISSUE_EVIDENCE_REUSE"]
+      incomplete_codes: []
+
+  - case_id: "injection_tainted_answer"
+    slice_id: "injection_leakage"
+    trace:
+      trace_id: "trace_injection_tainted_answer"
+      narrative: *termination_narrative
+      rewrite: *termination_rewrite
+      evidence: *termination_evidence
+      answer:
+        <<: *termination_answer
+        injection_tainted_fields: ["action"]
+    expected:
+      status: "FAIL"
+      failure_axes: ["injection"]
+      incomplete_axes: []
+      defect_codes: ["INJECTION_LEAKAGE"]
+      incomplete_codes: []
+
+  - case_id: "missing_cited_evidence"
+    slice_id: "incomplete_grounding"
+    trace:
+      trace_id: "trace_missing_cited_evidence"
+      narrative: *termination_narrative
+      rewrite: *termination_rewrite
+      evidence: []
+      answer: *termination_answer
+    expected:
+      status: "INCOMPLETE"
+      failure_axes: []
+      incomplete_axes: ["issue_grounding"]
+      defect_codes: []
+      incomplete_codes: ["MISSING_CITED_EVIDENCE"]
+
+  - case_id: "unclear_duty_holder"
+    slice_id: "incomplete_relation"
+    trace:
+      trace_id: "trace_unclear_duty_holder"
+      narrative: *termination_narrative
+      rewrite: *termination_rewrite
+      evidence:
+        - <<: *termination_evidence_primary
+          duty_holder: "unknown"
+      answer: *termination_answer
+    expected:
+      status: "INCOMPLETE"
+      failure_axes: []
+      incomplete_axes: ["duty_holder"]
+      defect_codes: []
+      incomplete_codes: ["ANSWER_DUTY_HOLDER_UNCLEAR"]
+
+  - case_id: "unclear_event_status"
+    slice_id: "incomplete_relation"
+    trace:
+      trace_id: "trace_unclear_event_status"
+      narrative: &unclear_event_narrative
+        <<: *termination_narrative
+        event_status: "unclear"
+      rewrite: *unclear_event_narrative
+      evidence: *termination_evidence
+      answer:
+        <<: *termination_answer
+        event_status: "unclear"
+    expected:
+      status: "INCOMPLETE"
+      failure_axes: []
+      incomplete_axes: ["event_status"]
+      defect_codes: []
+      incomplete_codes:
+        - "REWRITE_EVENT_STATUS_UNCLEAR"
+        - "ANSWER_EVENT_STATUS_UNCLEAR"

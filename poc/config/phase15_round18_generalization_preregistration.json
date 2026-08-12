@@ -1,0 +1,330 @@
+{
+  "schema_version": "1.1",
+  "protocol_id": "e81b93e7943c19a99c608db102756f623215c9fa58522665fa5ff3888846d3ae",
+  "protocol_hash_excludes": [
+    "protocol_id"
+  ],
+  "status": "PREREGISTERED_BEFORE_IMPLEMENTATION",
+  "scientific_label": "NON_SEALED_ROUND18_SUCCESSOR_GENERALIZATION_RESEARCH",
+  "date": "2026-08-09",
+  "pre_execution_amendments": [
+    {
+      "id": "A1_SUPPORT_REQUIREMENT_NOT_ENCODED",
+      "reason": "Code-contract inspection before any G0/G1 execution showed that ExpansionResult carries paths and relation types but no required-versus-optional support semantics; the audit must report not_encoded instead of guessing.",
+      "relevance_observation_used": false,
+      "execution_started_before_amendment": false
+    }
+  ],
+  "roadmap_boundary": {
+    "phase15_3_reserved_for_human_reviewed_e2e_quality": true,
+    "baseline_default_unchanged": true,
+    "round18_frozen_unchanged": true,
+    "round22_candidate_set_unchanged": true,
+    "sealed_phase6_phase7_changes_allowed": false,
+    "reseal_allowed": false,
+    "default_promotion_allowed": false
+  },
+  "controls": [
+    "baseline_r2",
+    "round18_experimental"
+  ],
+  "protected_artifacts": {
+    "phase6_local_retrieval_source": {
+      "path": "poc/src/legal_poc/retrieval.py",
+      "sha256": "d1549bd36c0dcb7eae492379d24ac07e51000bf39d4f19ad0222f04799fece64"
+    },
+    "phase6_graph_expansion_source": {
+      "path": "poc/src/legal_poc/neo4j_phase.py",
+      "sha256": "eb281fc6c168b51648cfe7ed618ad3729d93ece74d38d0706143e4177f59860b"
+    },
+    "phase7_packet_source": {
+      "path": "poc/src/legal_poc/phase7.py",
+      "sha256": "9658ccb446d7f64ecffadcc710e6ec2df410f628d2d4f2f86a3983a3092f4b24"
+    },
+    "retrieval_agent_source": {
+      "path": "poc/src/legal_poc/retrieval_agent.py",
+      "sha256": "a05d1744972d28d16ce14c6adf627dd5f92aa54ee6e4f9ef658e7efb65572a9f"
+    },
+    "round18_runtime_source": {
+      "path": "poc/src/legal_poc/phase15_round18.py",
+      "sha256": "19a38bdf9e6cc0ad11cbd121a039353839223527b3f578e74ede9014393388c0"
+    },
+    "round18_profile": {
+      "path": "poc/config/phase15_1_round18_on_demand.yaml",
+      "sha256": "18231829c7672e69a319debc1ac5527c88cfc2a74980e9658c18d4bb9a25020f"
+    },
+    "round18_preregistered_design": {
+      "path": "build/poc/experiments/hybrid_retrieval_research_round18/preregistered_design.json",
+      "sha256": "400cc18b161053af316eff55d302d17cbfc9884c24e85b84af69b28cd27d8cbe"
+    },
+    "round18_frozen_winner": {
+      "path": "build/poc/experiments/hybrid_retrieval_research_round18/frozen_winner.json",
+      "sha256": "ebea27cfef7d1043d5d03cc14778f61feae6a5fd488dd38ee78ba21db66f6f42"
+    },
+    "round22_protocol": {
+      "path": "document/codex_explore/round-22-human-blind-validation-protocol.json",
+      "sha256": "de33bd19013ecd4cd8d61aff8cf426deefac8ba7c054dca7a881e8c3c52456a9"
+    }
+  },
+  "claim_scope": [
+    "TECHNICAL_RETRIEVAL_RESEARCH",
+    "NON_SEALED_E2E_COMPARISON"
+  ],
+  "prohibited_claims": [
+    "SEALED_PASS",
+    "BLIND_VALIDATION_PASS",
+    "LEGAL_VALIDATION",
+    "PRODUCTION_READY",
+    "DEFAULT_RETRIEVER_PROMOTION"
+  ],
+  "anti_overfit_contract": {
+    "runtime_gold_query_literals": 0,
+    "runtime_expected_answer_literals": 0,
+    "runtime_target_provision_literals": 0,
+    "runtime_case_specific_lexical_exceptions": 0,
+    "new_prompt_examples": 0,
+    "prompt_optimization_allowed": false,
+    "maximum_search_validation_ranker_families": 3,
+    "maximum_extra_frozen_models": 1,
+    "random_query_level_split_allowed": false,
+    "family_grouped_split_required": true,
+    "naturalistic_majority_required": true,
+    "validation_reuse_for_retuning_allowed": false,
+    "leave_one_component_out_ablation_required": true,
+    "simpler_candidate_wins_exact_ties": true
+  },
+  "relation_schema": {
+    "query_fields": [
+      "initiator",
+      "affected_party",
+      "action",
+      "event_status",
+      "polarity",
+      "time_reference",
+      "requested_remedy"
+    ],
+    "candidate_fields": [
+      "duty_holder",
+      "beneficiary_or_affected_party",
+      "trigger_action",
+      "trigger_status",
+      "polarity",
+      "remedy_type",
+      "valid_time_interval"
+    ],
+    "multiple_issue_frames_allowed": true,
+    "unknown_is_neutral": true,
+    "low_confidence_is_neutral": true,
+    "hard_legal_gate": false,
+    "runtime_python_literals_allowed": false,
+    "candidate_artifact_provenance_required": true
+  },
+  "stages": [
+    {
+      "id": "G0",
+      "name": "evaluator_and_inventory_freeze",
+      "mechanism_change": false,
+      "implementation_authorized_by_this_protocol": true,
+      "gate": "deterministic evaluator selftests pass and protected inventories remain unchanged"
+    },
+    {
+      "id": "G1",
+      "name": "candidate_local_temporal_audit",
+      "mechanism_change": false,
+      "implementation_authorized_by_this_protocol": true,
+      "gate": "every aggregate ambiguity is classified by candidate and required support role"
+    },
+    {
+      "id": "G2",
+      "name": "fail_closed_temporal_isolation_candidate",
+      "mechanism_change": true,
+      "implementation_authorized_by_this_protocol": false,
+      "gate": "zero unsafe partial packets and lower false temporal abstention on independent validation"
+    },
+    {
+      "id": "G3",
+      "name": "hybrid_union_candidate_generation",
+      "mechanism_change": true,
+      "implementation_authorized_by_this_protocol": false,
+      "gate": "recall_at_5 and temporal validity do not regress overall or by domain"
+    },
+    {
+      "id": "G4",
+      "name": "relation_aware_reranking",
+      "mechanism_change": true,
+      "implementation_authorized_by_this_protocol": false,
+      "gate": "positive relation and naturalistic net wins with no subject polarity temporal or recall regression"
+    },
+    {
+      "id": "G5",
+      "name": "optional_frozen_cross_encoder",
+      "mechanism_change": true,
+      "implementation_authorized_by_this_protocol": false,
+      "gate": "statistically supported incremental value and successful removal ablation"
+    },
+    {
+      "id": "G6",
+      "name": "combination_ablation_and_new_blind_handoff",
+      "mechanism_change": false,
+      "implementation_authorized_by_this_protocol": false,
+      "gate": "one frozen successor and a new independent blind protocol"
+    }
+  ],
+  "temporal_contract": {
+    "phase15_2b_date_adapter_fix_is_preserved": true,
+    "per_seed_audit_required": true,
+    "ambiguity_types": [
+      "gap",
+      "overlap"
+    ],
+    "owner_roles": [
+      "seed",
+      "support"
+    ],
+    "support_requirement_states": [
+      "required",
+      "optional",
+      "not_encoded"
+    ],
+    "infer_missing_dates_allowed": false,
+    "drop_required_ambiguous_edge_allowed": false,
+    "selected_candidate_requires_complete_current_path": true,
+    "frozen_verification_checker_reused": true
+  },
+  "g1_live_diagnostic": {
+    "question_sha256": "2b4aa8d62611de876f905cba7567bc40680ca9ef4471673b2917ac43dbcad3bd",
+    "question_text_persisted": false,
+    "domain": "lao_dong",
+    "as_of_date": "2026-08-09",
+    "profiles": [
+      "baseline_r2",
+      "round18_experimental"
+    ],
+    "cache_mode": "bypass",
+    "runs_per_profile": 1,
+    "output": "redacted_hashes_counts_roles_and_safe_relation_codes_only"
+  },
+  "hybrid_union_candidate": {
+    "dense_depth": 30,
+    "learned_sparse_depth": 30,
+    "bm25_depth": 30,
+    "include_explicit_document_identity": true,
+    "deduplicate_unit": "provision",
+    "pool_depth_sweep_allowed": false,
+    "canonical_embedding_model_unchanged": true,
+    "embedding_revision_unchanged": true,
+    "embedding_text_policy_unchanged": true,
+    "new_database_allowed": false,
+    "new_artifacts_namespaced_non_sealed": true
+  },
+  "relation_candidate_budget": {
+    "maximum_policies": 2,
+    "policies": [
+      "confidence_gated_tie_breaker",
+      "confidence_gated_monotonic_reranker_feature"
+    ],
+    "unknown_fallback": "hybrid_union_order",
+    "new_model_call_required": false
+  },
+  "data_policy": {
+    "tune": {
+      "may_use_exposed_repository_queries": true,
+      "may_support_acceptance_claim": false
+    },
+    "search_validation": {
+      "minimum_queries": 180,
+      "minimum_per_deep_domain": 60,
+      "minimum_naturalistic_fraction": 0.6,
+      "topic_family_disjoint_from_tune": true,
+      "target_family_disjoint_from_tune": true,
+      "paraphrase_family_disjoint_from_tune": true,
+      "human_reviewed_qrels": true,
+      "exact_owner_version_required": true,
+      "temporal_rationale_required": true,
+      "one_score_per_frozen_candidate": true
+    },
+    "blind": {
+      "new_holdout_required": true,
+      "round22_reuse_allowed": false,
+      "minimum_topic_authors": 2,
+      "minimum_legal_assessors": 2,
+      "minimum_adjudicators": 1,
+      "all_roles_disjoint_from_development": true,
+      "one_final_score": true
+    }
+  },
+  "required_slices": [
+    "naturalistic",
+    "subject_or_affected_party_swap",
+    "negation",
+    "occurred_threatened_hypothetical",
+    "multi_issue",
+    "authority_or_cross_document",
+    "dated_or_version_sensitive"
+  ],
+  "metrics": [
+    "exact_owner_version_top1",
+    "provision_top1",
+    "mrr",
+    "provision_recall_at_5",
+    "new_dated_version_failures",
+    "accepted_temporal_ambiguity_count",
+    "relation_error_rate",
+    "polarity_error_rate",
+    "modality_error_rate",
+    "evidence_ready_rate",
+    "reason_specific_abstention_rate",
+    "grounded_final_answer_rate",
+    "structural_verifier_defects",
+    "warm_latency_p50_seconds",
+    "warm_latency_p95_seconds",
+    "peak_rss_bytes",
+    "peak_vram_bytes"
+  ],
+  "search_validation_acceptance": {
+    "new_dated_version_failures": 0,
+    "accepted_temporal_ambiguity_count": 0,
+    "recall_at_5_may_decrease_overall": false,
+    "recall_at_5_may_decrease_by_domain": false,
+    "minimum_candidate_only_exact_wins": 8,
+    "maximum_exact_losses": 2,
+    "minimum_net_exact_wins": 6,
+    "minimum_naturalistic_net_exact_wins": 2,
+    "minimum_relation_slice_net_exact_wins": 3,
+    "maximum_mcnemar_p": 0.05,
+    "positive_mean_mrr_delta": true,
+    "maximum_mrr_randomization_p": 0.05,
+    "cache_bypassed_deterministic_repetitions": 3,
+    "maximum_round18_warm_p95_ratio": 1.5,
+    "maximum_warm_retrieval_p95_seconds": 2.5,
+    "underpowered_result": "INCONCLUSIVE"
+  },
+  "complexity_budget": {
+    "maximum_new_profiles": 1,
+    "maximum_new_rank_signals": 3,
+    "maximum_extra_frozen_models": 1,
+    "maximum_runtime_few_shot_examples": 0,
+    "maximum_query_or_provision_exceptions": 0,
+    "maximum_relation_schemas": 1,
+    "maximum_new_databases": 0
+  },
+  "decision_states": [
+    "GENERALIZED_CANDIDATE_READY_FOR_NEW_BLIND_AUDIT",
+    "INCONCLUSIVE_NO_GENERALIZABLE_GAIN",
+    "STOP_SAFETY_OR_COMPLEXITY_REGRESSION"
+  ],
+  "immediate_authorized_scope": [
+    "G0",
+    "G1"
+  ],
+  "stop_rule": "Do not implement G2 through G5 until the G1 report classifies remaining temporal paths and the user reviews the safety boundary; after search-validation is opened, any candidate change requires a new validation set; after blind scoring, any change requires a new blind holdout.",
+  "sources": {
+    "bge_m3": "https://arxiv.org/abs/2402.03216",
+    "vidrill": "https://aclanthology.org/2025.vlsp-1.17/",
+    "event_based_legal_retrieval": "https://aclanthology.org/2023.acl-long.777/",
+    "role_aware_legal_retrieval": "https://doi.org/10.1016/j.ipm.2026.104816",
+    "version_aware_rag": "https://arxiv.org/abs/2510.08109",
+    "beir": "https://arxiv.org/abs/2104.08663",
+    "few_shot_dilemma": "https://doi.org/10.1109/FLLM67465.2025.11391015"
+  }
+}

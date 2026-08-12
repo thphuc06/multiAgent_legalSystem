@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "profile_id": "phase15_6_post_gate_h_deferral_2026_08_11",
+  "status": "OWNER_AUTHORIZED_TECHNICAL_DEMO_CLOSEOUT",
+  "gate_h_status": "DEFERRED_BY_OWNER",
+  "active_demo_stack": "phase15_5_deepseek_primary",
+  "active_graph_builder": "legal_poc.intake_graph_phase15.build_phase15_full_graph",
+  "active_ui": "poc/scripts/debug_ui.py",
+  "runtime_authorization": false,
+  "search_validation_authorized": false,
+  "allowed_claims": [
+    "LOCAL_TECHNICAL_DEMO",
+    "FAIL_CLOSED_ENGINEERING_EVIDENCE"
+  ],
+  "forbidden_claims": [
+    "SEMANTIC_GENERALIZATION_PASS",
+    "LEGAL_ACCURACY",
+    "LEGAL_REVIEWED",
+    "PRODUCTION_READY"
+  ],
+  "prohibited_runtime_modules": [
+    "legal_poc.phase15_6_issue_inventory_extractor",
+    "legal_poc.phase15_6_token_indexed_extractor",
+    "legal_poc.phase15_6_code_owned_graph_extractor"
+  ],
+  "runtime_isolation_sources": [
+    "poc/scripts/debug_ui.py",
+    "poc/src/legal_poc/intake_graph_phase15.py",
+    "poc/src/legal_poc/phase15_runtime.py",
+    "poc/src/legal_poc/phase15_5_authority_scope.py"
+  ],
+  "required_paths": [
+    "poc/config/llm_backend_primary.yaml",
+    "poc/config/phase15_5_authority_scope_guard.json",
+    "poc/scripts/debug_ui.py",
+    "poc/src/legal_poc/intake_graph_phase15.py",
+    "poc/src/legal_poc/phase15_runtime.py",
+    "poc/src/legal_poc/phase15_5_authority_scope.py"
+  ],
+  "required_python_modules": [
+    "streamlit",
+    "langgraph.graph",
+    "pydantic",
+    "neo4j",
+    "torch",
+    "sentence_transformers"
+  ],
+  "frozen_r2_2_artifacts": {
+    "poc/src/legal_poc/phase15_6_code_owned_graph_extractor.py": "27f23c28cac6d008c4215044ca0052be31cc0ad56658458e218e69cd2af9cf55",
+    "poc/config/phase15_6_r2_2_code_owned_graph.yaml": "e21a0ab32f6cb7108db337e82539c6b24a46dcf00ff10a322ebfbc20104db0c4",
+    "poc/gold/phase15_6_r2_engineering_diagnostic.yaml": "47c75e994b5425f66e1723030b8ea89bd233a5388a6b7949f8e1c08ac7d7d045",
+    "poc/gold/phase15_6_r2_2_prospective_ood_diagnostic.yaml": "d1f7466d8ae5d30f902a72b3a0658aa3df6e35a666b964986b1b8265081e5a5c",
+    "poc/gold/phase15_6_r2_2_memoryless_subagent_diagnostic.yaml": "d82df92b793bdbbd841248d7a1d7be38c1b68976dd5acd8c033190451749ce96"
+  }
+}

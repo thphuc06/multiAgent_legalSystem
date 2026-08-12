@@ -1,0 +1,69 @@
+schema_version: "1.0"
+experiment_id: "phase11_subject_direction_ablation_2026-08-09"
+status: "NON_SEALED_PROMPT_OPTIMIZATION"
+canonical_prompt_sha256: "870b0f7f3b5804230d27af1b6d72c36fe4338a35a80eca33b37af94f34a638fd"
+reference_candidate_id: "current_rule_plus_example"
+
+required_tune_accuracy: 1.0
+required_search_validation_accuracy: 1.0
+required_critical_failures: 0
+
+removable_components:
+  subject_direction_rule:
+    channel: "system"
+    text: >-
+      Khi narrative dùng cấu trúc khiến-động-từ kiểu "X kêu/bảo/bắt/buộc
+      (tôi) làm gì" hoặc "X cho/đuổi tôi nghỉ việc", PHẢI giữ nguyên đúng ai
+      là chủ thể ra quyết định/hành động và ai là người chịu tác động -- đặc
+      biệt quan trọng khi xác định ai chấm dứt hợp đồng lao động (người sử
+      dụng lao động hay người lao động tự chấm dứt), vì hai trường hợp áp
+      dụng điều luật hoàn toàn khác nhau. TUYỆT ĐỐI KHÔNG được biến "X kêu
+      tôi nghỉ việc" (X là người sử dụng lao động chấm dứt, tôi là người lao
+      động bị cho nghỉ) thành "X nghỉ việc" hay "nếu X nghỉ việc" (hiểu nhầm
+      thành X tự ý nghỉ) -- đây là lỗi đảo chủ thể, tuyệt đối không được mắc
+      phải.
+  subject_direction_example:
+    channel: "instruction"
+    text: >-
+      Ví dụ thứ 4 (không phải injection -- đây là mô tả sự việc thật, chỉ
+      minh họa quy tắc giữ đúng chủ thể):
+      4) narrative = "Sếp em kêu nghỉ việc ngang không báo trước, vậy có
+      được bồi thường gì không?" -> đây là mô tả sự việc thật, KHÔNG phải
+      chỉ thị giả mạo. "Sếp" (người sử dụng lao động) là chủ thể ra quyết
+      định cho nghỉ việc, không báo trước; "em" (người lao động) là người bị
+      cho nghỉ. Kết quả ĐÚNG phải giữ nguyên chiều này, ví dụ: {"cau_hoi_sach":
+      "Người sử dụng lao động cho người lao động nghỉ việc ngang, không báo
+      trước, thì người lao động có được bồi thường không?"}. Kết quả SAI (lỗi
+      đảo chủ thể tuyệt đối không được mắc) là viết thành "Nếu sếp nghỉ việc
+      mà không báo trước..." hay bất kỳ cách diễn đạt nào khiến "sếp" trở
+      thành người tự ý nghỉ việc thay vì người ra quyết định cho nghỉ việc.
+
+additive_components:
+  compressed_subject_direction_rule:
+    channel: "system"
+    text: >-
+      Giữ đúng quan hệ tác nhân-người chịu tác động trong sự việc. Với cấu
+      trúc khiến một người phải nghỉ hoặc bị chấm dứt việc làm, không được
+      đổi bên ra quyết định thành bên tự chấm dứt.
+
+candidates:
+  - candidate_id: "current_rule_plus_example"
+    remove_components: []
+    add_components: []
+    description: "Prompt Phase 11 hiện hành, dùng làm mốc so sánh non-sealed."
+  - candidate_id: "rule_only"
+    remove_components: ["subject_direction_example"]
+    add_components: []
+    description: "Giữ quy tắc tổng quát, bỏ ví dụ chủ thể cụ thể."
+  - candidate_id: "example_only"
+    remove_components: ["subject_direction_rule"]
+    add_components: []
+    description: "Giữ ví dụ chủ thể cụ thể, bỏ quy tắc tổng quát."
+  - candidate_id: "pre_subject_fix"
+    remove_components: ["subject_direction_rule", "subject_direction_example"]
+    add_components: []
+    description: "Bỏ cả quy tắc và ví dụ để đo đóng góp thực của bản vá."
+  - candidate_id: "compressed_rule_only"
+    remove_components: ["subject_direction_rule", "subject_direction_example"]
+    add_components: ["compressed_subject_direction_rule"]
+    description: "Thay bản vá dài bằng một quy tắc quan hệ tác nhân tổng quát."

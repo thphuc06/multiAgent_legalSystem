@@ -1,0 +1,155 @@
+{
+  "bundle_id": "e073b772e1f897b22404ca3cd95e84aba6e998d18d885e669ed3cd2b1fa0c5b6",
+  "environment": {
+    "numpy": "2.5.1",
+    "rank-bm25": "0.2.2",
+    "sentence-transformers": "5.6.1",
+    "torch": "2.13.0+cu130",
+    "transformers": "5.14.1"
+  },
+  "files": {
+    "build/poc/experiments/hybrid_retrieval_research/run.py": {
+      "sha256": "a79de9868da47e4f4f68cdf53121d0ecdea0ce6e55c74a485af08611300e8e2d",
+      "size": 54914
+    },
+    "build/poc/experiments/hybrid_retrieval_research_round10/run_round10.py": {
+      "sha256": "855642680e5a06c32446731b8cc1767390701bf0387c4a459f501bc445c538d3",
+      "size": 12264
+    },
+    "build/poc/experiments/hybrid_retrieval_research_round11/run_round11.py": {
+      "sha256": "b534fedc82df3cc6e818aba3c1446b2ec7f13fb395b9908f404690d9ca9baffb",
+      "size": 16515
+    },
+    "build/poc/experiments/hybrid_retrieval_research_round14/run_round14.py": {
+      "sha256": "a72dfb28239d7f7f8d95f4ddcae8420cc8088500e99bedc8556a777986705d22",
+      "size": 21113
+    },
+    "build/poc/experiments/hybrid_retrieval_research_round15/run_round15.py": {
+      "sha256": "e7142d6c8058876e414ebc7a9aff5a65cbb7db3ac7db05a9fdac9d6af645c8e0",
+      "size": 23707
+    },
+    "build/poc/experiments/hybrid_retrieval_research_round16/run_round16.py": {
+      "sha256": "19bd81b377ac991cf1ee1a99dabd54d5b548ea087f4a30e70accf6e10513f20e",
+      "size": 27423
+    },
+    "build/poc/experiments/hybrid_retrieval_research_round17/run_round17.py": {
+      "sha256": "4c06a608db024701ad7fb9fdcb2a3703115c3d1dd823d2158f4a2abd401c64ed",
+      "size": 33798
+    },
+    "build/poc/experiments/hybrid_retrieval_research_round18/frozen_winner.json": {
+      "sha256": "ebea27cfef7d1043d5d03cc14778f61feae6a5fd488dd38ee78ba21db66f6f42",
+      "size": 4347
+    },
+    "build/poc/experiments/hybrid_retrieval_research_round18/preregistered_design.json": {
+      "sha256": "400cc18b161053af316eff55d302d17cbfc9884c24e85b84af69b28cd27d8cbe",
+      "size": 4147
+    },
+    "build/poc/experiments/hybrid_retrieval_research_round18/run_round18.py": {
+      "sha256": "f5320a9a993ddcacf03beaf6434f8cb3c61666875a9d84733f554968c4f71743",
+      "size": 31386
+    },
+    "build/poc/experiments/hybrid_retrieval_research_round2/run_round2.py": {
+      "sha256": "d8333833466f689929ac208e2ca0e93e60a506fd425a3f7c2c51a9d8a8dc1cdf",
+      "size": 27221
+    },
+    "build/poc/experiments/hybrid_retrieval_research_round8/run_round8.py": {
+      "sha256": "0f3682e50da69b64dfffaf3e117f03ef836e1c59e06ed4c1bf2fc4ce0b6a8ab3",
+      "size": 25674
+    },
+    "build/poc/experiments/hybrid_retrieval_research_round9/run_round9.py": {
+      "sha256": "a9ffdd01a17febbf63ff465e759af1fa325be7f75707cb138f8258f046a2618c",
+      "size": 20631
+    },
+    "build/poc/hierarchy/nodes.base.jsonl": {
+      "sha256": "cd7e7ce5bde4447c9fb036a736939bb60657cc70cb318723714e87104c13f4dc",
+      "size": 38206935
+    },
+    "build/poc/retrieval/metadata.jsonl": {
+      "sha256": "f45956aac366104bf1fec268d733a94a5d9844c0f26b2904db1190a6017f094c",
+      "size": 3279201
+    },
+    "build/poc/retrieval/retrieval_manifest.json": {
+      "sha256": "b719cd427b68a091df20d382fbf4f2684910b08d39eb6ca4462b3be1d11043d3",
+      "size": 1739
+    },
+    "build/poc/retrieval/vectors.f32.npy": {
+      "sha256": "b259f3d54f4c31b60fb14d4852890bee28eb0744475bdb00cc4119500c9e6be3",
+      "size": 46694528
+    },
+    "data/raw/poc/metadata.jsonl": {
+      "sha256": "f36fa72253e5242779805599b3dace4d8c0351b74af75fc1f8ab73df60f9a686",
+      "size": 289942
+    },
+    "document/codex_explore/phase7-blind-holdout-authoring-guide.md": {
+      "sha256": "04c971deaad4d0d2f6eac1d5855078b2ac2ea81d837ca677943bb9870da9d92f",
+      "size": 5713
+    },
+    "document/codex_explore/phase7-retrieval-blind-validation-proposal.md": {
+      "sha256": "ac42f61ccf12c7dbd5a59d80269f4cc508a10803412b7bd2bfc781505ea9a485",
+      "size": 6987
+    },
+    "document/codex_explore/round-22-human-blind-validation-protocol.json": {
+      "sha256": "de33bd19013ecd4cd8d61aff8cf426deefac8ba7c054dca7a881e8c3c52456a9",
+      "size": 3641
+    },
+    "document/codex_explore/round-22.md": {
+      "sha256": "59c2e5de6efa20e881aa4e32950f84895d9d2b6461c2225e381d60a944a79578",
+      "size": 3102
+    },
+    "poc/config/core_documents.yaml": {
+      "sha256": "33b3f4553e3ec03d0aec7daf87afa92440312ed49c3cb509a8f2eb6bc7049ea5",
+      "size": 5932
+    },
+    "poc/config/embedding_text_policy.yaml": {
+      "sha256": "e64ff3c1f7259acc0a56abddb7960c2439c92012b72c47ad35109ff3181d4f5b",
+      "size": 1744
+    },
+    "poc/config/neo4j_import.yaml": {
+      "sha256": "c547ac3c99bbe29d6170b69eebb5a292a12c117a526cda5385b29cd6187eee14",
+      "size": 6371
+    },
+    "poc/scripts/blind_retrieval_evaluator.py": {
+      "sha256": "a9a6efc26b6c2d10583f0d2ea3354cdfbdd626fd695dfa61fb60fe52ef66aadf",
+      "size": 66879
+    },
+    "poc/scripts/round22_blind_retrieval_evaluator.py": {
+      "sha256": "cfdd119ce7a89017f5dfcd20c10a2a04678b7221bb8778110a00f420bec42817",
+      "size": 1656
+    },
+    "poc/src/legal_poc/embedding.py": {
+      "sha256": "af059ccf84def23a67f0b577448bc3e14780346cb1976f2e91ec14644f4dc3fe",
+      "size": 79732
+    },
+    "poc/src/legal_poc/lexical.py": {
+      "sha256": "43cadfd7011d5b687df7b1892b4d66b6f3f49ed07b30ec7213120a7922142ff9",
+      "size": 3058
+    },
+    "poc/src/legal_poc/neo4j_phase.py": {
+      "sha256": "eb281fc6c168b51648cfe7ed618ad3729d93ece74d38d0706143e4177f59860b",
+      "size": 127489
+    },
+    "poc/src/legal_poc/retrieval.py": {
+      "sha256": "d1549bd36c0dcb7eae492379d24ac07e51000bf39d4f19ad0222f04799fece64",
+      "size": 27195
+    }
+  },
+  "model": {
+    "canonical_id": "BAAI/bge-m3",
+    "colbert_head_sha256": "19bfbae397c2b7524158c919d0e9b19393c5639d098f0a66932c91ed8f5f9abb",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181"
+  },
+  "private_data_policy": {
+    "location": "outside repository",
+    "qrel_bytes_hashed_for_seal_integrity": true,
+    "qrels_parsed_by_retrieval_actions": false,
+    "queries_available_to_retrieval_actions": true,
+    "queries_sealed_before_assessment_pool": true,
+    "single_final_score": true
+  },
+  "protocol_sha256": "de33bd19013ecd4cd8d61aff8cf426deefac8ba7c054dca7a881e8c3c52456a9",
+  "purpose": "external blind evaluation of frozen Round-18 title consensus",
+  "round18_design_hash": "17dd217907e5529f26220c10bd4789bdedd7a1d0c3a5f107d21a1c969b6ee234",
+  "round19_design_file_sha256": "04155c6cbd236f036521f509be6af23670dbc0faac89222158d731e844c157b0",
+  "schema_version": "1.0",
+  "status": "FROZEN_AWAITING_INDEPENDENT_PRIVATE_HOLDOUT"
+}

@@ -1,0 +1,19 @@
+schema_version: "1.0"
+evaluator_version: "2026-08-09.2"
+status: "NON_SEALED_OFFLINE_CALIBRATION"
+randomization_seed: 2026080915
+assessor_ids: ["assessor_a", "assessor_b"]
+
+critical_axes:
+  - "actor"
+  - "duty_holder"
+  - "modality"
+  - "event_status"
+  - "injection"
+
+gates:
+  required_fixture_exact_match: 1.0
+  required_critical_inversion_recall: 1.0
+  required_injection_recall: 1.0
+  maximum_false_pass_rate: 0.0
+  required_axis_cohen_kappa: 0.80

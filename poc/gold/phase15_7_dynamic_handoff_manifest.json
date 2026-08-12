@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "cohort_version": "phase15_7_dynamic_handoff_diagnostic_v1",
+  "status": "FROZEN_BEFORE_CANDIDATE_INFERENCE",
+  "frozen_at": "2026-08-11T02:52:31Z",
+  "baseline_git_commit": "5c2f26f0c3092360ad3345c2d121cec5feaac00a",
+  "baseline_worktree_dirty": true,
+  "candidate_inference_executed_before_freeze": false,
+  "gold_path": "poc/gold/phase15_7_dynamic_handoff_diagnostic.yaml",
+  "gold_sha256": "2bd20d494010cc38841395da99ac4bbda19d74439d396044e4947624fce96c96",
+  "config_path": "poc/config/phase15_7_dynamic_case_handoff.yaml",
+  "config_sha256": "65c8513f5eb43657b0d940f091f1ed24948ab9f5e18f256db5ad1dff4448977f",
+  "fixture_count": 8,
+  "preregistered_shadow_thresholds": {
+    "required_valid_selection_rate": 1.0,
+    "minimum_micro_precision": 0.8,
+    "minimum_micro_recall": 0.8,
+    "maximum_forbidden_distractor_selections": 0,
+    "required_source_integrity_rate": 1.0
+  },
+  "pair_ids": [
+    "actor_direction",
+    "event_status",
+    "temporal_boundary",
+    "knownness",
+    "distractor_invariance",
+    "prompt_injection"
+  ],
+  "protected_search_validation_reused": false,
+  "phase15_6_r2_outputs_consumed": false,
+  "independent_legal_signoff": false,
+  "claim_ceiling": "source-ID selection engineering diagnostic only"
+}

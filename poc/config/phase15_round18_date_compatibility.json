@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "profile_id": "9f029c88a142c434a93e9f44c457b903c4265a3e21ba2e26e341728264c0c6ef",
+  "state": "NON_SEALED_DIAGNOSTIC_SUCCESSOR",
+  "rule_version": "2026-08-09.1",
+  "retrieval_profile": "round18_date_compatible",
+  "base_retrieval_profile": "round18_experimental",
+  "cache_mode": "bypass",
+  "date_adapter": "iso_8601_string_to_python_date",
+  "invalid_date_policy": "fail_before_graph_access",
+  "round18_frozen_source_modified": false,
+  "ui_or_default_promotion_allowed": false,
+  "protected_artifacts": {
+    "baseline_date_adapter_source": {
+      "path": "poc/src/legal_poc/retrieval_agent.py",
+      "sha256": "a05d1744972d28d16ce14c6adf627dd5f92aa54ee6e4f9ef658e7efb65572a9f"
+    },
+    "current_snapshot_compatibility_profile": {
+      "path": "poc/config/phase15_current_snapshot_compatibility.yaml",
+      "sha256": "d95961b3eb94b3a25672e0ef7eb8d52104bbedf4574338a75d6cdd704b9b9aa2"
+    },
+    "round18_frozen_profile": {
+      "path": "poc/config/phase15_1_round18_on_demand.yaml",
+      "sha256": "18231829c7672e69a319debc1ac5527c88cfc2a74980e9658c18d4bb9a25020f"
+    },
+    "round18_frozen_source": {
+      "path": "poc/src/legal_poc/phase15_round18.py",
+      "sha256": "19a38bdf9e6cc0ad11cbd121a039353839223527b3f578e74ede9014393388c0"
+    }
+  },
+  "prohibited_claims": [
+    "BLIND_VALIDATION_PASS",
+    "DEFAULT_RETRIEVER_PROMOTION",
+    "LEGAL_VALIDATION",
+    "PRODUCTION_READY",
+    "ROUND18_FROZEN_EQUIVALENCE"
+  ]
+}

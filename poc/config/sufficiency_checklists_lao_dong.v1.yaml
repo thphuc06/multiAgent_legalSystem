@@ -113,6 +113,10 @@ checklists:
           thời hạn báo trước của người sử dụng lao động phụ thuộc vào loại
           hợp đồng lao động theo Điều 36 Khoản 2 Bộ luật Lao động 2019 (45
           ngày / 30 ngày / 3 ngày làm việc tùy loại hợp đồng).
+        depends_on:
+          fact_key: "can_cu_cham_dut_hop_dong_dieu_34"
+          values:
+            - "nsdld_don_phuong_cham_dut_theo_dieu_36"
         owner_ids:
           - "khoan:dieu:139264:main:36:2"
         provenance: >-
@@ -301,8 +305,18 @@ checklists:
           kiện hưởng lương hưu ra khỏi diện được trợ cấp thôi việc, dù thuộc
           một trong các căn cứ chấm dứt hợp đồng còn lại. Câu hỏi này không
           bắt buộc (blocking=false) vì chỉ có ý nghĩa khi căn cứ chấm dứt hợp
-          đồng thuộc nhóm được trợ cấp; catalog v1 chưa có cơ chế hỏi có điều
-          kiện theo câu trả lời trước đó.
+          đồng thuộc nhóm được trợ cấp.
+        depends_on:
+          fact_key: "can_cu_cham_dut_hop_dong_dieu_34"
+          values:
+            - "het_han_hop_dong"
+            - "hoan_thanh_cong_viec_theo_hop_dong"
+            - "hai_ben_thoa_thuan_cham_dut"
+            - "nld_bi_ket_an_tu_hoac_cam_lam_cong_viec_theo_ban_an"
+            - "nld_chet_mat_tich_hoac_mat_nang_luc_hanh_vi_dan_su"
+            - "nsdld_ca_nhan_chet_hoac_cham_dut_hoat_dong_khong_nguoi_dai_dien"
+            - "nld_don_phuong_cham_dut_theo_dieu_35"
+            - "nsdld_don_phuong_cham_dut_theo_dieu_36"
         owner_ids:
           - "khoan:dieu:139264:main:46:1"
         provenance: >-
@@ -310,7 +324,11 @@ checklists:
           id="khoan:dieu:139264:main:46:1" ngay 2026-08-02: "...trừ trường
           hợp đủ điều kiện hưởng lương hưu theo quy định của pháp luật về bảo
           hiểm xã hội...". Doi chieu Van ban hop nhat 18/VBHN-VPQH 2026
-          (WebFetch 2026-08-02): khong doi.
+          (WebFetch 2026-08-02): khong doi. depends_on.values = dung
+          Khoan {1,2,3,4,6,7,9,10} theo item can_cu_cham_dut_hop_dong_dieu_34
+          o tren (Khoan 5,8,12,13 khong dan toi tro cap; Khoan 11 khong thuoc
+          checklist nay) -- suy tu chinh vi_sao_hoi da duyet cua item do,
+          khong phai nghien cuu phap ly moi (2026-08-09).
         review_status: "approved"
       - fact_key: "tu_y_bo_viec_5_ngay_lien_tuc"
         value_type: "boolean"
@@ -328,8 +346,18 @@ checklists:
           Điều 46 Khoản 1 dẫn chiếu điểm e Khoản 1 Điều 36 loại trừ trường
           hợp này ra khỏi diện được trợ cấp thôi việc. Câu hỏi này không bắt
           buộc (blocking=false) vì chỉ có ý nghĩa khi căn cứ chấm dứt hợp
-          đồng thuộc nhóm được trợ cấp; catalog v1 chưa có cơ chế hỏi có điều
-          kiện theo câu trả lời trước đó.
+          đồng thuộc nhóm được trợ cấp.
+        depends_on:
+          fact_key: "can_cu_cham_dut_hop_dong_dieu_34"
+          values:
+            - "het_han_hop_dong"
+            - "hoan_thanh_cong_viec_theo_hop_dong"
+            - "hai_ben_thoa_thuan_cham_dut"
+            - "nld_bi_ket_an_tu_hoac_cam_lam_cong_viec_theo_ban_an"
+            - "nld_chet_mat_tich_hoac_mat_nang_luc_hanh_vi_dan_su"
+            - "nsdld_ca_nhan_chet_hoac_cham_dut_hoat_dong_khong_nguoi_dai_dien"
+            - "nld_don_phuong_cham_dut_theo_dieu_35"
+            - "nsdld_don_phuong_cham_dut_theo_dieu_36"
         owner_ids:
           - "khoan:dieu:139264:main:46:1"
           - "diem:khoan:dieu:139264:main:36:1:e"
@@ -339,7 +367,9 @@ checklists:
           36") va id="diem:khoan:dieu:139264:main:36:1:e" ("Người lao động tự
           ý bỏ việc mà không có lý do chính đáng từ 05 ngày làm việc liên tục
           trở lên") ngay 2026-08-02. Doi chieu Van ban hop nhat 18/VBHN-VPQH
-          2026 (WebFetch 2026-08-02): khong doi.
+          2026 (WebFetch 2026-08-02): khong doi. depends_on.values: xem chu
+          thich o item du_dieu_kien_huong_luong_huu o tren, cung mot ly do
+          (2026-08-09).
         review_status: "approved"
 
   - checklist_id: "dieu_kien_huong_tro_cap_mat_viec_lam"

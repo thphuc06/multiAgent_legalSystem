@@ -1,0 +1,15 @@
+schema_version: "1.0"
+rule_version: "2026-08-09.1"
+status: "NON_SEALED_DETERMINISTIC_SHADOW"
+maximum_issues: 16
+maximum_source_spans_per_issue: 16
+maximum_entities_per_issue: 32
+maximum_events_per_issue: 32
+maximum_remedies_per_issue: 16
+maximum_missing_facts_per_issue: 16
+maximum_retrieval_intents_per_issue: 8
+maximum_claims: 128
+maximum_evidence_groups: 128
+maximum_evidence_per_group: 16
+runtime_authorization: false
+sealed_actions_available: false

@@ -1,0 +1,9 @@
+{
+  "config_sha256": "d3e6500d03d53dd0845fb0761b0e912247885bba75bd2b6edc9b7c43dcaae7e4",
+  "extractor_source_sha256": "ea753682259f40dd05e6e7d8e74ba59e7c153585b43cd4a31b2c095ea273b86e",
+  "pilot_sha256": "80c6c7760ad538823db858750cc1aaf1d58aa20ca1800352ab66267631f01da8",
+  "runtime_authorization": false,
+  "schema_version": "1.0",
+  "sealed_actions_available": false,
+  "status": "FROZEN_BEFORE_FIRST_QWEN_INFERENCE"
+}

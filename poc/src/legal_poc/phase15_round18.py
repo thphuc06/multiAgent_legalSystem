@@ -34,6 +34,7 @@ from legal_poc.phase7 import embed_question
 from legal_poc.phase15_compatibility import (
     Phase15CompatibilityProfile,
     Phase15CompatibilityRetrievalRuntime,
+    _load_document_titles,
     load_phase15_compatibility_profile,
 )
 from legal_poc.retrieval import RetrievalHit, load_owner_raw_text, read_jsonl
@@ -813,6 +814,8 @@ class Phase15Round18RetrievalRuntime(Phase15CompatibilityRetrievalRuntime):
             _project_path(source_spec.path),
             self.config.budgets.max_source_descriptor_chars,
         )
+        # Title-only variant for citation display -- see phase15_compatibility.py.
+        self.document_titles = _load_document_titles(_project_path(source_spec.path))
         self.subgraph = RetrievalEvidenceSubgraph(
             self.config,
             self.phase7.config,
@@ -867,8 +870,10 @@ class Phase15Round18SpecialistRuntime(SpecialistRuntime):
         round18_profile: Phase15Round18Profile | None = None,
     ) -> None:
         configured_backend = os.getenv("LLM_BACKEND", "ollama").strip().casefold()
-        if configured_backend not in {"", "ollama"}:
-            raise RetrievalAgentError("Phase 15.1 Round-18 requires LLM_BACKEND=ollama")
+        if configured_backend not in {"", "ollama", "deepseek"}:
+            raise RetrievalAgentError(
+                "Phase 15.1 Round-18 requires LLM_BACKEND=ollama or deepseek"
+            )
         self.numeric_calculator_enabled = numeric_calculator_enabled
         self.config = load_specialist_config()
         self.gold = load_specialist_gold()
